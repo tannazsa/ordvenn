@@ -1,0 +1,17 @@
+[
+  { "lemma": "og", "en": "and", "note": "conjunction" },
+  { "lemma": "som", "en": "who, which, that; as, like", "note": "relative pronoun and comparison" },
+  { "lemma": "det", "en": "it, that, there", "note": "pronoun and formal subject" },
+  { "lemma": "å", "en": "to", "note": "infinitive marker" },
+  { "lemma": "i", "en": "in", "note": "preposition" },
+  { "lemma": "på", "en": "on, at", "note": "preposition" },
+  { "lemma": "en", "en": "a, an; one", "note": "masculine indefinite article" },
+  { "lemma": "et", "en": "a, an; one", "note": "neuter indefinite article" },
+  { "lemma": "jeg", "en": "I", "note": "pronoun" },
+  { "lemma": "er", "en": "am, is, are", "note": "present of være" },
+  { "lemma": "har", "en": "have, has", "note": "present of ha; also forms the perfect" },
+  { "lemma": "med", "en": "with", "note": "preposition" },
+  { "lemma": "til", "en": "to, for", "note": "preposition" },
+  { "lemma": "ikke", "en": "not", "note": "negation" },
+  { "lemma": "men", "en": "but", "note": "conjunction" }
+]

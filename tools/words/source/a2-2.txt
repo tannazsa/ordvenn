@@ -1,0 +1,211 @@
+# A2 source list, continued. Same columns as a2-1.txt.
+
+## block 6: body, health and illness
+helse | n | ei | - | health | | Det er viktig å ta vare på helsa. | It is important to take care of your health.
+forkjølet | adj |  | forkjølet,forkjølede | having a cold |  | Jeg er forkjølet og har vondt i halsen. | I have a cold and a sore throat.
+hoste | v | | a | cough | | Han har hostet hele natta. | He has been coughing all night.
+sykdom | n | en | sykdommer,sykdommen,sykdommene | illness, disease | | Influensa er en vanlig sykdom om vinteren. | Flu is a common illness in winter.
+feber | n | en | -,feberen,- | fever, temperature | | Barnet har feber og må være hjemme. | The child has a temperature and must stay at home.
+influensa | n | en | - | flu, influenza | | Halve klassen er syk med influensa. | Half the class is ill with flu.
+sykmeldt | adj | | sykmeldt,sykmeldte | on sick leave | | Hun er sykmeldt i to uker. | She is on sick leave for two weeks.
+bestille time | expr | | | book an appointment | | Jeg må bestille time hos tannlegen. | I need to book an appointment with the dentist.
+skade | v | | a | injure, hurt; damage | | Han skadet kneet da han spilte fotball. | He injured his knee when he was playing football.
+smerte | n | en | | pain | | Hun har sterke smerter i ryggen. | She has strong pains in her back.
+skade | n | en | | injury; damage | | Skaden i foten var ikke alvorlig. | The foot injury was not serious.
+svimmel | adj | | svimmelt,svimle | dizzy | | Jeg ble svimmel og måtte sette meg. | I got dizzy and had to sit down.
+blod | n | et | - | blood | | Det kom blod fra nesa hans. | Blood came from his nose.
+brekke | v | | brekker,brakk,brukket | break (a bone, a stick) | | Hun brakk armen på skitur. | She broke her arm on a skiing trip.
+legevakt | n | ei | | emergency clinic, out-of-hours doctor | | Om natta må du ringe legevakta. | At night you must call the emergency clinic.
+kvalm | adj | | kvalmt,kvalme | sick, nauseous | | Jeg blir kvalm når jeg leser i bilen. | I feel sick when I read in the car.
+ambulanse | n | en | | ambulance | | Ambulansen kom etter ti minutter. | The ambulance came after ten minutes.
+blø | v | | blør,blødde,blødd | bleed | | Fingeren min blør, har du et plaster? | My finger is bleeding, do you have a plaster?
+resept | n | en | | prescription | | Legen skrev en resept på medisin. | The doctor wrote a prescription for medicine.
+tablett | n | en | | tablet, pill | | Ta to tabletter tre ganger om dagen. | Take two tablets three times a day.
+sliten | adj | | slitent,slitne | tired, worn out | | Etter jobben er jeg ofte veldig sliten. | After work I am often very tired.
+bli bra | expr | | | get better, recover | | Jeg håper du blir bra snart. | I hope you get better soon.
+pasient | n | en | | patient | | Legen har mange pasienter i dag. | The doctor has many patients today.
+undersøke | v | | te | examine; investigate | | Legen undersøkte øynene mine. | The doctor examined my eyes.
+skulder | n | en | skuldrer,skulderen,skuldrene | shoulder | | Jeg har vondt i skulderen etter treningen. | My shoulder hurts after training.
+svak | adj | | svakt,svake | weak | | Hun var svak etter sykdommen. | She was weak after the illness.
+hud | n | en | - | skin | | Om vinteren blir huden min tørr. | In winter my skin gets dry.
+puste | v | | a | breathe | | Pust rolig inn og ut. | Breathe calmly in and out.
+hjerne | n | en | | brain | | Hjernen trenger søvn for å fungere. | The brain needs sleep to work.
+gravid | adj | | gravid,gravide | pregnant | | Kona hans er gravid med sitt andre barn. | His wife is pregnant with her second child.
+trening | n | en | | training, exercise, workout | | Trening er bra for både kropp og hode. | Exercise is good for both body and mind.
+alkohol | n | en | - | alcohol | | Du må ikke drikke alkohol når du kjører bil. | You must not drink alcohol when you drive.
+røyke | v | | te | smoke | | Han sluttet å røyke for to år siden. | He stopped smoking two years ago.
+søvn | n | en | - | sleep | | Jeg får for lite søvn for tiden. | I am getting too little sleep at the moment.
+alvorlig | adj | | alvorlig,alvorlige | serious | | Heldigvis var ulykken ikke alvorlig. | Luckily the accident was not serious.
+god bedring | expr | | | get well soon | | Jeg hørte at du er syk. God bedring! | I heard you are ill. Get well soon!
+stress | n | et | - | stress | | Mye stress kan gjøre deg syk. | A lot of stress can make you ill.
+plaster | n | et | plaster,plasteret,plastrene | plaster, band-aid | | Hun satte et plaster på kneet. | She put a plaster on her knee.
+føde | v | | te | give birth (to) | | Hun fødte en sønn i mars. | She gave birth to a son in March.
+sår | adj | | sårt,såre | sore; hurt (feelings) | | Halsen min er sår. | My throat is sore.
+
+## block 7: body, health and illness / work and jobs / opinions and discussion
+pille | n | ei | | pill | | Husk å ta pilla etter frokost. | Remember to take the pill after breakfast.
+arbeidsplass | n | en | | workplace | | Vi har en hyggelig arbeidsplass. | We have a nice workplace.
+stilling | n | en | | position, job | | Hun søkte på en stilling i banken. | She applied for a position at the bank.
+søke | v | | te | apply (for); search | | Jeg søker jobb som sykepleier. | I'm applying for a job as a nurse.
+søknad | n | en | | application | | Jeg skrev søknaden på norsk. | I wrote the application in Norwegian.
+intervju | n | et | | interview | | Hun skal på intervju i morgen. | She has an interview tomorrow.
+ansvarlig | adj | | ansvarlig,ansvarlige | responsible | | Hvem er ansvarlig for dette prosjektet? | Who is responsible for this project?
+erfaring | n | en | | experience | | Har du erfaring fra butikk? | Do you have experience from working in a shop?
+utdanning | n | en | | education, training | | Han har utdanning som ingeniør. | He has trained as an engineer.
+arbeidsgiver | n | en | | employer | | Arbeidsgiveren min er veldig fleksibel. | My employer is very flexible.
+ansette | v | | ansetter,ansatte,ansatt | employ, hire | | Firmaet skal ansette fem nye folk. | The firm is going to hire five new people.
+sørge for | expr | | | make sure, see to | | Jeg skal sørge for at alt er klart. | I'll make sure everything is ready.
+heltid | n | en | - | full time | | Hun jobber heltid på sykehuset. | She works full time at the hospital.
+deltid | n | en | - | part time | | Jeg jobber deltid i en butikk. | I work part time in a shop.
+skift | n | et | 0 | shift | | Han jobber skift på fabrikken. | He works shifts at the factory.
+oppgave | n | en | | task, assignment | | Min første oppgave var å svare på telefonen. | My first task was to answer the phone.
+arbeidsledig | adj | | arbeidsledig,arbeidsledige | unemployed | | Han har vært arbeidsledig i et halvt år. | He has been unemployed for half a year.
+ansvar | n | et | - | responsibility | | Hun har ansvar for ti ansatte. | She is responsible for ten employees.
+samarbeide | v | | a | cooperate, work together | | Vi samarbeider godt i gruppen. | We work well together in the group.
+leder | n | en | | leader, manager | | Lederen vår har møte hver mandag. | Our manager has a meeting every Monday.
+bedrift | n | en | | company, business | | Han jobber i en liten bedrift. | He works in a small company.
+gruppe | n | en | | group | | Vi jobber i grupper på fire. | We work in groups of four.
+firma | n | et | firmaer,firmaet,firmaene | firm, company | | Firmaet har kontorer i tre byer. | The firm has offices in three cities.
+kontrakt | n | en | | contract | | Jeg skrev under kontrakten i går. | I signed the contract yesterday.
+yrke | n | et | | occupation, profession | | Hva er yrket ditt? | What is your occupation?
+klare | v | | te | manage, cope | | Klarer du å bære alt selv? | Can you manage to carry everything yourself?
+lykkes | v | | lykkes,lyktes,lyktes | succeed | | Jeg håper du lykkes med eksamen. | I hope you succeed in the exam.
+pensjonist | n | en | | pensioner, retired person | | Bestefar er pensjonist og har god tid. | Grandad is retired and has plenty of time.
+frivillig | adj | | frivillig,frivillige | voluntary, unpaid | | Hun jobber frivillig to kvelder i uka. | She does voluntary work two evenings a week.
+mål | n | et | 0 | goal, aim; goal (in sport) | | Målet mitt er å snakke godt norsk. | My goal is to speak good Norwegian.
+håndverker | n | en | | tradesman, craftsman | | Vi trenger en håndverker til badet. | We need a tradesman for the bathroom.
+selger | n | en | | salesperson, seller | | Selgeren var veldig hjelpsom. | The salesperson was very helpful.
+overtid | n | en | - | overtime | | Jeg måtte jobbe overtid i går. | I had to work overtime yesterday.
+fungere | v | | te | work, function | | Kaffemaskinen fungerer ikke. | The coffee machine doesn't work.
+fortsette | v | | fortsetter,fortsatte,fortsatt | continue, go on | | Vi fortsetter etter lunsj. | We'll continue after lunch.
+si opp | expr | | | resign; dismiss | | Hun sa opp jobben og flyttet til Bergen. | She quit her job and moved to Bergen.
+vel | adv | | | surely, I suppose (particle); well | | Du er vel ikke syk? | You're not ill, are you?
+egentlig | adv | | | actually, really | | Egentlig vil jeg heller bli hjemme. | Actually I would rather stay at home.
+i tillegg | expr |  |  | in addition, as well |  | Han jobber heltid. I tillegg studerer han. | He works full time. In addition, he studies.
+lik | adj | | likt,like | alike, similar; equal | | Søstrene er veldig like. | The sisters are very alike.
+
+## block 8: work and jobs / education and learning / opinions and discussion / useful everyday words
+ingeniør | n | en | | engineer | | Hun jobber som ingeniør i et stort firma. | She works as an engineer in a big firm.
+fabrikk | n | en | | factory | | Faren min jobbet på fabrikk i tretti år. | My father worked in a factory for thirty years.
+prosjekt | n | et | | project | | Vi starter et nytt prosjekt i høst. | We are starting a new project this autumn.
+fleksibel | adj | | fleksibelt,fleksible | flexible | | Jeg har fleksibel arbeidstid. | I have flexible working hours.
+avdeling | n | en | | department | | Hun jobber i en annen avdeling. | She works in a different department.
+arbeidstid | n | en | | working hours | | Arbeidstiden min er fra åtte til fire. | My working hours are from eight to four.
+tilby | v | | tilbyr,tilbød,tilbudt | offer | | De tilbød meg jobben med en gang. | They offered me the job right away.
+lunsjpause | n | en | | lunch break | | I lunsjpausen går vi en tur. | In the lunch break we go for a walk.
+universitet | n | et | | university | | Hun studerer medisin ved universitetet. | She is studying medicine at the university.
+høyskole | n | en | | university college | | Han tar en utdanning på høyskolen. | He is taking a degree at the university college.
+bestå | v | | består,besto,bestått | pass (an exam) | | Jeg besto eksamen med god karakter. | I passed the exam with a good grade.
+fag | n | et | 0 | subject; field | | Norsk er favorittfaget mitt. | Norwegian is my favourite subject.
+videregående skole | expr | | | upper secondary school (age 16 to 19) | | Sønnen min går på videregående skole. | My son goes to upper secondary school.
+eksamen | n | en | eksamener,eksamenen,eksamenene | exam | | Jeg har eksamen i norsk på fredag. | I have a Norwegian exam on Friday.
+prøve | n | en | | test | test | Vi har prøve i engelsk i morgen. | We have an English test tomorrow.
+stryke | v | | stryker,strøk,strøket | fail (an exam) | fail | Han strøk på førerprøven første gang. | He failed his driving test the first time.
+karakter | n | en | karakterer,karakteren,karakterene | grade, mark; character | | Hun fikk god karakter på eksamen. | She got a good grade in the exam.
+dyktig | adj | | dyktig,dyktige | skilled, capable | | Hun er en dyktig lærer. | She is a skilled teacher.
+forklaring | n | en | | explanation | | Takk for en god forklaring! | Thanks for a good explanation!
+kunnskap | n | en | | knowledge | | Han har god kunnskap om historie. | He has good knowledge of history.
+uttale | n | en | | pronunciation | | Uttalen din er veldig god! | Your pronunciation is very good!
+forklare | v | | te | explain | | Kan du forklare hva dette ordet betyr? | Can you explain what this word means?
+finne ut | expr | | | find out | | Jeg må finne ut når bussen går. | I must find out when the bus leaves.
+grammatikk | n | en | - | grammar | | Norsk grammatikk er ikke så vanskelig. | Norwegian grammar is not so difficult.
+dialekt | n | en | | dialect | | Det er mange dialekter i Norge. | There are many dialects in Norway.
+morsmål | n | et | 0 | mother tongue, native language | | Hva er morsmålet ditt? | What is your native language?
+setning | n | en | | sentence | | Skriv en setning med dette ordet. | Write a sentence with this word.
+betydning | n | en | | meaning; importance | | Ordet har to betydninger. | The word has two meanings.
+bety | v | | betyr,betydde,betydd | mean | | Hva betyr dette ordet? | What does this word mean?
+ordbok | n | ei | ordbøker,ordboka,ordbøkene | dictionary | | Jeg slår opp nye ord i ordboka. | I look up new words in the dictionary.
+skjønne | v | | te | understand | | Jeg skjønner ikke hva du mener. | I don't understand what you mean.
+tekst | n | en | | text | | Les teksten og svar på spørsmålene. | Read the text and answer the questions.
+klasserom | n | et | klasserom,klasserommet,klasserommene | classroom | | Klasserommet er ved siden av biblioteket. | The classroom is next to the library.
+rektor | n | en | rektorer,rektoren,rektorene | head teacher, principal | | Rektor snakket til alle elevene. | The head teacher spoke to all the pupils.
+lære seg | v |  | te | learn (for oneself) |  | Jeg vil lære meg å kjøre bil. | I want to learn to drive a car.
+uttale | v | | uttaler,uttalte,uttalt | pronounce | | Hvordan uttaler man dette ordet? | How do you pronounce this word?
+faktisk | adv | | | actually, in fact | | Det var faktisk ganske morsomt. | It was actually quite fun.
+sikkert | adv | | | probably, surely | | Han kommer sikkert litt senere. | He'll probably come a bit later.
+fantastisk | adj | | fantastisk,fantastiske | fantastic | | Vi hadde en fantastisk ferie. | We had a fantastic holiday.
+normal | adj | | normalt,normale | normal | | Det er helt normalt å være nervøs. | It's completely normal to be nervous.
+
+## block 9: education and learning / transport and travel / opinions and discussion / useful everyday words
+studium | n | et | studier,studiet,studiene | (course of) study | | Studiet tar tre år. | The course of study takes three years.
+norskkurs | n | et | 0 | Norwegian course | | Jeg går på norskkurs to kvelder i uka. | I go to a Norwegian course two evenings a week.
+nivå | n | et | | level | | Kurset er på nivå A2. | The course is at level A2.
+nysgjerrig | adj | | nysgjerrig,nysgjerrige | curious | | Barn er nysgjerrige på alt. | Children are curious about everything.
+lærebok | n | ei | lærebøker,læreboka,lærebøkene | textbook | | Ta med læreboka til timen. | Bring the textbook to the lesson.
+oversette | v | | oversetter,oversatte,oversatt | translate | | Kan du oversette brevet til engelsk? | Can you translate the letter into English?
+øvelse | n | en | | exercise (task); practice | | Gjør øvelse tre hjemme. | Do exercise three at home.
+konsentrere seg | v |  | te | concentrate |  | Det er vanskelig å konsentrere seg når barna leker. | It is hard to concentrate when the children are playing.
+gjenta | v | | gjentar,gjentok,gjentatt | repeat | | Kan du gjenta det, er du snill? | Can you repeat that, please?
+reise | n | en | | journey, trip | | Reisen til Tromsø tok to dager. | The journey to Tromsø took two days.
+flyplass | n | en | | airport | | Vi må være på flyplassen klokka seks. | We have to be at the airport at six.
+pass | n | et | 0 | passport | | Ikke glem passet ditt! | Don't forget your passport!
+bagasje | n | en | - | luggage | | Bagasjen min kom ikke fram. | My luggage didn't arrive.
+fly | v | | flyr,fløy,fløyet | fly | | Vi flyr til Spania i juli. | We are flying to Spain in July.
+koffert | n | en | | suitcase | | Kofferten er for tung. | The suitcase is too heavy.
+komme fram | expr | | | arrive, get there | | Ring meg når du kommer fram. | Call me when you get there.
+sete | n | et | | seat | | Jeg har sete ved vinduet. | I have a window seat.
+avgang | n | en | | departure | | Neste avgang er om tjue minutter. | The next departure is in twenty minutes.
+ankomst | n | en | | arrival | | Ankomst i Bergen er klokka tre. | Arrival in Bergen is at three o'clock.
+underveis | adv | | | on the way | | Vi spiste lunsj underveis. | We ate lunch on the way.
+framme | adv | | | there, at the destination | | Er vi snart framme? | Are we nearly there?
+rute | n | en | | route; timetable | | Bussen går i rute i dag. | The bus is running on time today.
+T-bane | n | en | | underground, metro | | Jeg tar T-banen til jobben. | I take the metro to work.
+trikk | n | en | | tram | | Trikken stopper rett utenfor huset. | The tram stops right outside the house.
+parkere | v | | te | park | | Du kan ikke parkere her. | You can't park here.
+parkeringsplass | n | en | | parking space; car park | | Det er vanskelig å finne parkeringsplass i sentrum. | It is hard to find a parking space in the city centre.
+ferje | n | ei | | ferry | | Vi tok ferja over fjorden. | We took the ferry across the fjord.
+holdeplass | n | en | | (bus or tram) stop | | Du må gå av på neste holdeplass. | You must get off at the next stop.
+trafikk | n | en | - | traffic | | Det er mye trafikk om morgenen. | There is a lot of traffic in the morning.
+kryss | n | et | 0 | crossroads, junction | | Ta til venstre i neste kryss. | Turn left at the next junction.
+gå av | expr | | | get off (a bus, train) | | Hvor skal jeg gå av bussen? | Where should I get off the bus?
+forsinket | adj | | forsinket,forsinkede | delayed, late | | Toget er en halv time forsinket. | The train is half an hour late.
+fortau | n | et | fortau,fortauet,fortauene | pavement, sidewalk | | Barna må gå på fortauet. | The children must walk on the pavement.
+førerkort | n | et | 0 | driving licence | | Jeg tok førerkort da jeg var atten. | I got my driving licence when I was eighteen.
+utland | n | et | - | abroad, foreign countries (usually "i utlandet") | | Hun har bodd mange år i utlandet. | She has lived abroad for many years.
+booke | v | | a | book (a ticket, room) | | Vi har booket hotell for tre netter. | We have booked a hotel for three nights.
+nok | adv | | | probably; enough | | Det blir nok regn i morgen. | It will probably rain tomorrow.
+i stedet for | expr | | | instead of | | Kan jeg få te i stedet for kaffe? | Can I have tea instead of coffee?
+felles | adj | | felles,felles | common, shared | | Vi har felles vaskerom i kjelleren. | We have a shared laundry room in the basement.
+tydelig | adj | | tydelig,tydelige | clear | | Hun snakker sakte og tydelig. | She speaks slowly and clearly.
+
+## block 10: transport and travel / nature and weather / opinions and discussion / useful everyday words
+turist | n | en | | tourist | | Om sommeren kommer det mange turister. | In summer many tourists come.
+avstand | n | en | | distance | | Avstanden fra Oslo til Bergen er omtrent 500 kilometer. | The distance from Oslo to Bergen is about 500 kilometres.
+kilometer | n | en | kilometer,kilometeren,kilometerne | kilometre | | Jeg løper fem kilometer hver dag. | I run five kilometres every day.
+nordmann | n | en | nordmenn,nordmannen,nordmennene | Norwegian (person) | | Mange nordmenn har hytte på fjellet. | Many Norwegians have a cabin in the mountains.
+utlending | n | en | | foreigner | | Det bor mange utlendinger i byen. | Many foreigners live in the city.
+gå på | expr | | | get on (a bus, train) | | Vi må gå på toget nå. | We have to get on the train now.
+grense | n | en | | border; limit | | Vi kjørte over grensen til Sverige. | We drove across the border to Sweden.
+overnatte | v | | a | stay overnight | | Vi overnattet hos venner i Trondheim. | We stayed overnight with friends in Trondheim.
+fjord | n | en | | fjord | | Vi bor i et lite hus ved fjorden. | We live in a small house by the fjord.
+passasjer | n | en | passasjerer,passasjeren,passasjerene | passenger | | Bussen har plass til femti passasjerer. | The bus has room for fifty passengers.
+retning | n | en | | direction | | Går denne bussen i retning sentrum? | Does this bus go towards the city centre?
+bensin | n | en | - | petrol, gasoline | | Bilen trenger bensin. | The car needs petrol.
+natur | n | en | - | nature | | Norge har mye vakker natur. | Norway has a lot of beautiful nature.
+temperatur | n | en | | temperature | | Temperaturen falt til minus ti grader. | The temperature fell to minus ten degrees.
+tåke | n | ei | - | fog, mist | | Det var mye tåke over fjorden i morges. | There was a lot of fog over the fjord this morning.
+storm | n | en | | storm | | Stormen ødela taket på huset. | The storm wrecked the roof of the house.
+falle | v | | faller,falt,falt | fall | | Hun falt på isen og slo seg. | She fell on the ice and hurt herself.
+glatt | adj | | glatt,glatte | slippery; smooth | | Det er glatt på veiene i dag. | The roads are slippery today.
+torden | n | en | - | thunder | | Hunden er redd for torden. | The dog is afraid of thunder.
+værmelding | n | en | | weather forecast | | Værmeldingen sier at det blir sol i morgen. | The weather forecast says it will be sunny tomorrow.
+himmel | n | en | himler,himmelen,himlene | sky | | Himmelen er blå og klar i dag. | The sky is blue and clear today.
+vest | n | - | -,-,- | west | | Sola går ned i vest. | The sun sets in the west.
+øst | n | - | -,-,- | east | | Sola står opp i øst. | The sun rises in the east.
+sør | n | - | -,-,- | south | | Om vinteren reiser mange nordmenn mot sør. | In winter many Norwegians travel south.
+nord | n | - | -,-,- | north | | Vinden kommer fra nord. | The wind is coming from the north.
+stjerne | n | en | | star | | Om vinteren kan vi se mange stjerner. | In winter we can see many stars.
+måne | n | en | | moon | | Månen er full i kveld. | The moon is full tonight.
+jord | n | ei | - | earth, soil; the Earth | | Jorda i hagen er god for grønnsaker. | The soil in the garden is good for vegetables.
+fuktig | adj | | fuktig,fuktige | damp, humid | | Det er fuktig i kjelleren. | It is damp in the basement.
+heller | adv | | | rather; either (after a negative) | | Jeg vil heller ha te. Jeg liker ikke kaffe heller. | I'd rather have tea. I don't like coffee either.
+etter min mening | expr | | | in my opinion | | Etter min mening er sommeren den beste årstiden. | In my opinion summer is the best season.
+uansett | adv | | | anyway, in any case | | Det regner, men vi går tur uansett. | It's raining, but we're going for a walk anyway.
+det kommer an på | expr | | | it depends (on) | | Kommer du i morgen? Det kommer an på været. | Are you coming tomorrow? It depends on the weather.
+likevel | adv | | | still, anyway, nevertheless | | Han var syk, men kom på jobb likevel. | He was ill, but came to work anyway.
+ellers | adv | | | otherwise; else | | Ta på deg jakka, ellers fryser du. | Put on your jacket, otherwise you'll be cold.
+sammenligne | v | | a | compare | | Det er vanskelig å sammenligne de to byene. | It's difficult to compare the two cities.
+bestemme seg | v |  | te | make up one's mind, decide |  | Jeg har bestemt meg for å flytte. | I have decided to move.
+diskutere | v | | te | discuss | | Vi diskuterte planene for sommeren. | We discussed the plans for the summer.
+død | adj | | dødt,døde | dead | | Blomstene er døde. | The flowers are dead.
+trygg | adj | | trygt,trygge | safe | | Det er trygt å gå her om kvelden. | It's safe to walk here in the evening.

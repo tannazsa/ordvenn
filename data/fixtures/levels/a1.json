@@ -1,0 +1,12 @@
+{
+  "level": "a1",
+  "version": 1,
+  "words": [
+    { "id": "a1-0001", "order": 1, "lemma": "hus", "pos": "noun", "sense": null, "gender": "et", "forms": { "indefPl": "hus", "defSg": "huset", "defPl": "husene" }, "en": "house", "example": { "no": "Huset er gult.", "en": "The house is yellow." }, "isExpression": false },
+    { "id": "a1-0002", "order": 2, "lemma": "spise", "pos": "verb", "sense": null, "forms": { "present": "spiser", "past": "spiste", "perfect": "har spist" }, "en": "to eat", "example": { "no": "Vi spiser frokost sammen.", "en": "We eat breakfast together." }, "isExpression": false },
+    { "id": "a1-0003", "order": 3, "lemma": "stor", "pos": "adjective", "sense": null, "forms": { "neuter": "stort", "plural": "store", "comparative": "større", "superlative": "størst" }, "en": "big, large", "isExpression": false },
+    { "id": "a1-0004", "order": 4, "lemma": "dag", "pos": "noun", "sense": null, "gender": "en", "en": "day" },
+    { "id": "a1-0005", "order": 5, "lemma": "god", "pos": "adjective", "sense": null, "forms": { "neuter": "godt", "plural": "gode", "comparative": "bedre", "superlative": "best" }, "en": "good" },
+    { "id": "a1-0006", "order": 6, "lemma": "i dag", "pos": "expression", "sense": null, "forms": {}, "en": "today", "isExpression": true }
+  ]
+}

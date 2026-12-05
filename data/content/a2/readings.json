@@ -1,0 +1,92 @@
+[
+  {
+    "id": "a2-r01",
+    "afterOrder": 100,
+    "title": "Amir flytter",
+    "text": "Amir er 24 år og student i Trondheim. I august flyttet han til en ny hybel. Hybelen er ikke stor, men den er moderne og ganske romslig, og den har en liten balkong med utsikt over byen. Husleia er 6000 kroner i måneden. Strøm og varme er ikke med, så Amir må betale en egen regning for det hver måned.\n\nEieren av huset heter Kari. Hun bor i første etasje, og hun er veldig hyggelig. Den første uka var vaskemaskinen i kjelleren ødelagt, men Kari ringte en mann som reparerte den med en gang.\n\nAmir har fått nye vaner. Han pleier å stå opp klokka sju, når vekkerklokka ringer. Han dusjer, kler på seg og spiser frokost før han går. Om kvelden tar han oppvasken og rydder. Han støvsuger en gang i uka, vanligvis på lørdager.\n\nFør bodde Amir hos foreldrene sine. Der var det alltid noen som laget mat til ham. Nå må han lage mat selv. I går fant han en oppskrift på en enkel suppe. Han skar løk og poteter og kokte dem i vann, men han glemte saltet. Suppa hadde nesten ingen smak! Neste gang skal han passe på.",
+    "glosses": [],
+    "questions": [
+      { "q": "Hvorfor må Amir betale en egen regning?", "options": ["Fordi han har ødelagt vaskemaskinen.", "Fordi strøm og varme ikke er med i husleia.", "Fordi hybelen har en balkong."], "answer": 1 },
+      { "q": "Hva skjedde den første uka?", "options": ["Kari flyttet til første etasje.", "Amir mistet nøkkelen til hybelen.", "Vaskemaskinen var ødelagt, men den ble reparert raskt."], "answer": 2 },
+      { "q": "Hva var problemet med suppa?", "options": ["Den hadde ikke salt.", "Den var for varm.", "Den hadde for mye løk."], "answer": 0 }
+    ]
+  },
+  {
+    "id": "a2-r02",
+    "afterOrder": 200,
+    "title": "Salg på kjøpesenteret",
+    "text": "Lørdag morgen leste Nina i avisa at det var stort salg på kjøpesenteret. Hun trengte nye støvler til vinteren, og sønnen hennes, Leo, trengte en regnjakke. Hun tjener ikke så mye, så hun prøver alltid å spare penger.\n\nDet var mange kunder på kjøpesenteret, og i den første butikken var det lang kø ved kassen. Hun fant fine støvler av god kvalitet. De kostet 1200 kroner, men hun fikk 400 kroner i rabatt. Hun prøvde dem, og de passet godt.\n\nLeo ville ha en dyr regnjakke fra et kjent merke. «Den er for dyr», sa Nina. «Vi kan ikke bruke så mye penger på en jakke.» De fant en annen jakke som var mye rimeligere. Den var gul, og Leo syntes at den var stygg, men den var varm og praktisk. Til slutt kjøpte hun også et skjerf og nye hansker til seg selv.\n\nVed kassen betalte hun med bankkort. Summen var 2100 kroner. Hun la kvitteringen i lommeboka, for kanskje ville hun bytte noe senere.\n\nHjemme prøvde sønnen den gule jakka igjen og så seg i speilet. «Den kler meg», sa han og smilte.",
+    "glosses": [],
+    "questions": [
+      { "q": "Hvorfor dro Nina til kjøpesenteret?", "options": ["Hun skulle møte Leo der.", "Hun hadde lest om et salg.", "Hun skulle bytte noen støvler."], "answer": 1 },
+      { "q": "Hvorfor kjøpte de ikke den første regnjakka?", "options": ["Den kostet for mye.", "Den var for liten.", "Leo syntes at den var stygg."], "answer": 0 },
+      { "q": "Hvorfor la Nina kvitteringen i lommeboka?", "options": ["Fordi hun ville vise den til Leo.", "Fordi butikken sa at hun måtte.", "Fordi hun kanskje ville bytte noe."], "answer": 2 }
+    ]
+  },
+  {
+    "id": "a2-r03",
+    "afterOrder": 300,
+    "title": "Intervjuet",
+    "text": "Fatima har vært arbeidsledig i et halvt år. Hun har utdanning som sykepleier fra landet hun kommer fra, og hun har lang erfaring fra et stort sykehus. I januar søkte hun på en stilling på legevakta i byen. En uke senere ringte lederen der og inviterte henne til intervju.\n\nDagen før intervjuet ble sønnen hennes syk. Han hostet hele natta og hadde høy feber, så Fatima sov nesten ikke. Om morgenen var hun sliten og stresset. Hun ringte legen og bestilte time til sønnen, og naboen sa at hun kunne passe på ham.\n\nIntervjuet gikk likevel bra. Lederen spurte om Fatima kunne jobbe skift og noen ganger overtid. «Ja, det klarer jeg», svarte hun. Hun fortalte at hun er ansvarlig og liker å samarbeide med andre. Hun sa også at hun har lært seg norsk på et kurs, og at hun øver hver dag.\n\nTo dager senere fikk Fatima en melding. Hun hadde fått jobben! Det er en stilling på heltid, og hun skal begynne i mars. Hun er glad for å kunne bruke kunnskapen sin igjen. Sønnen hennes ble bra etter noen dager, og nå er hele familien glad.",
+    "glosses": [
+      { "word": "likevel", "en": "still, anyway" }
+    ],
+    "questions": [
+      { "q": "Hvorfor var Fatima sliten på dagen for intervjuet?", "options": ["Hun hadde jobbet overtid.", "Sønnen var syk, og hun sov lite.", "Hun hadde vært på legevakta hele natta."], "answer": 1 },
+      { "q": "Hva spurte lederen om?", "options": ["Om Fatima kunne jobbe skift og overtid.", "Om Fatima hadde barn.", "Om Fatima kunne begynne med en gang."], "answer": 0 },
+      { "q": "Hva skjer i mars?", "options": ["Sønnen begynner på skolen.", "Fatima søker på en ny stilling.", "Fatima begynner i den nye jobben."], "answer": 2 }
+    ]
+  },
+  {
+    "id": "a2-r04",
+    "afterOrder": 400,
+    "title": "Med tog til Bergen",
+    "text": "I mars bestemte Tom og Sara seg for å ta toget fra Oslo til Bergen. Mange sier at det er den fineste turen med tog i landet. Avstanden er omtrent 500 kilometer, og turen tar sju timer. De booket billettene tidlig, så de fikk en god pris og to seter ved vinduet.\n\nUnderveis så de høye fjell, små vann og hvite skoger. Toget kjørte gjennom tåke og snø, og temperaturen ute var ti grader under null. Mange av passasjerene var turister fra utlandet, og de tok bilder hele tiden.\n\nDa de kom fram, regnet det. «Det regner alltid her», sa Tom. «Det kommer an på dagen», sa Sara og lo. De overnattet på et lite hotell ved sjøen. Om kvelden spiste de fisk på en restaurant og gikk tidlig til sengs.\n\nNeste dag var himmelen klar og blå. De gikk opp på et fjell og hadde nydelig utsikt over byen og fjorden. Etterpå gikk de rundt i de små, gamle gatene og kjøpte gaver til familien.\n\nSøndag kveld satt de på toget hjem igjen, trøtte, men glade. «Neste gang vil jeg reise nord», sa Sara.",
+    "glosses": [
+      { "word": "nydelig", "en": "lovely, beautiful" }
+    ],
+    "questions": [
+      { "q": "Hvorfor fikk Tom og Sara en god pris på billettene?", "options": ["De booket dem tidlig.", "De var turister.", "De reiste om natta."], "answer": 0 },
+      { "q": "Hvordan var været da de kom til Bergen?", "options": ["Det var tåke.", "Himmelen var klar og blå.", "Det regnet."], "answer": 2 },
+      { "q": "Hva gjorde de dagen etter?", "options": ["De tok toget hjem til Oslo.", "De gikk opp på et fjell og kjøpte gaver.", "De overnattet hos venner."], "answer": 1 }
+    ]
+  },
+  {
+    "id": "a2-r05",
+    "afterOrder": 500,
+    "title": "Søndag med klubben",
+    "text": "Etter at Ali begynte i en ny jobb, hadde han mindre tid til trening. Han var ofte sliten og hadde ikke lyst til å gjøre noe om kvelden. En dag fortalte en kollega ham om en klubb for folk som liker å gå på tur. Ali meldte seg inn i klubben med en gang.\n\nKlubben har nesten hundre medlemmer, og de går tur hver søndag. Den første turen gikk til en innsjø i skogen nord for byen. De gikk over steiner og gjennom vått gress, og noen ganger var det glatt. Ali hadde ikke de riktige skoene, og han ble våt på føttene. Men naturen var fantastisk, og lufta var frisk og ren.\n\nI pausen pratet Ali med en eldre mann som heter Per. Per er pensjonist og har vært medlem av klubben i tjue år. Han fortalte om fugler og planter, og han visste navnet på alt de så. Han fotograferer også fugler og legger ut bildene på nettsiden til klubben. Samme kveld så Ali på bildene hans der.\n\nEtter turen var Ali sliten, men glad. Nå tenker han på neste søndag hele uka, og han har allerede kjøpt nye sko.",
+    "glosses": [],
+    "questions": [
+      { "q": "Hvorfor ble Ali med i klubben?", "options": ["Per inviterte ham.", "Han ville lære å fotografere.", "Han hadde lite tid til trening og var ofte sliten."], "answer": 2 },
+      { "q": "Hva var problemet på den første turen?", "options": ["Ali hadde ikke de riktige skoene.", "Ali gikk feil vei.", "Det regnet hele dagen."], "answer": 0 },
+      { "q": "Hva vet vi om Per?", "options": ["Han er ny i klubben.", "Han kan mye om naturen.", "Han er kollegaen til Ali."], "answer": 1 }
+    ]
+  },
+  {
+    "id": "a2-r06",
+    "afterOrder": 600,
+    "title": "Nye naboer",
+    "text": "Maria og samboeren hennes, Jonas, flyttet til en ny kommune i april. Det var mye å ordne. De måtte melde fra om den nye adressen og fylle ut mange skjemaer. Hun hadde glemt personnummeret sitt, så det tok lang tid. Jonas måtte gå til postkontoret med legitimasjon for å hente en pakke.\n\nDen første uka var hun litt ensom. Hun savnet vennene sine og den gamle gata. Hun er sjenert, og hun var nervøs for å møte nye mennesker.\n\nMen en dag ringte det på døra. Det var naboen, en eldre kvinne med krøllete, hvitt hår. Hun hadde med seg en kake. «Velkommen hit!» sa hun og smilte. Hun fortalte at alle i gata har en stor fest sammen i juni. Så ga hun dem en invitasjon. «Alle tar med litt mat, og barna leker sammen», sa hun.\n\nMaria ble både overrasket og glad. På festen hilste hun på mange hyggelige naboer, og hun pratet lenge med en kvinne fra Sverige. Stemningen var god, og ingen var sjenert etter en stund. Nå trives de godt i den nye kommunen. «Vi har fått gode naboer», sier Maria.",
+    "glosses": [
+      { "word": "stund", "en": "while" }
+    ],
+    "questions": [
+      { "q": "Hvorfor gikk Jonas til postkontoret?", "options": ["For å sende et brev.", "For å hente en pakke.", "For å kjøpe frimerker."], "answer": 1 },
+      { "q": "Hvordan hadde Maria det den første uka?", "options": ["Hun var ensom og savnet vennene sine.", "Hun var irritert på naboene.", "Hun var syk."], "answer": 0 },
+      { "q": "Hva skjer i gata i juni?", "options": ["Naboen flytter.", "Det kommer nye naboer.", "Alle naboene har en fest sammen."], "answer": 2 }
+    ]
+  },
+  {
+    "id": "a2-r07",
+    "afterOrder": 700,
+    "title": "Byen eller landet?",
+    "text": "Familien Hansen bor i en leilighet i Oslo. De har to barn, og leiligheten har blitt for trang. Nå diskuterer de om de skal flytte til en liten by på landet.\n\nDet er mange fordeler. Boligene er mye billigere der, og barna kan leke ute i naturen. Det er mindre trafikk, og lufta er renere. Dessuten bor bestemor og bestefar i nærheten, og de kan passe barna.\n\nMen det er også ulemper. Faren, Erik, jobber som ingeniør i en stor bedrift i Oslo. Han tviler på at han kan finne en like god jobb på landet, og det tar to timer med tog til Oslo hver vei. Mora, Lena, er lærer. Hun tror at hun har gode muligheter til å få jobb på en skole der.\n\nBarna er uenige. Den eldste er tolv år og vil ikke flytte. «Alle vennene mine bor her!» sier hun. Den yngste synes at det er en fantastisk idé, for han vil gjerne ha en hund.\n\nTil slutt foreslår Lena en løsning: Erik kan spørre sjefen om han kan jobbe hjemme tre dager i uka. Hvis sjefen sier ja, flytter de neste sommer. Det er et stort valg, så de vil ikke bestemme seg for fort.",
+    "glosses": [],
+    "questions": [
+      { "q": "Hvorfor vil familien flytte?", "options": ["Leiligheten er for liten.", "Erik har fått ny jobb.", "Barna vil bo nær vennene sine."], "answer": 0 },
+      { "q": "Hvorfor er Erik usikker?", "options": ["Han liker ikke naturen.", "Han tror det er vanskelig å finne en god jobb på landet.", "Han vil ikke bo nær foreldrene sine."], "answer": 1 },
+      { "q": "Hva må skje før familien kan flytte?", "options": ["Barna må bli enige.", "Lena må få ny jobb.", "Sjefen til Erik må si ja."], "answer": 2 }
+    ]
+  }
+]

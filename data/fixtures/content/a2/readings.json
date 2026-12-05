@@ -1,0 +1,17 @@
+[
+  {
+    "id": "a2-r01",
+    "afterOrder": 40,
+    "title": "En travel uke",
+    "text": "Anna er tretti år og bor i en liten leilighet i Bergen. Hun jobber på et kontor i sentrum. Denne uka har vært veldig travel. På mandag var bussen forsinket, og hun kom sent til et viktig møte. Sjefen var ikke glad. På tirsdag glemte hun matpakken hjemme, så hun måtte kjøpe lunsj i en dyr butikk. På onsdag kom regningen for husleien, og hun betalte den samme dag. På torsdag hadde kollegaen hennes, Ola, bursdag. Anna kjøpte en liten gave til ham, og alle på kontoret sang for ham. Ola ble veldig glad. På fredag regnet det hele dagen, og det var kaldt ute. Anna var trøtt etter den lange uka. Hun handlet mat på vei hjem og laget en varm middag. Så ringte naboen og inviterte henne på kaffe. Anna sa nei takk. I stedet for kaffe ville hun bare sove. Hun la seg tidlig og sov i ti timer.",
+    "glosses": [
+      { "word": "sjefen", "en": "the boss" },
+      { "word": "matpakken", "en": "the packed lunch" }
+    ],
+    "questions": [
+      { "q": "Hvorfor kom Anna sent til møtet?", "options": ["Bussen var forsinket.", "Hun glemte møtet.", "Hun sov for lenge."], "answer": 0 },
+      { "q": "Hva gjorde Anna på torsdag?", "options": ["Hun betalte husleien.", "Hun kjøpte en gave til Ola.", "Hun flyttet til en ny leilighet."], "answer": 1 },
+      { "q": "Hva ville Anna gjøre på fredag kveld?", "options": ["Drikke kaffe med naboen.", "Handle klær.", "Sove."], "answer": 2 }
+    ]
+  }
+]

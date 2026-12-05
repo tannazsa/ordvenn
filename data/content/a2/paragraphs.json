@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "a2-b01-p1",
+    "block": 1,
+    "text": "Mandag morgen ringte ikke [[a2-0038|vekkerklokka]]. Det var mannen min som [[a2-0020|vekket]] meg: «Klokka er halv åtte!» Jeg husket [[a2-0013|plutselig]] at jeg hadde time hos tannlegen klokka åtte. Jeg ville ikke komme [[a2-0014|for sent]], så jeg måtte [[a2-0002|skynde meg]]. Jeg [[a2-0024|kledde på meg]] og [[a2-0029|pusset]] tennene så fort at jeg la [[a2-0033|tannbørsten]] i kjøleskapet. Så løp jeg ut. Bussen kom, og jeg [[a2-0010|rakk]] den. Jeg kom [[a2-0019|i tide]], ett minutt før klokka åtte. Så måtte jeg vente lenge. [[a2-0037|Til slutt]], etter en halv time, kom tannlegen ut og sa: «Timen din er i morgen.»",
+    "targets": [
+      "a2-0038",
+      "a2-0020",
+      "a2-0013",
+      "a2-0014",
+      "a2-0002",
+      "a2-0024",
+      "a2-0029",
+      "a2-0033",
+      "a2-0010",
+      "a2-0019",
+      "a2-0037"
+    ]
+  },
+  {
+    "id": "a2-b01-p2",
+    "block": 1,
+    "text": "Familien vår har en enkel [[a2-0018|rutine]] i [[a2-0001|hverdagen]]. Vi [[a2-0003|pleier]] å stå opp klokka halv sju. Jeg lager frokost, og barna [[a2-0031|tar på seg]] klærne selv. [[a2-0004|Vanligvis]] går de til skolen sammen, men når det regner, kjører jeg dem. Om kvelden tar mannen min [[a2-0025|oppvasken]], og jeg [[a2-0035|støvsuger]] stua. Det er en [[a2-0028|daglig]] jobb, fordi vi har en hund med mye hår. Barna legger seg klokka ni, og vi går [[a2-0005|sjelden]] til sengs etter klokka elleve. Men på fredager ser vi ofte film til [[a2-0030|midnatt]].",
+    "targets": [
+      "a2-0018",
+      "a2-0001",
+      "a2-0003",
+      "a2-0031",
+      "a2-0004",
+      "a2-0025",
+      "a2-0035",
+      "a2-0028",
+      "a2-0005",
+      "a2-0030"
+    ]
+  },
+  {
+    "id": "a2-b01-p3",
+    "block": 1,
+    "text": "Jeg er litt [[a2-0017|stresset]] denne uka, fordi jeg ikke [[a2-0011|har tid]] til alt. Sjefen har [[a2-0022|nettopp]] sagt at [[a2-0027|fristen]] for arbeidet vårt er torsdag, ikke lørdag. Det er to dager [[a2-0032|tidligere]] enn vi trodde. Og på onsdag har jeg en [[a2-0006|avtale]] med legen. Jeg ringte legen [[a2-0026|med en gang]] og spurte om jeg kunne komme en uke [[a2-0039|senere]], når jobben er ferdig. Hun så i [[a2-0036|kalenderen]] sin, og vi [[a2-0016|avtalte]] en ny [[a2-0015|dato]]: mandag 14. mai. Nå går det bedre.",
+    "targets": [
+      "a2-0017",
+      "a2-0011",
+      "a2-0022",
+      "a2-0027",
+      "a2-0032",
+      "a2-0006",
+      "a2-0026",
+      "a2-0039",
+      "a2-0036",
+      "a2-0016",
+      "a2-0015"
+    ]
+  },
+  {
+    "id": "a2-b01-p4",
+    "block": 1,
+    "text": "[[a2-0021|Endelig]] er det lørdag! I [[a2-0001|hverdagen]] er alt så travelt, men i dag er det deilig å [[a2-0008|ha god tid]]. I helgene har jeg ingen [[a2-0018|rutiner]], og mobilen min har ligget i skapet i et helt [[a2-0012|døgn]]. Klokka er [[a2-0023|akkurat]] ti, og jeg sitter i hagen med en kopp kaffe. Alt er stille og [[a2-0007|rolig]]. Om morgenen er det kaldt, men [[a2-0034|etter hvert]] blir det varmere og varmere. Det er mange fugler her, og de er veldig [[a2-0040|forskjellige]]: noen er store og svarte, andre er små og gule. En liten fugl satt på bordet i noen [[a2-0009|sekunder]] og så på meg.",
+    "targets": [
+      "a2-0021",
+      "a2-0001",
+      "a2-0008",
+      "a2-0018",
+      "a2-0012",
+      "a2-0023",
+      "a2-0007",
+      "a2-0034",
+      "a2-0040",
+      "a2-0009"
+    ]
+  },
+  {
+    "id": "a2-b02-p1",
+    "block": 2,
+    "text": "Jeg har bodd på en [[a2-0049|hybel]] i to år. Den er billig, men veldig [[a2-0064|trang]]: Det er bare ett lite rom og et bad. Nå vil jeg ha en ny [[a2-0044|bolig]]. I går så jeg en leilighet i et fint [[a2-0067|område]] ved sjøen. Den er [[a2-0073|romslig]], med tre store rom. Huset ble bygd i fjor, så alt er [[a2-0048|moderne]]. Leiligheten har også en [[a2-0060|balkong]] med [[a2-0068|utsikt]] over vannet, og det er en barnehage [[a2-0063|i nærheten]]. [[a2-0045|Husleia]] er 12 000 kroner i måneden. Det er mye, men [[a2-0053|eieren]] er en hyggelig mann som [[a2-0046|eier]] tre leiligheter i huset. Jeg tror jeg tar den!",
+    "targets": [
+      "a2-0049",
+      "a2-0064",
+      "a2-0044",
+      "a2-0067",
+      "a2-0073",
+      "a2-0048",
+      "a2-0060",
+      "a2-0068",
+      "a2-0063",
+      "a2-0045",
+      "a2-0053",
+      "a2-0046"
+    ]
+  },
+  {
+    "id": "a2-b02-p2",
+    "block": 2,
+    "text": "Om vinteren er [[a2-0056|strømmen]] dyr i Norge. I januar fikk vi en [[a2-0057|regning]] på 4000 kroner! Nå må vi [[a2-0079|passe på]]. Jeg har en ny [[a2-0043|vane]]: Jeg [[a2-0054|skrur av]] lyset når jeg går ut av et rom. Om natta har vi bare 17 grader i huset, og mannen min [[a2-0047|skrur på]] [[a2-0059|varmen]] en time før vi står opp. Det er ikke alltid [[a2-0055|praktisk]]: Når vi [[a2-0042|har det travelt]] om morgenen, glemmer han det, og da er det kaldt på badet. Men vi har [[a2-0041|ordnet]] det sånn at vi betaler litt hver måned, og det går fint.",
+    "targets": [
+      "a2-0056",
+      "a2-0057",
+      "a2-0079",
+      "a2-0043",
+      "a2-0054",
+      "a2-0047",
+      "a2-0059",
+      "a2-0055",
+      "a2-0042",
+      "a2-0041"
+    ]
+  },
+  {
+    "id": "a2-b02-p3",
+    "block": 2,
+    "text": "Foreldrene mine har en gammel [[a2-0071|hytte]] på fjellet. Bestefar [[a2-0062|bygde]] den i 1965, og nå vil vi [[a2-0072|pusse opp]] kjøkkenet og stua. I sommer skal vi [[a2-0058|male]] alle [[a2-0050|veggene]] hvite. Vi har kjøpt nye [[a2-0051|møbler]], og de gamle skal stå i [[a2-0065|kjelleren]]. Taket må vi også [[a2-0052|reparere]], for det regner inn på soverommet. Ved siden av står en liten [[a2-0070|bygning]] der bestefar hadde dyr før. Pappa sier at vi bare [[a2-0069|mangler]] en ting nå: en [[a2-0066|garasje]]. Men den må vente til neste år.",
+    "targets": [
+      "a2-0071",
+      "a2-0062",
+      "a2-0072",
+      "a2-0058",
+      "a2-0050",
+      "a2-0051",
+      "a2-0065",
+      "a2-0052",
+      "a2-0070",
+      "a2-0069",
+      "a2-0066"
+    ]
+  },
+  {
+    "id": "a2-b02-p4",
+    "block": 2,
+    "text": "Denne uka har ikke vært bra. På mandag kom det vann ut av [[a2-0078|vaskemaskinen]], over hele gulvet på badet. På onsdag stoppet [[a2-0077|oppvaskmaskinen]], så nå tar vi oppvasken for hånd. Og i går ble [[a2-0061|heisen]] [[a2-0080|ødelagt]], så vi måtte gå opp til sjette etasje med alle posene. Jeg ringte [[a2-0053|eieren]] og spurte om han kunne [[a2-0052|reparere]] alle tre. Han sa at en mann [[a2-0063|i nærheten]] kunne komme på fredag. I natt la katten seg på senga og [[a2-0076|ødela]] den nye [[a2-0074|dyna]] mi. Den må jeg kaste. Nå sover jeg med bare en [[a2-0075|pute]] og et teppe.",
+    "targets": [
+      "a2-0078",
+      "a2-0077",
+      "a2-0061",
+      "a2-0080",
+      "a2-0053",
+      "a2-0052",
+      "a2-0063",
+      "a2-0076",
+      "a2-0074",
+      "a2-0075"
+    ]
+  },
+  {
+    "id": "a2-b03-p1",
+    "block": 3,
+    "text": "I går ville jeg lage suppe med kylling og grønnsaker. Jeg fant en god [[a2-0084|oppskrift]] i en gammel bok. Først [[a2-0090|skar]] jeg løk, gulrøtter og poteter. Så [[a2-0085|stekte]] jeg kyllingen i litt [[a2-0093|olje]] og kokte alt i vann i en time. Til slutt [[a2-0096|blandet]] jeg litt [[a2-0092|mel]] med vann og hadde det i suppa. Den fikk også salt, [[a2-0089|pepper]] og noen andre [[a2-0087|krydder]]. [[a2-0082|Komfyren]] vår er gammel og blir ikke veldig varm, så alt tok lang tid. Naboen min skal [[a2-0081|fikse]] den neste uke. Men [[a2-0086|smaken]] var veldig god!",
+    "targets": [
+      "a2-0084",
+      "a2-0090",
+      "a2-0085",
+      "a2-0093",
+      "a2-0096",
+      "a2-0092",
+      "a2-0089",
+      "a2-0087",
+      "a2-0082",
+      "a2-0081",
+      "a2-0086"
+    ]
+  },
+  {
+    "id": "a2-b03-p2",
+    "block": 3,
+    "text": "Om sommeren drar familien vår ofte til skogen for å [[a2-0095|plukke]] [[a2-0094|bær]]. Barna spiser nesten alt med en gang, men noen tar vi med hjem. Om kvelden [[a2-0110|nyter]] vi dem til [[a2-0111|dessert]] med litt is, og alle får en liten [[a2-0098|porsjon]]. [[a2-0112|Ferske]] jordbær fra hagen er også deilige. Om vinteren kjøper vi frukt på [[a2-0118|boks]], men det er ikke det samme. Barna vil gjerne ha [[a2-0117|kjeks]] og sjokolade hver dag, men det er [[a2-0099|usunt]]. Frukt er mye [[a2-0088|sunnere]], sier jeg.",
+    "targets": [
+      "a2-0095",
+      "a2-0094",
+      "a2-0110",
+      "a2-0111",
+      "a2-0098",
+      "a2-0112",
+      "a2-0118",
+      "a2-0117",
+      "a2-0099",
+      "a2-0088"
+    ]
+  },
+  {
+    "id": "a2-b03-p3",
+    "block": 3,
+    "text": "På lørdag [[a2-0114|inviterte]] Ola meg på restaurant. Han ville vise meg en [[a2-0104|typisk]] norsk restaurant i byen. Det [[a2-0106|luktet]] deilig fra kjøkkenet. [[a2-0102|Servitøren]] var en ung mann, og han ga oss [[a2-0100|menyen]] med en gang. Jeg er [[a2-0105|vegetarianer]] og spiser ikke kjøtt eller fisk, men de hadde to [[a2-0103|retter]] med grønnsaker. Ola bestilte fisk med poteter. De [[a2-0101|serverte]] maten på store, hvite tallerkener, og [[a2-0098|porsjonene]] var ganske store. Det var et veldig godt [[a2-0109|måltid]]. Etterpå var vi så mette at vi ikke hadde plass til [[a2-0111|dessert]].",
+    "targets": [
+      "a2-0114",
+      "a2-0104",
+      "a2-0106",
+      "a2-0102",
+      "a2-0100",
+      "a2-0105",
+      "a2-0103",
+      "a2-0101",
+      "a2-0098",
+      "a2-0109",
+      "a2-0111"
+    ]
+  },
+  {
+    "id": "a2-b03-p4",
+    "block": 3,
+    "text": "På søndag hadde vi [[a2-0113|gjester]] til frokost. Jeg [[a2-0119|dekket]] et stort bord i hagen. Vi hadde [[a2-0112|ferskt]] brød, egg og mye godt [[a2-0116|pålegg]]: ost, pølse og tomater. Jeg [[a2-0091|varmet opp]] brødet litt, for da smaker det best. «[[a2-0120|Forsyn dere]]!» sa jeg, og alle tok en [[a2-0115|brødskive]] eller to. Etterpå spiste vi [[a2-0097|jordbær]] fra hagen med sukker. Etter maten sa alle «Takk for maten», og jeg svarte «[[a2-0107|Vel bekomme]]». Vi hadde bare noen [[a2-0117|kjeks]] igjen, så barna fikk dem i [[a2-0108|matpakkene]] sine på mandag. Til slutt tok jeg ut [[a2-0083|søppelet]].",
+    "targets": [
+      "a2-0113",
+      "a2-0119",
+      "a2-0112",
+      "a2-0116",
+      "a2-0091",
+      "a2-0120",
+      "a2-0115",
+      "a2-0097",
+      "a2-0107",
+      "a2-0117",
+      "a2-0108",
+      "a2-0083"
+    ]
+  },
+  {
+    "id": "a2-b04-p1",
+    "block": 4,
+    "text": "På fredag handlet jeg mat etter jobb. Det var mange [[a2-0127|kunder]] i butikken, og jeg sto i [[a2-0131|kø]] i ti minutter. Jeg kjøpte melk, brød og en pose [[a2-0122|frosne]] grønnsaker til [[a2-0123|fryseren]]. Det var [[a2-0132|tilbud]] på [[a2-0121|boller]]: fire for 30 kroner. Barna fikk også litt [[a2-0126|godteri]], for det var fredag. Ved [[a2-0128|kassen]] ville jeg betale med [[a2-0140|bankkortet]], men det var noe feil med det. Jeg hadde litt [[a2-0139|kontanter]] i veska, så det gikk bra. Jeg tok [[a2-0137|kvitteringen]] og gikk hjem.",
+    "targets": [
+      "a2-0127",
+      "a2-0131",
+      "a2-0122",
+      "a2-0123",
+      "a2-0132",
+      "a2-0121",
+      "a2-0126",
+      "a2-0128",
+      "a2-0140",
+      "a2-0139",
+      "a2-0137"
+    ]
+  },
+  {
+    "id": "a2-b04-p2",
+    "block": 4,
+    "text": "Sara er student og jobber på en kafé i helgene. Hun [[a2-0136|tjener]] bare 150 kroner i timen. [[a2-0143|Lønnen]] fra kafeen kommer den 20. hver måned. Den første [[a2-0152|betalingen]] går alltid til banken, for hun har et lite [[a2-0156|lån]] der. [[a2-0157|Gjelden]] hennes er ikke stor, men hun vil betale den så fort som mulig. Hun prøver også å [[a2-0129|spare]] 500 kroner i måneden på en egen [[a2-0154|konto]]. I dag så hun en fin jakke til 2000 kroner, men det var [[a2-0145|for mye]]. Hun vet at hun ikke [[a2-0158|har råd til]] den, og hun vil ikke [[a2-0133|bruke penger]] på dyre klær. Så fant hun en annen jakke som var mye [[a2-0138|rimeligere]].",
+    "targets": [
+      "a2-0136",
+      "a2-0143",
+      "a2-0152",
+      "a2-0156",
+      "a2-0157",
+      "a2-0129",
+      "a2-0154",
+      "a2-0145",
+      "a2-0158",
+      "a2-0133",
+      "a2-0138"
+    ]
+  },
+  {
+    "id": "a2-b04-p3",
+    "block": 4,
+    "text": "For to uker siden bestilte jeg sko fra en butikk i Bergen. Butikken har mange fine [[a2-0148|varer]], og det var stort [[a2-0134|salg]], så jeg fikk 200 kroner i [[a2-0135|rabatt]]. Skoene er fra et kjent [[a2-0150|merke]], og [[a2-0151|kvaliteten]] er god. Pakken ble [[a2-0155|levert]] hjem til meg etter tre dager. Men skoene [[a2-0142|passet]] ikke: [[a2-0144|Størrelsen]] var for liten. Jeg ringte butikken og spurte om jeg kunne [[a2-0149|bytte]] dem. Det var ikke noe problem, og det kostet ikke noe [[a2-0146|ekstra]]. Nå venter jeg på nye sko, ett nummer større.",
+    "targets": [
+      "a2-0148",
+      "a2-0134",
+      "a2-0135",
+      "a2-0150",
+      "a2-0151",
+      "a2-0155",
+      "a2-0142",
+      "a2-0144",
+      "a2-0149",
+      "a2-0146"
+    ]
+  },
+  {
+    "id": "a2-b04-p4",
+    "block": 4,
+    "text": "På søndag ville jeg handle, men jeg hadde glemt [[a2-0159|åpningstidene]]: Butikken var [[a2-0153|stengt]]. Og [[a2-0141|lommeboka]] min lå hjemme på bordet. Men i parken var det en fest med [[a2-0130|gratis]] kaffe og [[a2-0121|boller]]. Det var [[a2-0147|omtrent]] hundre mennesker der, og [[a2-0131|køen]] var lang, men vi hadde god tid. Hjemme kokte jeg suppe i en stor [[a2-0124|kjele]], og barna [[a2-0125|smurte]] noen brødskiver. Det var [[a2-0160|virkelig]] en fin dag, selv om vi ikke handlet noe.",
+    "targets": [
+      "a2-0159",
+      "a2-0153",
+      "a2-0141",
+      "a2-0130",
+      "a2-0121",
+      "a2-0147",
+      "a2-0131",
+      "a2-0124",
+      "a2-0125",
+      "a2-0160"
+    ]
+  },
+  {
+    "id": "a2-b05-p1",
+    "block": 5,
+    "text": "I går kjørte vi til [[a2-0161|kjøpesenteret]] for å kjøpe klær til vinteren. Det var mange folk der, og det tok lang tid å finne en [[a2-0162|ledig]] plass til bilen. Dattera mi har alltid kalde føtter, så hun trengte nye [[a2-0172|støvler]]. Jeg kjøpte et varmt [[a2-0167|skjerf]] og nye [[a2-0168|hansker]] til de kalde hendene mine. Mannen min fant en [[a2-0188|tykk]] genser. Til slutt handlet vi mat, og [[a2-0164|handlekurven]] ble helt full. Ved kassen var [[a2-0166|summen]] nesten 3000 kroner! Vi hadde mange poser å [[a2-0165|bære]], og butikkene [[a2-0163|stengte]] klokka ni, så vi kom ut akkurat i tide.",
+    "targets": [
+      "a2-0161",
+      "a2-0162",
+      "a2-0172",
+      "a2-0167",
+      "a2-0168",
+      "a2-0188",
+      "a2-0164",
+      "a2-0166",
+      "a2-0165",
+      "a2-0163"
+    ]
+  },
+  {
+    "id": "a2-b05-p2",
+    "block": 5,
+    "text": "På lørdag skulle vi på fest hos sjefen min. Mannen min fant [[a2-0175|dressen]] sin i skapet, der den hadde [[a2-0193|hengt]] i to år. Jeg [[a2-0187|strøk]] skjorta hans, men en [[a2-0189|knapp]] manglet, så han måtte [[a2-0180|skifte]] skjorte. Det gamle [[a2-0171|beltet]] hans var for kort, så han kjøpte et nytt. Da han var ferdig, sa jeg: «Du er virkelig [[a2-0170|kjekk]]!» Selv visste jeg ikke hva jeg skulle [[a2-0196|ha på meg]]. Jeg ville ikke [[a2-0173|se ut]] som alle de andre. Til slutt sa mannen min: «Den blå kjolen [[a2-0169|kler]] deg best.»",
+    "targets": [
+      "a2-0175",
+      "a2-0193",
+      "a2-0187",
+      "a2-0189",
+      "a2-0180",
+      "a2-0171",
+      "a2-0170",
+      "a2-0196",
+      "a2-0173",
+      "a2-0169"
+    ]
+  },
+  {
+    "id": "a2-b05-p3",
+    "block": 5,
+    "text": "Bestefaren min er 80 år. Han har hvitt [[a2-0192|skjegg]] og store [[a2-0179|briller]]. Han [[a2-0176|veier]] litt for mye, og legen sier at han må passe på [[a2-0197|vekten]]. På en vegg i kjøkkenet har han merker for [[a2-0195|høyden]] til alle barna i familien. Bestemor er liten og [[a2-0181|tynn]], lett som en fugl, og om vinteren er hun ofte litt [[a2-0199|blek]]. Hun har [[a2-0194|krøllete]], grått hår, og jeg synes hun er veldig [[a2-0177|vakker]]. Hun har alltid på seg en gammel [[a2-0182|ring]], og hun elsker [[a2-0183|smykker]].",
+    "targets": [
+      "a2-0192",
+      "a2-0179",
+      "a2-0176",
+      "a2-0197",
+      "a2-0195",
+      "a2-0181",
+      "a2-0199",
+      "a2-0194",
+      "a2-0177",
+      "a2-0182",
+      "a2-0183"
+    ]
+  },
+  {
+    "id": "a2-b05-p4",
+    "block": 5,
+    "text": "I dag hadde jeg time hos [[a2-0200|frisøren]]. Hun [[a2-0198|klippet]] håret mitt kort. Jeg vet ikke hva som er på [[a2-0190|moten]] i år, men jeg liker den nye [[a2-0191|stilen]] min. Da jeg gikk ut, regnet det. Jeg hadde [[a2-0174|regnjakke]], men ingen [[a2-0185|paraply]], så det nye håret mitt ble helt ødelagt. Jeg kom hjem og [[a2-0184|tok av meg]] alle klærne, også [[a2-0178|undertøyet]], og dusjet lenge. Klærne [[a2-0193|hang]] på badet hele kvelden. I [[a2-0186|lomma]] på jakka fant jeg kvitteringen: 800 kroner for en time!",
+    "targets": [
+      "a2-0200",
+      "a2-0198",
+      "a2-0190",
+      "a2-0191",
+      "a2-0174",
+      "a2-0185",
+      "a2-0184",
+      "a2-0178",
+      "a2-0193",
+      "a2-0186"
+    ]
+  },
+  {
+    "id": "a2-b06-p1",
+    "block": 6,
+    "text": "For en uke siden ble jeg [[a2-0202|forkjølet]]. Først var jeg [[a2-0240|sår]] i halsen, og så begynte jeg å [[a2-0203|hoste]]. Om kvelden fikk jeg høy [[a2-0205|feber]]. Dagen etter ringte jeg legen og [[a2-0208|bestilte time]]. Legen sa at det var [[a2-0206|influensa]], og jeg ble [[a2-0207|sykmeldt]] i fem dager. Hun ga meg også en [[a2-0219|resept]] på noen [[a2-0220|tabletter]] som skulle hjelpe. Nå har jeg det bedre, men jeg er veldig [[a2-0221|sliten]] og sover mye. Kollegene mine sendte meg en melding: «[[a2-0236|God bedring]]!» Jeg håper at jeg [[a2-0222|blir bra]] til mandag.",
+    "targets": [
+      "a2-0202",
+      "a2-0240",
+      "a2-0203",
+      "a2-0205",
+      "a2-0208",
+      "a2-0206",
+      "a2-0207",
+      "a2-0219",
+      "a2-0220",
+      "a2-0221",
+      "a2-0236",
+      "a2-0222"
+    ]
+  },
+  {
+    "id": "a2-b06-p2",
+    "block": 6,
+    "text": "I går [[a2-0209|skadet]] sønnen min seg da han syklet hjem fra skolen. Han syklet for fort og traff en bil som sto stille. Han [[a2-0218|blødde]] fra hodet, og det var [[a2-0213|blod]] på hele genseren. Han sa at han var [[a2-0212|svimmel]], så jeg ringte etter en [[a2-0217|ambulanse]]. De kjørte oss til [[a2-0215|legevakta]]. Der sa legen at [[a2-0211|skaden]] ikke var [[a2-0235|alvorlig]]. Han hadde ikke [[a2-0214|brukket]] noe, men [[a2-0225|skulderen]] gjorde vondt, og han hadde sterke [[a2-0210|smerter]]. Legen satte et [[a2-0238|plaster]] på hodet hans. Da vi kom hjem, var armen hans vond og [[a2-0226|svak]].",
+    "targets": [
+      "a2-0209",
+      "a2-0218",
+      "a2-0213",
+      "a2-0212",
+      "a2-0217",
+      "a2-0215",
+      "a2-0211",
+      "a2-0235",
+      "a2-0214",
+      "a2-0225",
+      "a2-0210",
+      "a2-0238",
+      "a2-0226"
+    ]
+  },
+  {
+    "id": "a2-b06-p3",
+    "block": 6,
+    "text": "En gang i året går jeg til legen for å snakke om [[a2-0201|helsa]] mi. Hun har mange [[a2-0223|pasienter]], så jeg må ofte vente litt. I dag [[a2-0224|undersøkte]] hun meg og spurte om mye. «[[a2-0233|Røyker]] du?» «Nei, aldri.» «Drikker du [[a2-0232|alkohol]]?» «Bare et glass vin i helgene.» «Og [[a2-0234|søvnen]]?» «Ikke så god. Jeg har mye [[a2-0237|stress]] på jobben.» Legen sa at [[a2-0231|trening]] er bra for både kroppen og [[a2-0229|hjernen]]. «Gå en tur hver dag, og husk å [[a2-0228|puste]] rolig når du har mye å gjøre. Det er den beste medisinen mot mange [[a2-0204|sykdommer]].»",
+    "targets": [
+      "a2-0201",
+      "a2-0223",
+      "a2-0224",
+      "a2-0233",
+      "a2-0232",
+      "a2-0234",
+      "a2-0237",
+      "a2-0231",
+      "a2-0229",
+      "a2-0228",
+      "a2-0204"
+    ]
+  },
+  {
+    "id": "a2-b06-p4",
+    "block": 6,
+    "text": "Da søstera mi var [[a2-0230|gravid]], var hun [[a2-0216|kvalm]] hver morgen de første ukene og kunne ikke spise frokost. Noen ganger ble hun så [[a2-0212|svimmel]] at hele rommet gikk rundt. Hun var ofte [[a2-0221|sliten]] og la seg klokka åtte, men hun sa at hun aldri hadde hatt så fin [[a2-0227|hud]]. Hun sluttet med [[a2-0232|alkohol]] og gikk på [[a2-0231|trening]] to ganger i uka. Legen [[a2-0224|undersøkte]] henne en gang i måneden. I går ettermiddag ringte mannen hennes: De var på vei til sykehuset. Det tok tolv timer, og hun hadde sterke [[a2-0210|smerter]]. Men klokka fem i morges [[a2-0239|fødte]] hun en liten, frisk gutt. Begge har det bra.",
+    "targets": [
+      "a2-0230",
+      "a2-0216",
+      "a2-0212",
+      "a2-0221",
+      "a2-0227",
+      "a2-0232",
+      "a2-0231",
+      "a2-0224",
+      "a2-0210",
+      "a2-0239"
+    ]
+  },
+  {
+    "id": "a2-b07-p1",
+    "block": 7,
+    "text": "Ali kom til Norge for tre år siden. Han studerte i fire år og har [[a2-0249|utdanning]] som lærer. Han har også kjørt buss i ti år, så han har lang [[a2-0248|erfaring]] som sjåfør. Det første året var han [[a2-0257|arbeidsledig]]. I vinter [[a2-0244|søkte]] han på mange [[a2-0243|stillinger]], og han skrev minst tjue [[a2-0245|søknader]]. Endelig ble han invitert til et [[a2-0246|intervju]] hos et stort firma i Bergen. [[a2-0250|Arbeidsgiveren]] likte ham og ville [[a2-0251|ansette]] ham med en gang. I går fikk han [[a2-0264|kontrakten]]: Han skal jobbe [[a2-0253|heltid]], 37,5 timer i uka.",
+    "targets": [
+      "a2-0249",
+      "a2-0248",
+      "a2-0257",
+      "a2-0244",
+      "a2-0243",
+      "a2-0245",
+      "a2-0246",
+      "a2-0250",
+      "a2-0251",
+      "a2-0264",
+      "a2-0253"
+    ]
+  },
+  {
+    "id": "a2-b07-p2",
+    "block": 7,
+    "text": "Nå har jeg jobbet i to måneder i en [[a2-0261|bedrift]] som selger møbler. [[a2-0260|Lederen]] min heter Kari, og hun er veldig hyggelig. Vi jobber i små [[a2-0262|grupper]], og vi [[a2-0259|samarbeider]] godt. Jeg har mange [[a2-0256|oppgaver]], men den viktigste er å [[a2-0252|sørge for]] at kundene får svar samme dag. Jeg er også [[a2-0247|ansvarlig]] for to nye kolleger. Det er et stort [[a2-0258|ansvar]], men jeg liker det. [[a2-0270|Målet]] vårt i år er å få flere kunder. Hvis vi [[a2-0267|lykkes]], blir Kari glad.",
+    "targets": [
+      "a2-0261",
+      "a2-0260",
+      "a2-0262",
+      "a2-0259",
+      "a2-0256",
+      "a2-0252",
+      "a2-0247",
+      "a2-0258",
+      "a2-0270",
+      "a2-0267"
+    ]
+  },
+  {
+    "id": "a2-b07-p3",
+    "block": 7,
+    "text": "Broren min er [[a2-0271|håndverker]], og han liker [[a2-0265|yrket]] sitt. Han jobber i et lite [[a2-0263|firma]] som pusser opp gamle hus. Om våren og sommeren er det mye å gjøre, og han jobber ofte [[a2-0273|overtid]]. Kona hans er [[a2-0272|selger]] i en butikk. Hun jobbet [[a2-0254|deltid]] før, bare tre dager i uka, men nå jobber hun [[a2-0255|skift]]: noen uker om dagen og noen uker om kvelden. Det [[a2-0274|fungerer]] [[a2-0278|egentlig]] ganske bra, sier de. Men i fjor var hun så sliten at hun ville [[a2-0276|si opp]]. Nå har hun mer fritid, og hun [[a2-0266|klarer]] det fint.",
+    "targets": [
+      "a2-0271",
+      "a2-0265",
+      "a2-0263",
+      "a2-0273",
+      "a2-0272",
+      "a2-0254",
+      "a2-0255",
+      "a2-0274",
+      "a2-0278",
+      "a2-0276",
+      "a2-0266"
+    ]
+  },
+  {
+    "id": "a2-b07-p4",
+    "block": 7,
+    "text": "Faren min ble [[a2-0268|pensjonist]] i fjor etter 40 år som lærer. Han trodde at alle dagene ville bli [[a2-0280|like]] og kjedelige. [[a2-0278|Egentlig]] ville han bare hvile og lese aviser. Men nå jobber han [[a2-0269|frivillig]] på biblioteket to dager i uka. Det er en hyggelig [[a2-0242|arbeidsplass]]. [[a2-0256|Oppgavene]] hans er å lese for barna og hjelpe dem med leksene. Han har lang [[a2-0248|erfaring]] med barn, så det passer ham godt. [[a2-0279|I tillegg]] hjelper han naboene i hagen. Han må ta noen [[a2-0241|piller]] for hjertet hver morgen, men han vil [[a2-0275|fortsette]] så lenge han kan. «Du er [[a2-0277|vel]] ikke sliten?» spør jeg. «Aldri!» ler han.",
+    "targets": [
+      "a2-0268",
+      "a2-0280",
+      "a2-0278",
+      "a2-0269",
+      "a2-0242",
+      "a2-0256",
+      "a2-0248",
+      "a2-0279",
+      "a2-0241",
+      "a2-0275",
+      "a2-0277"
+    ]
+  },
+  {
+    "id": "a2-b08-p1",
+    "block": 8,
+    "text": "Jonas er [[a2-0281|ingeniør]] og jobber på en stor [[a2-0282|fabrikk]] utenfor byen. Han er leder for en [[a2-0285|avdeling]] med åtte personer, og akkurat nå jobber de med et nytt [[a2-0283|prosjekt]]. Jonas liker jobben, fordi [[a2-0286|arbeidstiden]] er [[a2-0284|fleksibel]]: Han kan begynne klokka sju eller klokka ni. Firmaet [[a2-0287|tilbyr]] også gratis lunsj til alle. I [[a2-0288|lunsjpausen]] spiser han sammen med kollegene sine. En [[a2-0320|normal]] dag slutter han klokka fire og henter barna i barnehagen. Han synes at det er en [[a2-0319|fantastisk]] arbeidsplass.",
+    "targets": [
+      "a2-0281",
+      "a2-0282",
+      "a2-0285",
+      "a2-0283",
+      "a2-0286",
+      "a2-0284",
+      "a2-0287",
+      "a2-0288",
+      "a2-0320",
+      "a2-0319"
+    ]
+  },
+  {
+    "id": "a2-b08-p2",
+    "block": 8,
+    "text": "I Norge går nesten alle unge på [[a2-0293|videregående skole]] i tre år. Etterpå kan de studere på et [[a2-0289|universitet]] eller en [[a2-0290|høyskole]]. Nina studerer for å bli sykepleier, og hun har mange forskjellige [[a2-0292|fag]]. I går hadde hun en stor [[a2-0294|eksamen]]. Hun var redd for å [[a2-0296|stryke]], men hun [[a2-0291|besto]] og fikk en veldig god [[a2-0297|karakter]]. Læreren hennes sa at hun er en [[a2-0298|dyktig]] student med mye [[a2-0300|kunnskap]] om kroppen og om sykdommer. Nå skal hun ha fri i to uker.",
+    "targets": [
+      "a2-0293",
+      "a2-0289",
+      "a2-0290",
+      "a2-0292",
+      "a2-0294",
+      "a2-0296",
+      "a2-0291",
+      "a2-0297",
+      "a2-0298",
+      "a2-0300"
+    ]
+  },
+  {
+    "id": "a2-b08-p3",
+    "block": 8,
+    "text": "Klassen vår har et lyst [[a2-0313|klasserom]] i tredje etasje. I dag lærte vi om [[a2-0304|grammatikk]]. Læreren ga oss en kort [[a2-0312|tekst]], men jeg [[a2-0311|skjønte]] ikke alle ordene. Jeg brukte en [[a2-0310|ordbok]], men det hjalp ikke alltid. «Hva [[a2-0309|betyr]] den siste [[a2-0307|setningen]] på side to?» spurte jeg. Læreren [[a2-0302|forklarte]] det med et bilde, og [[a2-0299|forklaringen]] var veldig god. Hun sa at mange ord har flere [[a2-0308|betydninger]]. På fredag skal vi ha en liten [[a2-0295|prøve]] på tjue minutter, så nå må jeg øve hver kveld.",
+    "targets": [
+      "a2-0313",
+      "a2-0304",
+      "a2-0312",
+      "a2-0311",
+      "a2-0310",
+      "a2-0309",
+      "a2-0307",
+      "a2-0302",
+      "a2-0299",
+      "a2-0308",
+      "a2-0295"
+    ]
+  },
+  {
+    "id": "a2-b08-p4",
+    "block": 8,
+    "text": "[[a2-0306|Morsmålet]] mitt er engelsk, og jeg har [[a2-0315|lært meg]] norsk på tre år. Det vanskeligste er [[a2-0301|uttalen]]. Mange ord [[a2-0316|uttaler]] jeg feil, og folk må ofte spørre hva jeg sier. I tillegg snakker alle [[a2-0305|dialekt]]! [[a2-0314|Rektoren]] på skolen til sønnen min kommer fra Bergen, og først skjønte jeg nesten ingenting når han snakket. Men en venn hjalp meg med å [[a2-0303|finne ut]] at «kjekt» i Bergen ofte betyr «fint». [[a2-0317|Faktisk]] er det ikke så vanskelig. «Du lærer det [[a2-0318|sikkert]] snart», sier læreren min. «Det er helt [[a2-0320|normalt]] å ikke forstå alt med en gang.»",
+    "targets": [
+      "a2-0306",
+      "a2-0315",
+      "a2-0301",
+      "a2-0316",
+      "a2-0305",
+      "a2-0314",
+      "a2-0303",
+      "a2-0317",
+      "a2-0318",
+      "a2-0320"
+    ]
+  },
+  {
+    "id": "a2-b09-p1",
+    "block": 9,
+    "text": "I høst begynte jeg på et [[a2-0322|norskkurs]] om kvelden. Vi er tolv elever fra ti forskjellige land, og alle er på samme [[a2-0323|nivå]]. Vi bruker en [[a2-0325|lærebok]] med mange [[a2-0327|øvelser]]. Læreren snakker sakte og [[a2-0360|tydelig]], og hun [[a2-0329|gjentar]] de vanskelige ordene mange ganger. Vi får ikke [[a2-0326|oversette]] alt til engelsk. Det er ikke lett å [[a2-0328|konsentrere seg]] etter en lang dag på jobben, men jeg er [[a2-0324|nysgjerrig]] og vil lære mer. Hver fredag har vi en [[a2-0359|felles]] lunsj. Neste år vil jeg begynne på et [[a2-0321|studium]] ved universitetet.",
+    "targets": [
+      "a2-0322",
+      "a2-0323",
+      "a2-0325",
+      "a2-0327",
+      "a2-0360",
+      "a2-0329",
+      "a2-0326",
+      "a2-0328",
+      "a2-0324",
+      "a2-0359",
+      "a2-0321"
+    ]
+  },
+  {
+    "id": "a2-b09-p2",
+    "block": 9,
+    "text": "I sommer var vi på [[a2-0330|reise]] i Spania. Vi hadde [[a2-0356|booket]] billettene lenge før. På [[a2-0331|flyplassen]] så mannen min at han hadde glemt [[a2-0332|passet]] sitt hjemme! Han måtte kjøre hjem og hente det. Men [[a2-0338|avgangen]] var [[a2-0352|forsinket]], så vi rakk flyet. [[a2-0333|Bagasjen]] vår var for tung, for den store [[a2-0335|kofferten]] var full av klær. Vi satt på tre [[a2-0337|seter]] ved siden av hverandre og [[a2-0334|fløy]] i fire timer. Det var første gang barna var i [[a2-0355|utlandet]]. [[a2-0339|Ankomsten]] var klokka elleve om kvelden, så barna sov i bilen til hotellet.",
+    "targets": [
+      "a2-0330",
+      "a2-0356",
+      "a2-0331",
+      "a2-0332",
+      "a2-0338",
+      "a2-0352",
+      "a2-0333",
+      "a2-0335",
+      "a2-0337",
+      "a2-0334",
+      "a2-0355",
+      "a2-0339"
+    ]
+  },
+  {
+    "id": "a2-b09-p3",
+    "block": 9,
+    "text": "Hver morgen tar jeg [[a2-0343|T-banen]], som går under byen, til jobben. Jeg [[a2-0351|går av]] på den tredje stasjonen og venter på [[a2-0344|trikken]] på [[a2-0348|holdeplassen]] der. Den kjører en fin [[a2-0342|rute]] gjennom byen, og [[a2-0340|underveis]] leser jeg avisa. Men i et stort [[a2-0350|kryss]] ved stasjonen er det ofte mye [[a2-0349|trafikk]], og da står vi stille. I dag gikk jeg derfor til fots [[a2-0358|i stedet for]] å vente. [[a2-0353|Fortauet]] var fullt av folk, men jeg [[a2-0336|kom fram]] klokka ni. Da jeg var [[a2-0341|framme]], var kaffen på kontoret allerede ferdig.",
+    "targets": [
+      "a2-0343",
+      "a2-0351",
+      "a2-0344",
+      "a2-0348",
+      "a2-0342",
+      "a2-0340",
+      "a2-0350",
+      "a2-0349",
+      "a2-0358",
+      "a2-0353",
+      "a2-0336",
+      "a2-0341"
+    ]
+  },
+  {
+    "id": "a2-b09-p4",
+    "block": 9,
+    "text": "Jeg tok [[a2-0354|førerkort]] i fjor, men i byen kjører jeg ikke så mye. Det er mye [[a2-0349|trafikk]], og det er vanskelig å [[a2-0345|parkere]]. En [[a2-0346|parkeringsplass]] ved kontoret koster 200 kroner om dagen, så jeg tar [[a2-0357|nok]] T-banen i morgen også. Men i helgen kjører vi til hytta. Først må vi ta [[a2-0347|ferja]]. Den går hver time, men om sommeren er den ofte full, så vi [[a2-0356|booker]] plass før vi drar. Så kommer vi til et stort [[a2-0350|kryss]], og der kjører vi til venstre. [[a2-0340|Underveis]] spiser barna boller i bilen. Etter tre timer er vi [[a2-0341|framme]].",
+    "targets": [
+      "a2-0354",
+      "a2-0349",
+      "a2-0345",
+      "a2-0346",
+      "a2-0357",
+      "a2-0347",
+      "a2-0356",
+      "a2-0350",
+      "a2-0340",
+      "a2-0341"
+    ]
+  },
+  {
+    "id": "a2-b10-p1",
+    "block": 10,
+    "text": "I sommer kjørte vi mot [[a2-0382|vest]], der sola går ned, for å se de store [[a2-0369|fjordene]] og den vakre [[a2-0373|naturen]]. Det var mange [[a2-0361|turister]] der, både fra Norge og fra andre land. [[a2-0362|Avstanden]] fra Oslo til Bergen er omtrent 460 [[a2-0363|kilometer]], og bilen brukte mye [[a2-0372|bensin]]. Vi [[a2-0368|overnattet]] på et lite hotell ved vannet, med utsikt over fjellene. Etterpå kjørte vi i [[a2-0371|retning]] Trondheim, mot [[a2-0385|nord]], og det ble kaldere for hver time. Neste år vil vi kjøre over [[a2-0367|grensen]] til Sverige.",
+    "targets": [
+      "a2-0382",
+      "a2-0369",
+      "a2-0373",
+      "a2-0361",
+      "a2-0362",
+      "a2-0363",
+      "a2-0372",
+      "a2-0368",
+      "a2-0371",
+      "a2-0385",
+      "a2-0367"
+    ]
+  },
+  {
+    "id": "a2-b10-p2",
+    "block": 10,
+    "text": "I går sa [[a2-0380|værmeldingen]] at det skulle komme [[a2-0376|storm]] med sterk vind. Om morgenen var det så mye [[a2-0375|tåke]] at jeg nesten ikke så bussen. Det var kaldt ute, og alt var [[a2-0389|fuktig]]: klærne, håret og sykkelen. [[a2-0374|Temperaturen]] [[a2-0377|falt]] fra åtte til to grader. Om ettermiddagen begynte det å regne, og vi hørte [[a2-0379|torden]] over fjellet. Om kvelden ble gatene [[a2-0378|glatte]] av is. Nå er det stille igjen. [[a2-0381|Himmelen]] er klar, og vi kan se mange [[a2-0386|stjerner]]. «Visste du at [[a2-0387|månen]] går rundt [[a2-0388|jorda]]?» spør sønnen min.",
+    "targets": [
+      "a2-0380",
+      "a2-0376",
+      "a2-0375",
+      "a2-0389",
+      "a2-0374",
+      "a2-0377",
+      "a2-0379",
+      "a2-0378",
+      "a2-0381",
+      "a2-0386",
+      "a2-0387",
+      "a2-0388"
+    ]
+  },
+  {
+    "id": "a2-b10-p3",
+    "block": 10,
+    "text": "I går [[a2-0398|diskuterte]] vi hvordan det er å bo i Norge. Alle i klassen er [[a2-0365|utlendinger]], og læreren sa at vi skulle [[a2-0396|sammenligne]] [[a2-0364|nordmenn]] med folk i landet vi kommer fra. Ali sa: «[[a2-0391|Etter min mening]] er norske folk litt stille.» Maria svarte: «[[a2-0393|Det kommer an på]] hvem du snakker med. Jeg vil [[a2-0390|heller]] si at de er rolige. [[a2-0392|Uansett]] hvor du kommer fra, blir de hyggelige når de kjenner deg.» Jeg sa: «Selv om det regner mye her, liker jeg [[a2-0394|likevel]] Norge.» Til slutt sa læreren: «Har noen noe mer å si? [[a2-0395|Ellers]] tar vi pause nå.»",
+    "targets": [
+      "a2-0398",
+      "a2-0365",
+      "a2-0396",
+      "a2-0364",
+      "a2-0391",
+      "a2-0393",
+      "a2-0390",
+      "a2-0392",
+      "a2-0394",
+      "a2-0395"
+    ]
+  },
+  {
+    "id": "a2-b10-p4",
+    "block": 10,
+    "text": "I fjor høst ville vi reise til Kristiansand. Vi [[a2-0397|bestemte oss]] for å reise med buss, og vi [[a2-0366|gikk på]] bussen klokka seks om morgenen. Det var bare ti [[a2-0370|passasjerer]]. Gjennom vinduet så vi sola komme opp i [[a2-0383|øst]]. Sjåføren kjørte sakte, for veien var [[a2-0378|glatt]], men vi følte oss [[a2-0400|trygge]]. Bussen kjørte mot [[a2-0384|sør]], og det ble varmere og varmere. Ved veien så vi et [[a2-0399|dødt]] dyr, og barna ble triste. Etter fem timer var vi framme. Der var [[a2-0374|temperaturen]] mye høyere enn hjemme. Om sommeren er det mange [[a2-0361|turister]] i byen, men nå var alt stille.",
+    "targets": [
+      "a2-0397",
+      "a2-0366",
+      "a2-0370",
+      "a2-0383",
+      "a2-0378",
+      "a2-0400",
+      "a2-0384",
+      "a2-0399",
+      "a2-0374",
+      "a2-0361"
+    ]
+  },
+  {
+    "id": "a2-b11-p1",
+    "block": 11,
+    "text": "På lørdag gikk vi tur i en [[a2-0405|dal]] ved fjellet. Der er det ei [[a2-0402|elv]] med kaldt, klart vann. Vi gikk opp en lang [[a2-0406|bakke]]. Det hadde regnet om natta, så [[a2-0410|gresset]] var [[a2-0414|vått]], og det var [[a2-0440|farlig]] å gå på de glatte [[a2-0407|steinene]]. Oppe på fjellet så vi en blå [[a2-0403|innsjø]], og helt i vest kunne vi se [[a2-0401|havet]] og noen små [[a2-0404|øyer]]. Vi satt lenge der og spiste matpakkene våre. Etterpå tok vi med oss alt søppelet hjem, for vi vil ha et rent [[a2-0416|miljø]].",
+    "targets": [
+      "a2-0405",
+      "a2-0402",
+      "a2-0406",
+      "a2-0410",
+      "a2-0414",
+      "a2-0440",
+      "a2-0407",
+      "a2-0403",
+      "a2-0401",
+      "a2-0404",
+      "a2-0416"
+    ]
+  },
+  {
+    "id": "a2-b11-p2",
+    "block": 11,
+    "text": "Onkelen min er [[a2-0421|bonde]] og har en stor [[a2-0419|gård]] på landet. Han har tjue [[a2-0412|kyr]], som gir melk hver dag, og mange [[a2-0413|sauer]]. Om sommeren går dyrene på fjellet. I år har sommeren vært veldig [[a2-0408|tørr]]. Det har nesten ikke regnet, så han må [[a2-0415|vanne]] [[a2-0422|plantene]] hver dag. I dag er det [[a2-0420|overskyet]], og han håper på regn. [[a2-0417|Lufta]] på landet er ren og frisk, og jeg elsker å være der. Om høsten blir [[a2-0411|bladene]] på trærne gule og røde. Det er den [[a2-0418|årstiden]] jeg liker best.",
+    "targets": [
+      "a2-0421",
+      "a2-0419",
+      "a2-0412",
+      "a2-0413",
+      "a2-0408",
+      "a2-0415",
+      "a2-0422",
+      "a2-0420",
+      "a2-0417",
+      "a2-0411",
+      "a2-0418"
+    ]
+  },
+  {
+    "id": "a2-b11-p3",
+    "block": 11,
+    "text": "I klassen snakket vi om [[a2-0423|klimaet]]: Det blir varmere og varmere på jorda. Læreren sa at vi må [[a2-0409|ta vare på]] naturen, og at vi kan [[a2-0438|velge]] å sykle i stedet for å kjøre bil. Ali mente at det er [[a2-0440|farlig]] å sykle i byen. «Du [[a2-0436|tar feil]]», sa Maria. «Hvis alle sykler, blir det tryggere. [[a2-0435|Dessuten]] er det sunt, og [[a2-0417|lufta]] i byen blir bedre.» «Du mener [[a2-0437|altså]] at jeg skal selge bilen min?» spurte Ali. «Ja», sa Maria. «Kanskje du [[a2-0434|har rett]]», sa Ali. Til slutt [[a2-0439|bestemte]] klassen at alle skal sykle til skolen en dag i uka.",
+    "targets": [
+      "a2-0423",
+      "a2-0409",
+      "a2-0438",
+      "a2-0440",
+      "a2-0436",
+      "a2-0435",
+      "a2-0417",
+      "a2-0437",
+      "a2-0434",
+      "a2-0439"
+    ]
+  },
+  {
+    "id": "a2-b11-p4",
+    "block": 11,
+    "text": "Familien vår har mange forskjellige [[a2-0424|interesser]]. Om morgenen [[a2-0432|jogger]] jeg i parken. Jeg elsker [[a2-0427|kunst]], og i helgene går jeg ofte på [[a2-0428|museum]]. Nå er det en ny [[a2-0429|utstilling]] med bilder av norsk natur. Mannen min går heller på [[a2-0431|teater]]. Sønnen vår spiller fotball, og i går [[a2-0426|tapte]] de 0–5. Han var trist, men han vil ikke [[a2-0430|gi opp]]. Det er mange [[a2-0425|aktiviteter]] hver uke, så på søndager vil vi bare være hjemme og [[a2-0433|slappe av]].",
+    "targets": [
+      "a2-0424",
+      "a2-0432",
+      "a2-0427",
+      "a2-0428",
+      "a2-0429",
+      "a2-0431",
+      "a2-0426",
+      "a2-0430",
+      "a2-0425",
+      "a2-0433"
+    ]
+  },
+  {
+    "id": "a2-b12-p1",
+    "block": 12,
+    "text": "Dattera mi har spilt [[a2-0468|håndball]] i tre år. Hun er [[a2-0465|medlem]] i en [[a2-0462|klubb]] i byen. [[a2-0455|Laget]] hennes har trening to ganger i uka. [[a2-0460|Treneren]] deres var selv en god [[a2-0456|spiller]] før. På lørdag spilte de en viktig [[a2-0454|kamp]] mot Bergen, og hele familien satt der og [[a2-0443|heiet]] på henne. De [[a2-0459|slo]] dem 25–20! Nå vil de [[a2-0463|melde seg på]] en stor [[a2-0458|konkurranse]] i Sverige til sommeren.",
+    "targets": [
+      "a2-0468",
+      "a2-0465",
+      "a2-0462",
+      "a2-0455",
+      "a2-0460",
+      "a2-0456",
+      "a2-0454",
+      "a2-0443",
+      "a2-0459",
+      "a2-0463",
+      "a2-0458"
+    ]
+  },
+  {
+    "id": "a2-b12-p2",
+    "block": 12,
+    "text": "Broren min er veldig [[a2-0442|interessert]] i musikk og kan spille mange [[a2-0444|instrumenter]]. Som barn lærte han piano. Nå spiller han i et [[a2-0448|band]] med tre venner, og han har alltid [[a2-0445|gitaren]] på ryggen. De har blitt ganske [[a2-0461|populære]], og i fjor vant de en [[a2-0458|konkurranse]] for unge folk. I sommer skal de spille på en stor [[a2-0467|festival]]. De spiller også musikk til en [[a2-0441|forestilling]] på teateret i byen. Før hver konsert er han litt [[a2-0480|usikker]]: Er vi gode nok? Nå skriver han en ny sang. Han [[a2-0452|holder på med]] den hver kveld.",
+    "targets": [
+      "a2-0442",
+      "a2-0444",
+      "a2-0448",
+      "a2-0445",
+      "a2-0461",
+      "a2-0458",
+      "a2-0467",
+      "a2-0441",
+      "a2-0480",
+      "a2-0452"
+    ]
+  },
+  {
+    "id": "a2-b12-p3",
+    "block": 12,
+    "text": "I familien vår har alle en hobby. Bestemor [[a2-0451|strikker]] gensere til hele familien, [[a2-0457|baker]] brød hver lørdag og spiller på et gammelt [[a2-0447|piano]] om kvelden. Bestefar liker å [[a2-0446|fiske]] i innsjøen ved hytta, og han [[a2-0466|samler på]] fine steiner. Tante Lise leser lange [[a2-0449|romaner]] og skriver korte [[a2-0450|dikt]] selv. En gang møtte hun en kjent [[a2-0453|forfatter]] på biblioteket. Onkelen min [[a2-0464|fotograferer]] fugler, og bildene hans er veldig [[a2-0461|populære]] på [[a2-0470|nettet]].",
+    "targets": [
+      "a2-0451",
+      "a2-0457",
+      "a2-0447",
+      "a2-0446",
+      "a2-0466",
+      "a2-0449",
+      "a2-0450",
+      "a2-0453",
+      "a2-0464",
+      "a2-0461",
+      "a2-0470"
+    ]
+  },
+  {
+    "id": "a2-b12-p4",
+    "block": 12,
+    "text": "I januar meldte jeg meg inn på et [[a2-0469|treningssenter]]. For å bestille timer må man [[a2-0472|laste ned]] en [[a2-0474|app]]. I går prøvde jeg å [[a2-0477|logge inn]], men jeg hadde glemt [[a2-0476|passordet]]. Etterpå var mobilen tom for strøm, så jeg måtte [[a2-0473|lade]] den. [[a2-0475|Skjermen]] er dessuten så liten at det er nesten [[a2-0479|umulig]] å lese noe. Kan jeg ikke bare bruke [[a2-0471|nettsiden]]? Det er [[a2-0478|jo]] mye lettere på datamaskinen.",
+    "targets": [
+      "a2-0469",
+      "a2-0472",
+      "a2-0474",
+      "a2-0477",
+      "a2-0476",
+      "a2-0473",
+      "a2-0475",
+      "a2-0479",
+      "a2-0471",
+      "a2-0478"
+    ]
+  },
+  {
+    "id": "a2-b13-p1",
+    "block": 13,
+    "text": "I går skulle jeg skrive et viktig [[a2-0509|dokument]] til jobben. Jeg skrev i to timer, men jeg glemte å [[a2-0489|lagre]]. Plutselig ble skjermen svart: [[a2-0481|Batteriet]] var tomt! Da datamaskinen var på igjen, fant jeg ikke teksten. Jeg [[a2-0508|søkte etter]] den i en time. Til slutt sendte jeg en [[a2-0510|e-post]] til en kollega. Hun svarte: «Åpne [[a2-0495|programmet]] igjen og [[a2-0482|klikk]] på den lille knappen til venstre.» Det [[a2-0507|virket]]! Teksten var der. Nå har jeg [[a2-0498|skrevet ut]] alt på papir, og jeg har [[a2-0496|slettet]] mange gamle bilder, så datamaskinen har mer plass.",
+    "targets": [
+      "a2-0509",
+      "a2-0489",
+      "a2-0481",
+      "a2-0508",
+      "a2-0510",
+      "a2-0495",
+      "a2-0482",
+      "a2-0507",
+      "a2-0498",
+      "a2-0496"
+    ]
+  },
+  {
+    "id": "a2-b13-p2",
+    "block": 13,
+    "text": "Søstera mi elsker [[a2-0492|sosiale medier]]. Hun [[a2-0503|legger ut]] bilder og [[a2-0499|videoer]] av alt hun gjør. I fjor kjøpte hun et dyrt [[a2-0500|kamera]], for alle bildene må være [[a2-0519|perfekte]]. Mange [[a2-0506|brukere]] skriver [[a2-0502|kommentarer]] og [[a2-0501|deler]] bildene hennes. Men det er også mye [[a2-0494|reklame]] der, og det liker jeg ikke. Om kvelden ser hun på bildene på [[a2-0504|nettbrettet]] sitt. Selv liker jeg gamle bilder på papir bedre enn [[a2-0493|digitale]] bilder.",
+    "targets": [
+      "a2-0492",
+      "a2-0503",
+      "a2-0499",
+      "a2-0500",
+      "a2-0519",
+      "a2-0506",
+      "a2-0502",
+      "a2-0501",
+      "a2-0494",
+      "a2-0504",
+      "a2-0493"
+    ]
+  },
+  {
+    "id": "a2-b13-p3",
+    "block": 13,
+    "text": "I går fikk jeg en [[a2-0505|tekstmelding]] på mobilen fra en gammel venn. Vi hadde ikke hatt [[a2-0486|kontakt]] på fem år. Han skrev: «Jeg har en stor [[a2-0488|nyhet]]: Jeg skal flytte til Oslo!» Om kvelden ringte jeg ham, og vi hadde en lang [[a2-0483|samtale]]. Vi [[a2-0484|pratet]] om gamle dager. Han har lest en [[a2-0490|artikkel]] om byen, og han ser på en norsk [[a2-0497|serie]] for å lære språket. Han tror at Oslo er helt [[a2-0520|annerledes]] enn byen han bor i nå. Til slutt sa jeg: «[[a2-0487|Ta kontakt]] når du kommer! Hvis jeg ikke svarer, kan du legge igjen en [[a2-0485|beskjed]].»",
+    "targets": [
+      "a2-0505",
+      "a2-0486",
+      "a2-0488",
+      "a2-0483",
+      "a2-0484",
+      "a2-0490",
+      "a2-0497",
+      "a2-0520",
+      "a2-0487",
+      "a2-0485"
+    ]
+  },
+  {
+    "id": "a2-b13-p4",
+    "block": 13,
+    "text": "Når man flytter til en ny [[a2-0511|kommune]], må man [[a2-0517|melde]] fra om den nye adressen. Det gjør man på et [[a2-0514|offentlig]] kontor eller på nettet. Først må man [[a2-0516|fylle ut]] et [[a2-0512|skjema]] med navn, adresse og [[a2-0515|personnummer]]. Husk også [[a2-0513|underskriften]] din! Hvis du går til kontoret, må du vise [[a2-0518|legitimasjon]], for eksempel pass eller førerkort, og ta med alle viktige [[a2-0509|dokumenter]]. Du finner mer [[a2-0491|informasjon]] på nettsiden til kontoret.",
+    "targets": [
+      "a2-0511",
+      "a2-0517",
+      "a2-0514",
+      "a2-0516",
+      "a2-0512",
+      "a2-0515",
+      "a2-0513",
+      "a2-0518",
+      "a2-0509",
+      "a2-0491"
+    ]
+  },
+  {
+    "id": "a2-b14-p1",
+    "block": 14,
+    "text": "En turist stoppet meg i [[a2-0541|sentrum]] og spurte om veien til [[a2-0523|postkontoret]]. Hun ville sende litt [[a2-0522|post]] hjem og trengte [[a2-0524|frimerker]]. «Gå over [[a2-0534|broen]] og [[a2-0543|følg]] gata til [[a2-0529|torget]]», sa jeg. «Der ser du en stor, hvit [[a2-0532|kirke]]. Rett bak den, på [[a2-0536|hjørnet]], er det et gult [[a2-0533|skilt]]. Der er det.» Hun sa takk og fortalte at offentlig [[a2-0540|transport]] i Norge er dyr.",
+    "targets": [
+      "a2-0541",
+      "a2-0523",
+      "a2-0522",
+      "a2-0524",
+      "a2-0534",
+      "a2-0543",
+      "a2-0529",
+      "a2-0532",
+      "a2-0536",
+      "a2-0533",
+      "a2-0540"
+    ]
+  },
+  {
+    "id": "a2-b14-p2",
+    "block": 14,
+    "text": "Da vi kom til hotellet, fikk vi et papir med [[a2-0538|regler]] i [[a2-0544|resepsjonen]]. Det er [[a2-0535|forbudt]] å røyke inne, og det står i norsk [[a2-0539|lov]]. Hunder er [[a2-0545|tillatt]], men de må være på rommet om natta. Gjestene [[a2-0542|har lov til]] å parkere gratis bak hotellet. Stranda ved hotellet er [[a2-0527|privat]], og man må kaste søppel i [[a2-0546|søppelkassene]]. Hotellet tilbyr også mange [[a2-0537|tjenester]], for eksempel å vaske klær. Når vi reiser hjem, må vi [[a2-0530|skrive under]] på regningen.",
+    "targets": [
+      "a2-0538",
+      "a2-0544",
+      "a2-0535",
+      "a2-0539",
+      "a2-0545",
+      "a2-0542",
+      "a2-0527",
+      "a2-0546",
+      "a2-0537",
+      "a2-0530"
+    ]
+  },
+  {
+    "id": "a2-b14-p3",
+    "block": 14,
+    "text": "I går kveld var det [[a2-0525|brann]] i et hus i [[a2-0541|sentrum]]. Naboene ringte [[a2-0547|brannvesenet]], og de kom etter fem minutter. Ingen ble skadet, men familien som bodde der, var veldig [[a2-0548|bekymret]]. Samme natt kom en [[a2-0526|tyv]] inn i bilen min og [[a2-0531|stjal]] radioen. Og i morges var det en [[a2-0528|ulykke]] i krysset ved skolen. Nå er jeg litt [[a2-0549|nervøs]] når jeg går ut om kvelden. «Ikke [[a2-0557|bekymre deg]]», sier mannen min. «Dette er et trygt sted.» Men jeg har en dårlig [[a2-0550|følelse]].",
+    "targets": [
+      "a2-0525",
+      "a2-0541",
+      "a2-0547",
+      "a2-0548",
+      "a2-0526",
+      "a2-0531",
+      "a2-0528",
+      "a2-0549",
+      "a2-0557",
+      "a2-0550"
+    ]
+  },
+  {
+    "id": "a2-b14-p4",
+    "block": 14,
+    "text": "Jeg [[a2-0560|er vant til]] kalde vintrer nå, og jeg [[a2-0554|føler]] at jeg hører hjemme i Norge. I går fikk jeg et brev om [[a2-0521|skatten]] min: Jeg får 3000 kroner tilbake! Det hadde jeg ikke ventet, så jeg ble veldig [[a2-0553|overrasket]]. I sommer skal vi besøke familien min, og jeg [[a2-0551|gleder meg]]. Sønnen min var [[a2-0552|skuffet]] i går, for han fikk dårlig karakter på en prøve. Men læreren sa at hun er [[a2-0558|fornøyd]] med ham, og jeg er [[a2-0555|stolt]] av ham. Mamma og pappa har vært gift i 40 år, og [[a2-0559|kjærligheten]] mellom dem er like sterk som før. Det er en stor [[a2-0556|glede]] å se dem.",
+    "targets": [
+      "a2-0560",
+      "a2-0554",
+      "a2-0521",
+      "a2-0553",
+      "a2-0551",
+      "a2-0552",
+      "a2-0558",
+      "a2-0555",
+      "a2-0559",
+      "a2-0556"
+    ]
+  },
+  {
+    "id": "a2-b15-p1",
+    "block": 15,
+    "text": "I juni fikk vi en [[a2-0600|invitasjon]] i posten: [[a2-0586|Kusinen]] min skulle [[a2-0582|gifte seg]] med kjæresten sin! Hele [[a2-0587|slekta]] var med i [[a2-0581|bryllupet]], og [[a2-0584|fetteren]] min, broren hennes, kom helt fra Sverige. Etter kirken [[a2-0585|gratulerte]] vi dem. Vi [[a2-0580|feiret]] med god mat og musikk til klokka tre om natta, og [[a2-0573|stemningen]] var fantastisk. Før vi dro hjem, [[a2-0598|klemte]] hun alle og [[a2-0589|takket]] for gavene.",
+    "targets": [
+      "a2-0600",
+      "a2-0586",
+      "a2-0582",
+      "a2-0587",
+      "a2-0581",
+      "a2-0584",
+      "a2-0585",
+      "a2-0580",
+      "a2-0573",
+      "a2-0598",
+      "a2-0589"
+    ]
+  },
+  {
+    "id": "a2-b15-p2",
+    "block": 15,
+    "text": "Da jeg flyttet til Norge, var jeg ofte [[a2-0562|ensom]]. Jeg [[a2-0567|savnet]] familien og vennene mine. Jeg er litt [[a2-0572|sjenert]], så det var vanskelig å få nye venner. Men naboene var veldig [[a2-0564|vennlige]] og inviterte meg på kaffe. De [[a2-0594|hilste]] alltid når de så meg, og jeg følte at de [[a2-0575|brydde seg om]] meg. Nå har jeg bodd her i fire år, og jeg [[a2-0576|trives]] godt. Jeg har mange fine [[a2-0568|minner]] fra de første årene. Selv når det regner, er jeg i godt [[a2-0566|humør]]. Det er en stor [[a2-0578|lykke]] å ha gode venner.",
+    "targets": [
+      "a2-0562",
+      "a2-0567",
+      "a2-0572",
+      "a2-0564",
+      "a2-0594",
+      "a2-0575",
+      "a2-0576",
+      "a2-0568",
+      "a2-0566",
+      "a2-0578"
+    ]
+  },
+  {
+    "id": "a2-b15-p3",
+    "block": 15,
+    "text": "Sønnen min er femten år og en typisk [[a2-0592|tenåring]]. Før var han så [[a2-0565|høflig]], men nå er han ofte [[a2-0569|frekk]] mot oss. Han sier at han [[a2-0571|er lei av]] skolen, og han blir [[a2-0563|irritert]] når vi spør om leksene. Han synes at vi er [[a2-0574|rare]]. Men han er [[a2-0570|ærlig]], så jeg vet at jeg kan [[a2-0588|stole på]] ham. Og han er flink til å [[a2-0593|passe]] søstera si på fem år. Bestemor sier at [[a2-0591|ungdommen]] i dag er helt annerledes enn før. «Hver [[a2-0590|generasjon]] har sine problemer», sier hun og ler.",
+    "targets": [
+      "a2-0592",
+      "a2-0565",
+      "a2-0569",
+      "a2-0571",
+      "a2-0563",
+      "a2-0574",
+      "a2-0570",
+      "a2-0588",
+      "a2-0593",
+      "a2-0591",
+      "a2-0590"
+    ]
+  },
+  {
+    "id": "a2-b15-p4",
+    "block": 15,
+    "text": "I [[a2-0597|påsken]] var vi på hytta med to gode venner, Per og [[a2-0583|samboeren]] hans, Emma. Da vi kom, sa vi «[[a2-0596|Takk for sist]]!», for vi hadde ikke sett dem siden [[a2-0599|nyttår]]. De har et godt [[a2-0579|forhold]], men Per blir litt [[a2-0561|sjalu]] når Emma prater med andre menn. Emma hadde nettopp fått ny jobb, så vi [[a2-0580|feiret]] med kake, og alle var i godt [[a2-0566|humør]]. «[[a2-0577|Lykke til]] med den nye jobben!» sa vi. Da vi kom hjem, fikk vi en melding: «Takk for en fin tur! [[a2-0595|Hilsen]] Emma og Per».",
+    "targets": [
+      "a2-0597",
+      "a2-0583",
+      "a2-0596",
+      "a2-0599",
+      "a2-0579",
+      "a2-0561",
+      "a2-0580",
+      "a2-0566",
+      "a2-0577",
+      "a2-0595"
+    ]
+  },
+  {
+    "id": "a2-b16-p1",
+    "block": 16,
+    "text": "Jeg [[a2-0612|ble kjent med]] kona mi i et [[a2-0610|selskap]] hos en venn. Hun sto alene ved vinduet. Jeg var nervøs, men jeg var [[a2-0603|modig]] og gikk over til henne. Vi pratet hele kvelden, og jeg ble [[a2-0606|forelsket]] med en gang. Det var [[a2-0601|merkelig]]: Vi hadde bodd i samme gate i to år uten å se hverandre. Da hun gikk hjem, ga hun meg en [[a2-0613|klem]]. En uke senere kom hun på [[a2-0614|besøk]], og vi [[a2-0611|kysset]] for første gang. Nå har vi vært gift i ti år, og hun er [[a2-0617|bestevennen]] min. Jeg er virkelig [[a2-0605|heldig]].",
+    "targets": [
+      "a2-0612",
+      "a2-0610",
+      "a2-0603",
+      "a2-0606",
+      "a2-0601",
+      "a2-0613",
+      "a2-0614",
+      "a2-0611",
+      "a2-0617",
+      "a2-0605"
+    ]
+  },
+  {
+    "id": "a2-b16-p2",
+    "block": 16,
+    "text": "Jeg er [[a2-0608|skilt]], så barna bor to uker hos meg og to uker hos faren sin. De [[a2-0615|krangler]] hele tiden. Den eldste er [[a2-0604|lat]] og hjelper aldri til hjemme, men søstera hans er veldig [[a2-0607|hjelpsom]]. Jeg prøver å være [[a2-0602|tålmodig]], men det er ikke lett. Når de [[a2-0616|oppfører seg]] dårlig, må de gå på rommet sitt. Etterpå må de si unnskyld og [[a2-0618|tilgi]] hverandre. Bestemor kommer ofte på [[a2-0614|besøk]] og hjelper meg. Barn trenger mye [[a2-0619|omsorg]] fra begge foreldrene. Når de blir [[a2-0609|voksne]], blir de sikkert gode venner.",
+    "targets": [
+      "a2-0608",
+      "a2-0615",
+      "a2-0604",
+      "a2-0607",
+      "a2-0602",
+      "a2-0616",
+      "a2-0618",
+      "a2-0614",
+      "a2-0619",
+      "a2-0609"
+    ]
+  },
+  {
+    "id": "a2-b16-p3",
+    "block": 16,
+    "text": "Ahmed kom til Norge som [[a2-0631|flyktning]] for ti år siden. Det var [[a2-0627|krig]] i [[a2-0633|hjemlandet]] hans, og han ville leve i [[a2-0628|fred]]. Nå er han en av mange [[a2-0632|innvandrere]] i byen. [[a2-0621|Livet]] hans har [[a2-0630|forandret]] seg mye. Han har en annen [[a2-0640|religion]] enn de fleste nordmenn og går ikke i kirken, men han liker norsk [[a2-0639|kultur]], og han har lært mange norske [[a2-0638|tradisjoner]], for eksempel å gå på ski. Han vil gjøre noe for [[a2-0620|samfunnet]], så han jobber frivillig med barn. «Det er mange problemer i [[a2-0622|verden]]», sier han, «men vi kan hjelpe hverandre.»",
+    "targets": [
+      "a2-0631",
+      "a2-0627",
+      "a2-0633",
+      "a2-0628",
+      "a2-0632",
+      "a2-0621",
+      "a2-0630",
+      "a2-0640",
+      "a2-0639",
+      "a2-0638",
+      "a2-0620",
+      "a2-0622"
+    ]
+  },
+  {
+    "id": "a2-b16-p4",
+    "block": 16,
+    "text": "Neste måned skal [[a2-0634|innbyggerne]] i kommunen [[a2-0623|stemme]]. I går kom en [[a2-0625|politiker]] til norskkurset vårt og snakket om [[a2-0624|politikk]]. Hun sa at prisene på mat [[a2-0629|øker]] hvert år, og at skatten for folk med lav lønn må [[a2-0636|synke]]. «Hver [[a2-0626|stemme]] er viktig», sa hun. «Vi er alle en del av [[a2-0620|samfunnet]].» En elev spurte om [[a2-0635|kongen]] og kona hans, [[a2-0637|dronningen]]. «De er viktige for Norge, men de bestemmer ikke over landet», svarte hun.",
+    "targets": [
+      "a2-0634",
+      "a2-0623",
+      "a2-0625",
+      "a2-0624",
+      "a2-0629",
+      "a2-0636",
+      "a2-0626",
+      "a2-0620",
+      "a2-0635",
+      "a2-0637"
+    ]
+  },
+  {
+    "id": "a2-b17-p1",
+    "block": 17,
+    "text": "17. mai er [[a2-0652|nasjonaldagen]] i Norge. Da feirer vi [[a2-0655|friheten]] vår, og barna går i tog i gatene. Norge har omtrent 5,5 [[a2-0650|millioner]] innbyggere, og omtrent 17 [[a2-0651|prosent]] er født i et annet land. Byene har blitt mer [[a2-0645|internasjonale]], og på gata hører du mange [[a2-0646|utenlandske]] språk. For hundre år siden var Norge et [[a2-0647|fattig]] land. Nå er det [[a2-0649|rikt]], men ikke alle har det bra. Byene [[a2-0653|vokser]], og prisene på leiligheter [[a2-0648|stiger]] hvert år. Likevel sier mange på 17. mai: «Gratulerer med dagen, [[a2-0644|kjære]] Norge!»",
+    "targets": [
+      "a2-0652",
+      "a2-0655",
+      "a2-0650",
+      "a2-0651",
+      "a2-0645",
+      "a2-0646",
+      "a2-0647",
+      "a2-0649",
+      "a2-0653",
+      "a2-0648",
+      "a2-0644"
+    ]
+  },
+  {
+    "id": "a2-b17-p2",
+    "block": 17,
+    "text": "På kurset diskuterte vi om det er best å bo i byen eller på landet. Alle hadde en [[a2-0656|mening]]. Det er stor [[a2-0661|forskjell]] på byen og landet. Jeg mener at byen er best. En stor [[a2-0659|fordel]] er at det er flere [[a2-0663|muligheter]] for jobb. Et godt [[a2-0671|eksempel]] er Oslo. En [[a2-0660|ulempe]] er at boligene er dyre. Maria var [[a2-0642|uenig]]. Hun mener at livet på landet er bedre for barn. «Vi flyttet ut av byen på [[a2-0657|grunn]] av barna», sa hun. Ali var [[a2-0641|enig]] med henne, for han har også barn. Læreren sa at det ikke finnes ett riktig svar. Det er et [[a2-0665|valg]] hver familie må ta.",
+    "targets": [
+      "a2-0656",
+      "a2-0661",
+      "a2-0659",
+      "a2-0663",
+      "a2-0671",
+      "a2-0660",
+      "a2-0642",
+      "a2-0657",
+      "a2-0641",
+      "a2-0665"
+    ]
+  },
+  {
+    "id": "a2-b17-p3",
+    "block": 17,
+    "text": "Bestemor blir 90 år, og vi har [[a2-0680|planlagt]] en stor fest for henne i to måneder. Først var det en stor [[a2-0677|utfordring]]: Huset vårt er for lite. Broren min [[a2-0664|foreslo]] at vi kunne leie et stort rom på skolen. Det var et godt [[a2-0666|forslag]], og det [[a2-0668|løste]] problemet. Men vi [[a2-0672|tvilte]] på om bestemor ville like det. «Vi [[a2-0667|burde]] spørre henne», sa mamma. Bestemor ble glad: «Det er en god [[a2-0669|løsning]]!» Nå er [[a2-0670|planen]] klar. Festen begynner klokka seks [[a2-0654|presis]], og det er ingen [[a2-0675|tvil]]: Det blir en fin kveld.",
+    "targets": [
+      "a2-0680",
+      "a2-0677",
+      "a2-0664",
+      "a2-0666",
+      "a2-0668",
+      "a2-0672",
+      "a2-0667",
+      "a2-0669",
+      "a2-0670",
+      "a2-0654",
+      "a2-0675"
+    ]
+  },
+  {
+    "id": "a2-b17-p4",
+    "block": 17,
+    "text": "Vi bor [[a2-0643|nær]] sjøen, og i år har vi [[a2-0678|lagt merke til]] at det er mye søppel på stranda. Søppel i havet [[a2-0674|påvirker]] fisk og fugler. Hva er [[a2-0658|årsaken]]? Mange kaster søppel i naturen, og vinden tar det med seg til sjøen. Dette er en viktig [[a2-0673|sak]] for alle som bor her. Vi må [[a2-0662|endre]] vanene våre. I går ryddet vi stranda sammen med naboene, og vi [[a2-0676|fylte]] ti store poser. Det var [[a2-0679|skikkelig]] hardt arbeid, men alle var fornøyde etterpå. Barna fikk også en [[a2-0663|mulighet]] til å lære om miljøet. Nå har vi en [[a2-0670|plan]]: Vi skal gjøre det en gang i måneden.",
+    "targets": [
+      "a2-0643",
+      "a2-0678",
+      "a2-0674",
+      "a2-0658",
+      "a2-0673",
+      "a2-0662",
+      "a2-0676",
+      "a2-0679",
+      "a2-0663",
+      "a2-0670"
+    ]
+  },
+  {
+    "id": "a2-b18-p1",
+    "block": 18,
+    "text": "[[a2-0696|Forrige]] lørdag [[a2-0695|forsvant]] katten vår. Vi [[a2-0705|lette]] i hele huset og i hagen, men den var [[a2-0700|borte]]. Barna var veldig triste. Søndag kveld hørte vi en rar [[a2-0698|lyd]] fra kjelleren. Vi gikk [[a2-0711|forsiktig]] ned trappa. Plutselig [[a2-0715|hoppet]] katten ut av et gammelt skap og [[a2-0720|skremte]] oss! Vi [[a2-0703|oppdaget]] at den hadde ligget der i to dager. [[a2-0707|Heldigvis]] var den frisk, bare litt sulten. Barna lekte med den en lang [[a2-0702|stund]].",
+    "targets": [
+      "a2-0696",
+      "a2-0695",
+      "a2-0705",
+      "a2-0700",
+      "a2-0698",
+      "a2-0711",
+      "a2-0715",
+      "a2-0720",
+      "a2-0703",
+      "a2-0707",
+      "a2-0702"
+    ]
+  },
+  {
+    "id": "a2-b18-p2",
+    "block": 18,
+    "text": "Mannen min har alltid [[a2-0709|drømt]] om å reise til Svalbard. I fjor fikk vi endelig en [[a2-0690|sjanse]] til å reise dit. [[a2-0688|Til tross for]] det kalde været var det en fantastisk [[a2-0694|opplevelse]]. Vi [[a2-0684|opplevde]] at sola aldri gikk ned. Naturen var [[a2-0719|nydelig]], og det var så stille at det er vanskelig å [[a2-0687|beskrive]]. Noen ganger var det som en [[a2-0713|drøm]], men alt var [[a2-0714|ekte]]. Det var [[a2-0710|i hvert fall]] den beste reisen vi har hatt.",
+    "targets": [
+      "a2-0709",
+      "a2-0690",
+      "a2-0688",
+      "a2-0694",
+      "a2-0684",
+      "a2-0719",
+      "a2-0687",
+      "a2-0713",
+      "a2-0714",
+      "a2-0710"
+    ]
+  },
+  {
+    "id": "a2-b18-p3",
+    "block": 18,
+    "text": "Nå er det [[a2-0704|på tide]] å gjøre noe med huset. Jeg har skrevet en lang [[a2-0681|liste]]. Jeg har [[a2-0691|lovet]] mamma å male stua, men jeg har ikke begynt [[a2-0686|ennå]]. Vinduet på badet er ødelagt, og jeg må [[a2-0697|sjekke]] alle lampene. Naboen min er håndverker, og han vil [[a2-0693|så klart]] hjelpe meg. Han hadde mange [[a2-0708|nyttige]] ideer. Han sa at jeg burde [[a2-0682|unngå]] å male når det er fuktig ute. «Unnskyld at jeg spør så mye», sa jeg. «[[a2-0699|Ikke noe problem]]», svarte han. [[a2-0716|Forresten]] vil han gjerne ha et [[a2-0706|stykke]] kake for hjelpen.",
+    "targets": [
+      "a2-0704",
+      "a2-0681",
+      "a2-0691",
+      "a2-0686",
+      "a2-0697",
+      "a2-0693",
+      "a2-0708",
+      "a2-0682",
+      "a2-0699",
+      "a2-0716",
+      "a2-0706"
+    ]
+  },
+  {
+    "id": "a2-b18-p4",
+    "block": 18,
+    "text": "Bestefaren min [[a2-0689|døde]] i fjor, 92 år gammel. Han hadde en spennende [[a2-0685|bakgrunn]]: Han hadde jobbet på båter over hele verden og [[a2-0684|opplevd]] mye. En gang [[a2-0712|brant]] huset hans ned, men han mistet aldri [[a2-0718|håpet]]. Han [[a2-0701|overrasket]] oss alltid med små gaver. Hver søndag satt vi en [[a2-0702|stund]] sammen og drakk kaffe. Når vi spurte hvordan det gikk, svarte han «[[a2-0717|Sånn passe]]» og smilte. [[a2-0692|Fortsatt]] savner jeg ham hver dag. «[[a2-0683|Det er synd]] at dere ikke kjente ham bedre», sier jeg ofte til barna mine.",
+    "targets": [
+      "a2-0689",
+      "a2-0685",
+      "a2-0684",
+      "a2-0712",
+      "a2-0718",
+      "a2-0701",
+      "a2-0702",
+      "a2-0717",
+      "a2-0692",
+      "a2-0683"
+    ]
+  }
+]

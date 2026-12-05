@@ -1,0 +1,525 @@
+// A2 gap-fill paragraphs. Build with: node tools/content/build-paragraphs.mjs
+// Targets: {surface|order}. One "# id" line per paragraph.
+
+// ---------------------------------------------------------------- block 1
+# a2-b01-p1
+Mandag morgen ringte ikke {vekkerklokka|38}. Det var mannen min som {vekket|20} meg: «Klokka er halv åtte!» Jeg
+husket {plutselig|13} at jeg hadde time hos tannlegen klokka åtte. Jeg ville ikke komme {for sent|14}, så jeg måtte
+{skynde meg|2}. Jeg {kledde på meg|24} og {pusset|29} tennene så fort at jeg la {tannbørsten|33} i kjøleskapet. Så
+løp jeg ut. Bussen kom, og jeg {rakk|10} den. Jeg kom {i tide|19}, ett minutt før klokka åtte. Så måtte jeg vente
+lenge. {Til slutt|37}, etter en halv time, kom tannlegen ut og sa: «Timen din er i morgen.»
+
+# a2-b01-p2
+Familien vår har en enkel {rutine|18} i {hverdagen|1}. Vi {pleier|3} å stå opp klokka halv sju. Jeg lager frokost,
+og barna {tar på seg|31} klærne selv. {Vanligvis|4} går de til skolen sammen, men når det regner, kjører jeg dem.
+Om kvelden tar mannen min {oppvasken|25}, og jeg {støvsuger|35} stua. Det er en {daglig|28} jobb, fordi vi har en
+hund med mye hår. Barna legger seg klokka ni, og vi går {sjelden|5} til sengs etter klokka elleve. Men på fredager
+ser vi ofte film til {midnatt|30}.
+
+# a2-b01-p3
+Jeg er litt {stresset|17} denne uka, fordi jeg ikke {har tid|11} til alt. Sjefen har {nettopp|22} sagt at
+{fristen|27} for arbeidet vårt er torsdag, ikke lørdag. Det er to dager {tidligere|32} enn vi trodde. Og på onsdag
+har jeg en {avtale|6} med legen. Jeg ringte legen {med en gang|26} og spurte om jeg kunne komme en uke {senere|39},
+når jobben er ferdig. Hun så i {kalenderen|36} sin, og vi {avtalte|16} en ny {dato|15}: mandag 14. mai. Nå går det
+bedre.
+
+# a2-b01-p4
+{Endelig|21} er det lørdag! I {hverdagen|1} er alt så travelt, men i dag er det deilig å {ha god tid|8}. I helgene
+har jeg ingen {rutiner|18}, og mobilen min har ligget i skapet i et helt {døgn|12}. Klokka er {akkurat|23} ti, og
+jeg sitter i hagen med en kopp kaffe. Alt er stille og {rolig|7}. Om morgenen er det kaldt, men {etter hvert|34}
+blir det varmere og varmere. Det er mange fugler her, og de er veldig {forskjellige|40}: noen er store og svarte,
+andre er små og gule. En liten fugl satt på bordet i noen {sekunder|9} og så på meg.
+
+// ---------------------------------------------------------------- block 2
+# a2-b02-p1
+Jeg har bodd på en {hybel|49} i to år. Den er billig, men veldig {trang|64}: Det er bare ett lite rom og et bad. Nå
+vil jeg ha en ny {bolig|44}. I går så jeg en leilighet i et fint {område|67} ved sjøen. Den er {romslig|73}, med
+tre store rom. Huset ble bygd i fjor, så alt er {moderne|48}. Leiligheten har også en {balkong|60} med {utsikt|68}
+over vannet, og det er en barnehage {i nærheten|63}. {Husleia|45} er 12 000 kroner i måneden. Det er mye, men
+{eieren|53} er en hyggelig mann som {eier|46} tre leiligheter i huset. Jeg tror jeg tar den!
+
+# a2-b02-p2
+Om vinteren er {strømmen|56} dyr i Norge. I januar fikk vi en {regning|57} på 4000 kroner! Nå må vi {passe på|79}.
+Jeg har en ny {vane|43}: Jeg {skrur av|54} lyset når jeg går ut av et rom. Om natta har vi bare 17 grader i huset,
+og mannen min {skrur på|47} {varmen|59} en time før vi står opp. Det er ikke alltid {praktisk|55}: Når vi
+{har det travelt|42} om morgenen, glemmer han det, og da er det kaldt på badet. Men vi har {ordnet|41} det sånn
+at vi betaler litt hver måned, og det går fint.
+
+# a2-b02-p3
+Foreldrene mine har en gammel {hytte|71} på fjellet. Bestefar {bygde|62} den i 1965, og nå vil vi {pusse opp|72}
+kjøkkenet og stua. I sommer skal vi {male|58} alle {veggene|50} hvite. Vi har kjøpt nye {møbler|51}, og de gamle
+skal stå i {kjelleren|65}. Taket må vi også {reparere|52}, for det regner inn på soverommet. Ved siden av står en
+liten {bygning|70} der bestefar hadde dyr før. Pappa sier at vi bare {mangler|69} en ting nå: en {garasje|66}.
+Men den må vente til neste år.
+
+# a2-b02-p4
+Denne uka har ikke vært bra. På mandag kom det vann ut av {vaskemaskinen|78}, over hele gulvet på badet. På onsdag
+stoppet {oppvaskmaskinen|77}, så nå tar vi oppvasken for hånd. Og i går ble {heisen|61} {ødelagt|80}, så vi måtte
+gå opp til sjette etasje med alle posene. Jeg ringte {eieren|53} og spurte om han kunne {reparere|52} alle tre. Han
+sa at en mann {i nærheten|63} kunne komme på fredag. I natt la katten seg på senga og {ødela|76} den nye {dyna|74}
+mi. Den må jeg kaste. Nå sover jeg med bare en {pute|75} og et teppe.
+
+// ---------------------------------------------------------------- block 3
+# a2-b03-p1
+I går ville jeg lage suppe med kylling og grønnsaker. Jeg fant en god {oppskrift|84} i en gammel bok. Først
+{skar|90} jeg løk, gulrøtter og poteter. Så {stekte|85} jeg kyllingen i litt {olje|93} og kokte alt i vann i en
+time. Til slutt {blandet|96} jeg litt {mel|92} med vann og hadde det i suppa. Den fikk også salt, {pepper|89} og
+noen andre {krydder|87}. {Komfyren|82} vår er gammel og blir ikke veldig varm, så alt tok lang tid. Naboen min skal
+{fikse|81} den neste uke. Men {smaken|86} var veldig god!
+
+# a2-b03-p2
+Om sommeren drar familien vår ofte til skogen for å {plukke|95} {bær|94}. Barna spiser nesten alt med en gang, men
+noen tar vi med hjem. Om kvelden {nyter|110} vi dem til {dessert|111} med litt is, og alle får en liten
+{porsjon|98}. {Ferske|112} jordbær fra hagen er også deilige. Om vinteren kjøper vi frukt på {boks|118}, men det er
+ikke det samme. Barna vil gjerne ha {kjeks|117} og sjokolade hver dag, men det er {usunt|99}. Frukt er mye
+{sunnere|88}, sier jeg.
+
+# a2-b03-p3
+På lørdag {inviterte|114} Ola meg på restaurant. Han ville vise meg en {typisk|104} norsk restaurant i byen. Det
+{luktet|106} deilig fra kjøkkenet. {Servitøren|102} var en ung mann, og han ga oss {menyen|100} med en gang. Jeg er
+{vegetarianer|105} og spiser ikke kjøtt eller fisk, men de hadde to {retter|103} med grønnsaker. Ola bestilte fisk
+med poteter. De {serverte|101} maten på store, hvite tallerkener, og {porsjonene|98} var ganske store. Det var et
+veldig godt {måltid|109}. Etterpå var vi så mette at vi ikke hadde plass til {dessert|111}.
+
+# a2-b03-p4
+På søndag hadde vi {gjester|113} til frokost. Jeg {dekket|119} et stort bord i hagen. Vi hadde {ferskt|112} brød,
+egg og mye godt {pålegg|116}: ost, pølse og tomater. Jeg {varmet opp|91} brødet litt, for da smaker det best.
+«{Forsyn dere|120}!» sa jeg, og alle tok en {brødskive|115} eller to. Etterpå spiste vi {jordbær|97} fra hagen med
+sukker. Etter maten sa alle «Takk for maten», og jeg svarte «{Vel bekomme|107}». Vi hadde bare noen {kjeks|117}
+igjen, så barna fikk dem i {matpakkene|108} sine på mandag. Til slutt tok jeg ut {søppelet|83}.
+
+// ---------------------------------------------------------------- block 4
+# a2-b04-p1
+På fredag handlet jeg mat etter jobb. Det var mange {kunder|127} i butikken, og jeg sto i {kø|131} i ti minutter.
+Jeg kjøpte melk, brød og en pose {frosne|122} grønnsaker til {fryseren|123}. Det var {tilbud|132} på {boller|121}:
+fire for 30 kroner. Barna fikk også litt {godteri|126}, for det var fredag. Ved {kassen|128} ville jeg betale med
+{bankkortet|140}, men det var noe feil med det. Jeg hadde litt {kontanter|139} i veska, så det gikk bra. Jeg tok
+{kvitteringen|137} og gikk hjem.
+
+# a2-b04-p2
+Sara er student og jobber på en kafé i helgene. Hun {tjener|136} bare 150 kroner i timen. {Lønnen|143} fra kafeen
+kommer den 20. hver måned. Den første {betalingen|152} går alltid til banken, for hun har et lite {lån|156} der.
+{Gjelden|157} hennes er ikke stor, men hun vil betale den så fort som mulig. Hun prøver også å {spare|129} 500
+kroner i måneden på en egen {konto|154}. I dag så hun en fin jakke til 2000 kroner, men det var {for mye|145}. Hun
+vet at hun ikke {har råd til|158} den, og hun vil ikke {bruke penger|133} på dyre klær. Så fant hun en annen
+jakke som var mye {rimeligere|138}.
+
+# a2-b04-p3
+For to uker siden bestilte jeg sko fra en butikk i Bergen. Butikken har mange fine {varer|148}, og det var stort
+{salg|134}, så jeg fikk 200 kroner i {rabatt|135}. Skoene er fra et kjent {merke|150}, og {kvaliteten|151} er god.
+Pakken ble {levert|155} hjem til meg etter tre dager. Men skoene {passet|142} ikke: {Størrelsen|144} var for liten.
+Jeg ringte butikken og spurte om jeg kunne {bytte|149} dem. Det var ikke noe problem, og det kostet ikke noe
+{ekstra|146}. Nå venter jeg på nye sko, ett nummer større.
+
+# a2-b04-p4
+På søndag ville jeg handle, men jeg hadde glemt {åpningstidene|159}: Butikken var {stengt|153}. Og {lommeboka|141}
+min lå hjemme på bordet. Men i parken var det en fest med {gratis|130} kaffe og {boller|121}. Det var {omtrent|147}
+hundre mennesker der, og {køen|131} var lang, men vi hadde god tid. Hjemme kokte jeg suppe i en stor {kjele|124},
+og barna {smurte|125} noen brødskiver. Det var {virkelig|160} en fin dag, selv om vi ikke handlet noe.
+
+// ---------------------------------------------------------------- block 5
+# a2-b05-p1
+I går kjørte vi til {kjøpesenteret|161} for å kjøpe klær til vinteren. Det var mange folk der, og det tok lang tid
+å finne en {ledig|162} plass til bilen. Dattera mi har alltid kalde føtter, så hun trengte nye {støvler|172}. Jeg
+kjøpte et varmt {skjerf|167} og nye {hansker|168} til de kalde hendene mine. Mannen min fant en {tykk|188} genser.
+Til slutt handlet vi mat, og {handlekurven|164} ble helt full. Ved kassen var {summen|166} nesten 3000 kroner! Vi
+hadde mange poser å {bære|165}, og butikkene {stengte|163} klokka ni, så vi kom ut akkurat i tide.
+
+# a2-b05-p2
+På lørdag skulle vi på fest hos sjefen min. Mannen min fant {dressen|175} sin i skapet, der den hadde {hengt|193}
+i to år. Jeg {strøk|187} skjorta hans, men en {knapp|189} manglet, så han måtte {skifte|180} skjorte. Det gamle
+{beltet|171} hans var for kort, så han kjøpte et nytt. Da han var ferdig, sa jeg: «Du er virkelig {kjekk|170}!»
+Selv visste jeg ikke hva jeg skulle {ha på meg|196}. Jeg ville ikke {se ut|173} som alle de andre. Til slutt sa
+mannen min: «Den blå kjolen {kler|169} deg best.»
+
+# a2-b05-p3
+Bestefaren min er 80 år. Han har hvitt {skjegg|192} og store {briller|179}. Han {veier|176} litt for mye, og legen
+sier at han må passe på {vekten|197}. På en vegg i kjøkkenet har han merker for {høyden|195} til alle barna i
+familien. Bestemor er liten og {tynn|181}, lett som en fugl, og om vinteren er hun ofte litt {blek|199}. Hun har
+{krøllete|194}, grått hår, og jeg synes hun er veldig {vakker|177}. Hun har alltid på seg en gammel {ring|182}, og
+hun elsker {smykker|183}.
+
+# a2-b05-p4
+I dag hadde jeg time hos {frisøren|200}. Hun {klippet|198} håret mitt kort. Jeg vet ikke hva som er på {moten|190} i
+år, men jeg liker den nye {stilen|191} min. Da jeg gikk ut, regnet det. Jeg hadde {regnjakke|174}, men ingen
+{paraply|185}, så det nye håret mitt ble helt ødelagt. Jeg kom hjem og {tok av meg|184} alle klærne, også
+{undertøyet|178}, og dusjet lenge. Klærne {hang|193} på badet hele kvelden. I {lomma|186} på jakka fant jeg
+kvitteringen: 800 kroner for en time!
+
+// ---------------------------------------------------------------- block 6
+# a2-b06-p1
+For en uke siden ble jeg {forkjølet|202}. Først var jeg {sår|240} i halsen, og så begynte jeg å {hoste|203}. Om
+kvelden fikk jeg høy {feber|205}. Dagen etter ringte jeg legen og {bestilte time|208}. Legen sa at det var
+{influensa|206}, og jeg ble {sykmeldt|207} i fem dager. Hun ga meg også en {resept|219} på noen {tabletter|220} som
+skulle hjelpe. Nå har jeg det bedre, men jeg er veldig {sliten|221} og sover mye. Kollegene mine sendte meg en
+melding: «{God bedring|236}!» Jeg håper at jeg {blir bra|222} til mandag.
+
+# a2-b06-p2
+I går {skadet|209} sønnen min seg da han syklet hjem fra skolen. Han syklet for fort og traff en bil som sto
+stille. Han {blødde|218} fra hodet, og det var {blod|213} på hele genseren. Han sa at han var {svimmel|212}, så jeg
+ringte etter en {ambulanse|217}. De kjørte oss til {legevakta|215}. Der sa legen at {skaden|211} ikke var
+{alvorlig|235}. Han hadde ikke {brukket|214} noe, men {skulderen|225} gjorde vondt, og han hadde sterke
+{smerter|210}. Legen satte et {plaster|238} på hodet hans. Da vi kom hjem, var armen hans vond og
+{svak|226}.
+
+# a2-b06-p3
+En gang i året går jeg til legen for å snakke om {helsa|201} mi. Hun har mange {pasienter|223}, så jeg må ofte
+vente litt. I dag {undersøkte|224} hun meg og spurte om mye. «{Røyker|233} du?» «Nei, aldri.» «Drikker du
+{alkohol|232}?» «Bare et glass vin i helgene.» «Og {søvnen|234}?» «Ikke så god. Jeg har mye {stress|237} på
+jobben.» Legen sa at {trening|231} er bra for både kroppen og {hjernen|229}. «Gå en tur hver dag, og husk å
+{puste|228} rolig når du har mye å gjøre. Det er den beste medisinen mot mange {sykdommer|204}.»
+
+# a2-b06-p4
+Da søstera mi var {gravid|230}, var hun {kvalm|216} hver morgen de første ukene og kunne ikke spise frokost. Noen
+ganger ble hun så {svimmel|212} at hele rommet gikk rundt. Hun var ofte {sliten|221} og la seg klokka åtte, men hun
+sa at hun aldri hadde hatt så fin {hud|227}. Hun sluttet med {alkohol|232} og gikk på {trening|231} to ganger i
+uka. Legen {undersøkte|224} henne en gang i måneden. I går ettermiddag ringte mannen hennes: De var på vei til
+sykehuset. Det tok tolv timer, og hun hadde sterke {smerter|210}. Men klokka fem i morges {fødte|239} hun en liten,
+frisk gutt. Begge har det bra.
+
+// ---------------------------------------------------------------- block 7
+# a2-b07-p1
+Ali kom til Norge for tre år siden. Han studerte i fire år og har {utdanning|249} som lærer. Han har også kjørt
+buss i ti år, så han har lang {erfaring|248} som sjåfør. Det første året var han {arbeidsledig|257}. I vinter
+{søkte|244} han på mange {stillinger|243}, og han skrev minst tjue {søknader|245}. Endelig ble han invitert til et
+{intervju|246} hos et stort firma i Bergen. {Arbeidsgiveren|250} likte ham og ville {ansette|251} ham med en gang.
+I går fikk han {kontrakten|264}: Han skal jobbe {heltid|253}, 37,5 timer i uka.
+
+# a2-b07-p2
+Nå har jeg jobbet i to måneder i en {bedrift|261} som selger møbler. {Lederen|260} min heter Kari, og hun er veldig
+hyggelig. Vi jobber i små {grupper|262}, og vi {samarbeider|259} godt. Jeg har mange {oppgaver|256}, men den
+viktigste er å {sørge for|252} at kundene får svar samme dag. Jeg er også {ansvarlig|247} for to nye kolleger. Det
+er et stort {ansvar|258}, men jeg liker det. {Målet|270} vårt i år er å få flere kunder. Hvis vi {lykkes|267}, blir
+Kari glad.
+
+# a2-b07-p3
+Broren min er {håndverker|271}, og han liker {yrket|265} sitt. Han jobber i et lite {firma|263} som pusser opp
+gamle hus. Om våren og sommeren er det mye å gjøre, og han jobber ofte {overtid|273}. Kona hans er {selger|272} i
+en butikk. Hun jobbet {deltid|254} før, bare tre dager i uka, men nå jobber hun {skift|255}: noen uker om dagen og
+noen uker om kvelden. Det {fungerer|274} {egentlig|278} ganske bra, sier de. Men i fjor var hun så sliten at hun
+ville {si opp|276}. Nå har hun mer fritid, og hun {klarer|266} det fint.
+
+# a2-b07-p4
+Faren min ble {pensjonist|268} i fjor etter 40 år som lærer. Han trodde at alle dagene ville bli {like|280} og
+kjedelige. {Egentlig|278} ville han bare hvile og lese aviser. Men nå jobber han {frivillig|269} på biblioteket to
+dager i uka. Det er en hyggelig {arbeidsplass|242}. {Oppgavene|256} hans er å lese for barna og hjelpe dem med
+leksene. Han har lang {erfaring|248} med barn, så det passer ham godt. {I tillegg|279} hjelper han naboene i hagen.
+Han må ta noen {piller|241} for hjertet hver morgen, men han vil {fortsette|275} så lenge han kan. «Du er {vel|277}
+ikke sliten?» spør jeg. «Aldri!» ler han.
+
+// ---------------------------------------------------------------- block 8
+# a2-b08-p1
+Jonas er {ingeniør|281} og jobber på en stor {fabrikk|282} utenfor byen. Han er leder for en {avdeling|285} med
+åtte personer, og akkurat nå jobber de med et nytt {prosjekt|283}. Jonas liker jobben, fordi {arbeidstiden|286}
+er {fleksibel|284}: Han kan begynne klokka sju eller klokka ni. Firmaet {tilbyr|287} også gratis lunsj til alle.
+I {lunsjpausen|288} spiser han sammen med kollegene sine. En {normal|320} dag slutter han klokka fire og henter
+barna i barnehagen. Han synes at det er en {fantastisk|319} arbeidsplass.
+
+# a2-b08-p2
+I Norge går nesten alle unge på {videregående skole|293} i tre år. Etterpå kan de studere på et {universitet|289}
+eller en {høyskole|290}. Nina studerer for å bli sykepleier, og hun har mange forskjellige {fag|292}. I går hadde
+hun en stor {eksamen|294}. Hun var redd for å {stryke|296}, men hun {besto|291} og fikk en veldig god
+{karakter|297}. Læreren hennes sa at hun er en {dyktig|298} student med mye {kunnskap|300} om kroppen og om
+sykdommer. Nå skal hun ha fri i to uker.
+
+# a2-b08-p3
+Klassen vår har et lyst {klasserom|313} i tredje etasje. I dag lærte vi om {grammatikk|304}. Læreren ga oss en kort
+{tekst|312}, men jeg {skjønte|311} ikke alle ordene. Jeg brukte en {ordbok|310}, men det hjalp ikke alltid. «Hva
+{betyr|309} den siste {setningen|307} på side to?» spurte jeg. Læreren {forklarte|302} det med et bilde, og
+{forklaringen|299} var veldig god. Hun sa at mange ord har flere {betydninger|308}. På fredag skal vi ha en liten
+{prøve|295} på tjue minutter, så nå må jeg øve hver kveld.
+
+# a2-b08-p4
+{Morsmålet|306} mitt er engelsk, og jeg har {lært meg|315} norsk på tre år. Det vanskeligste er {uttalen|301}.
+Mange ord {uttaler|316} jeg feil, og folk må ofte spørre hva jeg sier. I tillegg snakker alle {dialekt|305}!
+{Rektoren|314} på skolen til sønnen min kommer fra Bergen, og først skjønte jeg nesten ingenting når han snakket.
+Men en venn hjalp meg med å {finne ut|303} at «kjekt» i Bergen ofte betyr «fint». {Faktisk|317} er det ikke så
+vanskelig. «Du lærer det {sikkert|318} snart», sier læreren min. «Det er helt {normalt|320} å ikke forstå alt med
+en gang.»
+
+// ---------------------------------------------------------------- block 9
+# a2-b09-p1
+I høst begynte jeg på et {norskkurs|322} om kvelden. Vi er tolv elever fra ti forskjellige land, og alle er på
+samme {nivå|323}. Vi bruker en {lærebok|325} med mange {øvelser|327}. Læreren snakker sakte og {tydelig|360}, og
+hun {gjentar|329} de vanskelige ordene mange ganger. Vi får ikke {oversette|326} alt til engelsk. Det er ikke
+lett å {konsentrere seg|328} etter en lang dag på jobben, men jeg er {nysgjerrig|324} og vil lære mer. Hver
+fredag har vi en {felles|359} lunsj. Neste år vil jeg begynne på et {studium|321} ved universitetet.
+
+# a2-b09-p2
+I sommer var vi på {reise|330} i Spania. Vi hadde {booket|356} billettene lenge før. På {flyplassen|331} så mannen min at
+han hadde glemt {passet|332} sitt hjemme! Han måtte kjøre hjem og hente det. Men {avgangen|338} var
+{forsinket|352}, så vi rakk flyet. {Bagasjen|333} vår var for tung, for den store {kofferten|335} var full av klær.
+Vi satt på tre {seter|337} ved siden av hverandre og {fløy|334} i fire timer. Det var første gang barna var i
+{utlandet|355}. {Ankomsten|339} var klokka elleve om kvelden, så barna sov i bilen til hotellet.
+
+# a2-b09-p3
+Hver morgen tar jeg {T-banen|343}, som går under byen, til jobben. Jeg {går av|351} på den tredje stasjonen og
+venter på {trikken|344} på {holdeplassen|348} der. Den kjører en fin {rute|342} gjennom byen, og {underveis|340}
+leser jeg avisa. Men i et stort {kryss|350} ved stasjonen er det ofte mye {trafikk|349}, og da står vi stille. I
+dag gikk jeg derfor til fots {i stedet for|358} å vente. {Fortauet|353} var fullt av folk, men jeg {kom fram|336}
+klokka ni. Da jeg var {framme|341}, var kaffen på kontoret allerede ferdig.
+
+# a2-b09-p4
+Jeg tok {førerkort|354} i fjor, men i byen kjører jeg ikke så mye. Det er mye {trafikk|349}, og det er vanskelig å
+{parkere|345}. En {parkeringsplass|346} ved kontoret koster 200 kroner om dagen, så jeg tar {nok|357} T-banen i
+morgen også. Men i helgen kjører vi til hytta. Først må vi ta {ferja|347}. Den går hver time, men om sommeren er
+den ofte full, så vi {booker|356} plass før vi drar. Så kommer vi til et stort {kryss|350}, og der kjører vi til
+venstre. {Underveis|340} spiser barna boller i bilen. Etter tre timer er vi {framme|341}.
+
+// ---------------------------------------------------------------- block 10
+# a2-b10-p1
+I sommer kjørte vi mot {vest|382}, der sola går ned, for å se de store {fjordene|369} og den vakre {naturen|373}.
+Det var mange {turister|361} der, både fra Norge og fra andre land. {Avstanden|362} fra Oslo til Bergen er omtrent
+460 {kilometer|363}, og bilen brukte mye {bensin|372}. Vi {overnattet|368} på et lite hotell ved vannet, med utsikt
+over fjellene. Etterpå kjørte vi i {retning|371} Trondheim, mot {nord|385}, og det ble kaldere for hver time. Neste
+år vil vi kjøre over {grensen|367} til Sverige.
+
+# a2-b10-p2
+I går sa {værmeldingen|380} at det skulle komme {storm|376} med sterk vind. Om morgenen var det så mye {tåke|375}
+at jeg nesten ikke så bussen. Det var kaldt ute, og alt var {fuktig|389}: klærne, håret og sykkelen.
+{Temperaturen|374} {falt|377} fra åtte til to grader. Om ettermiddagen begynte det å regne, og vi hørte
+{torden|379} over fjellet. Om kvelden ble gatene {glatte|378} av is. Nå er det stille igjen. {Himmelen|381} er
+klar, og vi kan se mange {stjerner|386}. «Visste du at {månen|387} går rundt {jorda|388}?» spør sønnen min.
+
+# a2-b10-p3
+I går {diskuterte|398} vi hvordan det er å bo i Norge. Alle i klassen er {utlendinger|365}, og læreren sa at vi
+skulle {sammenligne|396} {nordmenn|364} med folk i landet vi kommer fra. Ali sa: «{Etter min mening|391} er norske
+folk litt stille.» Maria svarte: «{Det kommer an på|393} hvem du snakker med. Jeg vil {heller|390} si at de er
+rolige. {Uansett|392} hvor du kommer fra, blir de hyggelige når de kjenner deg.» Jeg sa: «Selv om det regner mye
+her, liker jeg {likevel|394} Norge.» Til slutt sa læreren: «Har noen noe mer å si? {Ellers|395} tar vi pause nå.»
+
+# a2-b10-p4
+I fjor høst ville vi reise til Kristiansand. Vi {bestemte oss|397} for å reise med buss, og vi {gikk på|366} bussen
+klokka seks om morgenen. Det var bare ti {passasjerer|370}. Gjennom vinduet så vi sola komme opp i {øst|383}.
+Sjåføren kjørte sakte, for veien var {glatt|378}, men vi følte oss {trygge|400}. Bussen kjørte mot {sør|384}, og
+det ble varmere og varmere. Ved veien så vi et {dødt|399} dyr, og barna ble triste. Etter fem timer var vi framme.
+Der var {temperaturen|374} mye høyere enn hjemme. Om sommeren er det mange {turister|361} i byen, men nå var alt
+stille.
+
+// ---------------------------------------------------------------- block 11
+# a2-b11-p1
+På lørdag gikk vi tur i en {dal|405} ved fjellet. Der er det ei {elv|402} med kaldt, klart vann. Vi gikk opp en
+lang {bakke|406}. Det hadde regnet om natta, så {gresset|410} var {vått|414}, og det var {farlig|440} å gå på de
+glatte {steinene|407}. Oppe på fjellet så vi en blå {innsjø|403}, og helt i vest kunne vi se {havet|401} og noen
+små {øyer|404}. Vi satt lenge der og spiste matpakkene våre. Etterpå tok vi med oss alt søppelet hjem, for vi vil
+ha et rent {miljø|416}.
+
+# a2-b11-p2
+Onkelen min er {bonde|421} og har en stor {gård|419} på landet. Han har tjue {kyr|412}, som gir melk hver dag, og
+mange {sauer|413}. Om sommeren går dyrene på fjellet. I år har sommeren vært veldig {tørr|408}. Det har nesten ikke
+regnet, så han må {vanne|415} {plantene|422} hver dag. I dag er det {overskyet|420}, og han håper på regn.
+{Lufta|417} på landet er ren og frisk, og jeg elsker å være der. Om høsten blir {bladene|411} på trærne gule og
+røde. Det er den {årstiden|418} jeg liker best.
+
+# a2-b11-p3
+I klassen snakket vi om {klimaet|423}: Det blir varmere og varmere på jorda. Læreren sa at vi må {ta vare på|409}
+naturen, og at vi kan {velge|438} å sykle i stedet for å kjøre bil. Ali mente at det er {farlig|440} å sykle i
+byen. «Du {tar feil|436}», sa Maria. «Hvis alle sykler, blir det tryggere. {Dessuten|435} er det sunt, og
+{lufta|417} i byen blir bedre.» «Du mener {altså|437} at jeg skal selge bilen min?» spurte Ali. «Ja», sa Maria.
+«Kanskje du {har rett|434}», sa Ali. Til slutt {bestemte|439} klassen at alle skal sykle til skolen en dag i uka.
+
+# a2-b11-p4
+Familien vår har mange forskjellige {interesser|424}. Om morgenen {jogger|432} jeg i parken. Jeg elsker
+{kunst|427}, og i helgene går jeg ofte på {museum|428}. Nå er det en ny {utstilling|429} med bilder av norsk natur.
+Mannen min går heller på {teater|431}. Sønnen vår spiller fotball, og i går {tapte|426} de 0–5. Han var trist, men
+han vil ikke {gi opp|430}. Det er mange {aktiviteter|425} hver uke, så på søndager vil vi bare være hjemme og {slappe
+av|433}.
+
+// ---------------------------------------------------------------- block 12
+# a2-b12-p1
+Dattera mi har spilt {håndball|468} i tre år. Hun er {medlem|465} i en {klubb|462} i byen. {Laget|455} hennes har
+trening to ganger i uka. {Treneren|460} deres var selv en god {spiller|456} før. På lørdag spilte de en viktig
+{kamp|454} mot Bergen, og hele familien satt der og {heiet|443} på henne. De {slo|459} dem 25–20! Nå vil de {melde
+seg på|463} en stor {konkurranse|458} i Sverige til sommeren.
+
+# a2-b12-p2
+Broren min er veldig {interessert|442} i musikk og kan spille mange {instrumenter|444}. Som barn lærte han piano.
+Nå spiller han i et {band|448} med tre venner, og han har alltid {gitaren|445} på ryggen. De har blitt ganske
+{populære|461}, og i fjor vant de en {konkurranse|458} for unge folk. I sommer skal de spille på en stor
+{festival|467}. De spiller også musikk til en {forestilling|441} på teateret i byen. Før hver konsert er han litt
+{usikker|480}: Er vi gode nok? Nå skriver han en ny sang. Han {holder på med|452} den hver kveld.
+
+# a2-b12-p3
+I familien vår har alle en hobby. Bestemor {strikker|451} gensere til hele familien, {baker|457} brød hver lørdag
+og spiller på et gammelt {piano|447} om kvelden. Bestefar liker å {fiske|446} i innsjøen ved hytta, og han {samler
+på|466} fine steiner. Tante Lise leser lange {romaner|449} og skriver korte {dikt|450} selv. En gang møtte hun en
+kjent {forfatter|453} på biblioteket. Onkelen min {fotograferer|464} fugler, og bildene hans er veldig
+{populære|461} på {nettet|470}.
+
+# a2-b12-p4
+I januar meldte jeg meg inn på et {treningssenter|469}. For å bestille timer må man {laste ned|472} en {app|474}. I
+går prøvde jeg å {logge inn|477}, men jeg hadde glemt {passordet|476}. Etterpå var mobilen tom for strøm, så jeg
+måtte {lade|473} den. {Skjermen|475} er dessuten så liten at det er nesten {umulig|479} å lese noe. Kan jeg ikke
+bare bruke {nettsiden|471}? Det er {jo|478} mye lettere på datamaskinen.
+
+// ---------------------------------------------------------------- block 13
+# a2-b13-p1
+I går skulle jeg skrive et viktig {dokument|509} til jobben. Jeg skrev i to timer, men jeg glemte å {lagre|489}.
+Plutselig ble skjermen svart: {Batteriet|481} var tomt! Da datamaskinen var på igjen, fant jeg ikke teksten. Jeg
+{søkte etter|508} den i en time. Til slutt sendte jeg en {e-post|510} til en kollega. Hun svarte: «Åpne
+{programmet|495} igjen og {klikk|482} på den lille knappen til venstre.» Det {virket|507}! Teksten var der. Nå har
+jeg {skrevet ut|498} alt på papir, og jeg har {slettet|496} mange gamle bilder, så datamaskinen har mer plass.
+
+# a2-b13-p2
+Søstera mi elsker {sosiale medier|492}. Hun {legger ut|503} bilder og {videoer|499} av alt hun gjør.
+I fjor kjøpte hun et dyrt {kamera|500}, for alle bildene må være {perfekte|519}. Mange {brukere|506} skriver
+{kommentarer|502} og {deler|501} bildene hennes. Men det er også mye {reklame|494} der, og det liker jeg ikke. Om
+kvelden ser hun på bildene på {nettbrettet|504} sitt. Selv liker jeg gamle bilder på papir bedre enn
+{digitale|493} bilder.
+
+# a2-b13-p3
+I går fikk jeg en {tekstmelding|505} på mobilen fra en gammel venn. Vi hadde ikke hatt {kontakt|486} på fem år. Han
+skrev: «Jeg har en stor {nyhet|488}: Jeg skal flytte til Oslo!» Om kvelden ringte jeg ham, og vi hadde en lang
+{samtale|483}. Vi {pratet|484} om gamle dager. Han har lest en {artikkel|490} om byen, og han ser på en norsk
+{serie|497} for å lære språket. Han tror at Oslo er helt {annerledes|520} enn byen han bor i nå. Til slutt sa jeg:
+«{Ta kontakt|487} når du kommer! Hvis jeg ikke svarer, kan du legge igjen en {beskjed|485}.»
+
+# a2-b13-p4
+Når man flytter til en ny {kommune|511}, må man {melde|517} fra om den nye adressen. Det gjør man på et
+{offentlig|514} kontor eller på nettet. Først må man {fylle ut|516} et {skjema|512} med navn, adresse og
+{personnummer|515}. Husk også {underskriften|513} din! Hvis du går til kontoret, må du vise {legitimasjon|518}, for
+eksempel pass eller førerkort, og ta med alle viktige {dokumenter|509}. Du finner mer {informasjon|491} på
+nettsiden til kontoret.
+
+// ---------------------------------------------------------------- block 14
+# a2-b14-p1
+En turist stoppet meg i {sentrum|541} og spurte om veien til {postkontoret|523}. Hun ville sende litt {post|522}
+hjem og trengte {frimerker|524}. «Gå over {broen|534} og {følg|543} gata til {torget|529}», sa jeg. «Der ser du en
+stor, hvit {kirke|532}. Rett bak den, på {hjørnet|536}, er det et gult {skilt|533}. Der er det.» Hun sa takk og
+fortalte at offentlig {transport|540} i Norge er dyr.
+
+# a2-b14-p2
+Da vi kom til hotellet, fikk vi et papir med {regler|538} i {resepsjonen|544}. Det er {forbudt|535} å røyke inne,
+og det står i norsk {lov|539}. Hunder er {tillatt|545}, men de må være på rommet om natta. Gjestene {har lov
+til|542} å parkere gratis bak hotellet. Stranda ved hotellet er {privat|527}, og man må kaste søppel i
+{søppelkassene|546}. Hotellet tilbyr også mange {tjenester|537}, for eksempel å vaske klær. Når vi reiser hjem, må
+vi {skrive under|530} på regningen.
+
+# a2-b14-p3
+I går kveld var det {brann|525} i et hus i {sentrum|541}. Naboene ringte {brannvesenet|547}, og de kom etter fem
+minutter. Ingen ble skadet, men familien som bodde der, var veldig {bekymret|548}. Samme natt kom en {tyv|526}
+inn i bilen min og {stjal|531} radioen. Og i morges var det en {ulykke|528} i krysset ved skolen. Nå er jeg litt
+{nervøs|549} når jeg går ut om kvelden. «Ikke {bekymre deg|557}», sier mannen min. «Dette er et trygt sted.» Men
+jeg har en dårlig {følelse|550}.
+
+# a2-b14-p4
+Jeg {er vant til|560} kalde vintrer nå, og jeg {føler|554} at jeg hører hjemme i Norge. I går fikk jeg et brev om
+{skatten|521} min: Jeg får 3000 kroner tilbake! Det hadde jeg ikke ventet, så jeg ble veldig {overrasket|553}. I
+sommer skal vi besøke familien min, og jeg {gleder meg|551}. Sønnen min var {skuffet|552} i går, for han fikk
+dårlig karakter på en prøve. Men læreren sa at hun er {fornøyd|558} med ham, og jeg er {stolt|555} av ham. Mamma og
+pappa har vært gift i 40 år, og {kjærligheten|559} mellom dem er like sterk som før. Det er en stor {glede|556} å se dem.
+
+// ---------------------------------------------------------------- block 15
+# a2-b15-p1
+I juni fikk vi en {invitasjon|600} i posten: {Kusinen|586} min skulle {gifte seg|582} med kjæresten sin! Hele
+{slekta|587} var med i {bryllupet|581}, og {fetteren|584} min, broren hennes, kom helt fra Sverige. Etter kirken
+{gratulerte|585} vi dem. Vi {feiret|580} med god mat og musikk til klokka tre om natta, og {stemningen|573} var
+fantastisk. Før vi dro hjem, {klemte|598} hun alle og {takket|589} for gavene.
+
+# a2-b15-p2
+Da jeg flyttet til Norge, var jeg ofte {ensom|562}. Jeg {savnet|567} familien og vennene mine. Jeg er litt
+{sjenert|572}, så det var vanskelig å få nye venner. Men naboene var veldig {vennlige|564} og inviterte meg på
+kaffe. De {hilste|594} alltid når de så meg, og jeg følte at de {brydde seg om|575} meg. Nå har jeg bodd her i fire
+år, og jeg {trives|576} godt. Jeg har mange fine {minner|568} fra de første årene. Selv når det regner, er jeg i
+godt {humør|566}. Det er en stor {lykke|578} å ha gode venner.
+
+# a2-b15-p3
+Sønnen min er femten år og en typisk {tenåring|592}. Før var han så {høflig|565}, men nå er han ofte {frekk|569}
+mot oss. Han sier at han {er lei av|571} skolen, og han blir {irritert|563} når vi spør om leksene. Han synes at
+vi er {rare|574}. Men han er {ærlig|570}, så jeg vet at jeg kan {stole på|588} ham. Og han er flink til å
+{passe|593} søstera si på fem år. Bestemor sier at {ungdommen|591} i dag er helt annerledes enn før. «Hver
+{generasjon|590} har sine problemer», sier hun og ler.
+
+# a2-b15-p4
+I {påsken|597} var vi på hytta med to gode venner, Per og {samboeren|583} hans, Emma. Da vi kom, sa vi
+«{Takk for sist|596}!», for vi hadde ikke sett dem siden {nyttår|599}. De har et godt {forhold|579}, men Per blir
+litt {sjalu|561} når Emma prater med andre menn. Emma hadde nettopp fått ny jobb, så vi {feiret|580} med kake, og
+alle var i godt {humør|566}. «{Lykke til|577} med den nye jobben!» sa vi. Da vi kom hjem, fikk vi en melding:
+«Takk for en fin tur! {Hilsen|595} Emma og Per».
+
+// ---------------------------------------------------------------- block 16
+# a2-b16-p1
+Jeg {ble kjent med|612} kona mi i et {selskap|610} hos en venn. Hun sto alene ved vinduet. Jeg var nervøs, men jeg
+var {modig|603} og gikk over til henne. Vi pratet hele kvelden, og jeg ble {forelsket|606} med en gang. Det var
+{merkelig|601}: Vi hadde bodd i samme gate i to år uten å se hverandre. Da hun gikk hjem, ga hun meg en {klem|613}.
+En uke senere kom hun på {besøk|614}, og vi {kysset|611} for første gang. Nå har vi vært gift i ti år, og hun er
+{bestevennen|617} min. Jeg er virkelig {heldig|605}.
+
+# a2-b16-p2
+Jeg er {skilt|608}, så barna bor to uker hos meg og to uker hos faren sin. De {krangler|615} hele tiden. Den
+eldste er {lat|604} og hjelper aldri til hjemme, men søstera hans er veldig {hjelpsom|607}. Jeg prøver å være
+{tålmodig|602}, men det er ikke lett. Når de {oppfører seg|616} dårlig, må de gå på rommet sitt. Etterpå må de si
+unnskyld og {tilgi|618} hverandre. Bestemor kommer ofte på {besøk|614} og hjelper meg. Barn trenger mye
+{omsorg|619} fra begge foreldrene. Når de blir {voksne|609}, blir de sikkert gode venner.
+
+# a2-b16-p3
+Ahmed kom til Norge som {flyktning|631} for ti år siden. Det var {krig|627} i {hjemlandet|633} hans, og han ville
+leve i {fred|628}. Nå er han en av mange {innvandrere|632} i byen. {Livet|621} hans har {forandret|630} seg mye.
+Han har en annen {religion|640} enn de fleste nordmenn og går ikke i kirken, men han liker norsk {kultur|639}, og
+han har lært mange norske {tradisjoner|638}, for eksempel å gå på ski. Han vil gjøre noe for {samfunnet|620}, så
+han jobber frivillig med barn. «Det er mange problemer i {verden|622}», sier han, «men vi kan hjelpe hverandre.»
+
+# a2-b16-p4
+Neste måned skal {innbyggerne|634} i kommunen {stemme|623}. I går kom en {politiker|625} til norskkurset vårt og
+snakket om {politikk|624}. Hun sa at prisene på mat {øker|629} hvert år, og at skatten for folk med lav lønn må
+{synke|636}. «Hver {stemme|626} er viktig», sa hun. «Vi er alle en del av {samfunnet|620}.» En elev spurte om
+{kongen|635} og kona hans, {dronningen|637}. «De er viktige for Norge, men de bestemmer ikke over landet», svarte
+hun.
+
+// ---------------------------------------------------------------- block 17
+# a2-b17-p1
+17. mai er {nasjonaldagen|652} i Norge. Da feirer vi {friheten|655} vår, og barna går i tog i gatene. Norge har
+omtrent 5,5 {millioner|650} innbyggere, og omtrent 17 {prosent|651} er født i et annet land. Byene har blitt mer
+{internasjonale|645}, og på gata hører du mange {utenlandske|646} språk. For hundre år siden var Norge et
+{fattig|647} land. Nå er det {rikt|649}, men ikke alle har det bra. Byene {vokser|653}, og prisene på leiligheter
+{stiger|648} hvert år. Likevel sier mange på 17. mai: «Gratulerer med dagen, {kjære|644} Norge!»
+
+# a2-b17-p2
+På kurset diskuterte vi om det er best å bo i byen eller på landet. Alle hadde en {mening|656}. Det er stor
+{forskjell|661} på byen og landet. Jeg mener at byen er best. En stor {fordel|659} er at det er flere
+{muligheter|663} for jobb. Et godt {eksempel|671} er Oslo. En {ulempe|660} er at boligene er dyre. Maria var
+{uenig|642}. Hun mener at livet på landet er bedre for barn. «Vi flyttet ut av byen på {grunn|657} av barna», sa
+hun. Ali var {enig|641} med henne, for han har også barn. Læreren sa at det ikke finnes ett riktig svar. Det er et
+{valg|665} hver familie må ta.
+
+# a2-b17-p3
+Bestemor blir 90 år, og vi har {planlagt|680} en stor fest for henne i to måneder. Først var det en stor
+{utfordring|677}: Huset vårt er for lite. Broren min {foreslo|664} at vi kunne leie et stort rom på skolen. Det var
+et godt {forslag|666}, og det {løste|668} problemet. Men vi {tvilte|672} på om bestemor ville like det. «Vi
+{burde|667} spørre henne», sa mamma. Bestemor ble glad: «Det er en god {løsning|669}!» Nå er {planen|670} klar.
+Festen begynner klokka seks {presis|654}, og det er ingen {tvil|675}: Det blir en fin kveld.
+
+# a2-b17-p4
+Vi bor {nær|643} sjøen, og i år har vi {lagt merke til|678} at det er mye søppel på stranda. Søppel i havet
+{påvirker|674} fisk og fugler. Hva er {årsaken|658}? Mange kaster søppel i naturen, og vinden tar det med seg til
+sjøen. Dette er en viktig {sak|673} for alle som bor her. Vi må {endre|662} vanene våre. I går ryddet vi stranda
+sammen med naboene, og vi {fylte|676} ti store poser. Det var {skikkelig|679} hardt arbeid, men alle var fornøyde
+etterpå. Barna fikk også en {mulighet|663} til å lære om miljøet. Nå har vi en {plan|670}: Vi skal gjøre det en
+gang i måneden.
+
+// ---------------------------------------------------------------- block 18
+# a2-b18-p1
+{Forrige|696} lørdag {forsvant|695} katten vår. Vi {lette|705} i hele huset og i hagen, men den var {borte|700}.
+Barna var veldig triste. Søndag kveld hørte vi en rar {lyd|698} fra kjelleren. Vi gikk {forsiktig|711} ned trappa.
+Plutselig {hoppet|715} katten ut av et gammelt skap og {skremte|720} oss! Vi {oppdaget|703} at den hadde ligget der i
+to dager. {Heldigvis|707} var den frisk, bare litt sulten. Barna lekte med den en lang {stund|702}.
+
+# a2-b18-p2
+Mannen min har alltid {drømt|709} om å reise til Svalbard. I fjor fikk vi endelig en {sjanse|690} til å reise dit.
+{Til tross for|688} det kalde været var det en fantastisk {opplevelse|694}. Vi {opplevde|684} at sola aldri gikk
+ned. Naturen var {nydelig|719}, og det var så stille at det er vanskelig å {beskrive|687}. Noen ganger var det som
+en {drøm|713}, men alt var {ekte|714}. Det var {i hvert fall|710} den beste reisen vi har hatt.
+
+# a2-b18-p3
+Nå er det {på tide|704} å gjøre noe med huset. Jeg har skrevet en lang {liste|681}. Jeg har {lovet|691} mamma å
+male stua, men jeg har ikke begynt {ennå|686}. Vinduet på badet er ødelagt, og jeg må {sjekke|697} alle lampene.
+Naboen min er håndverker, og han vil {så klart|693} hjelpe meg. Han hadde mange {nyttige|708} ideer. Han sa at jeg
+burde {unngå|682} å male når det er fuktig ute. «Unnskyld at jeg spør så mye», sa jeg. «{Ikke noe problem|699}»,
+svarte han. {Forresten|716} vil han gjerne ha et {stykke|706} kake for hjelpen.
+
+# a2-b18-p4
+Bestefaren min {døde|689} i fjor, 92 år gammel. Han hadde en spennende {bakgrunn|685}: Han hadde jobbet på båter
+over hele verden og {opplevd|684} mye. En gang {brant|712} huset hans ned, men han mistet aldri {håpet|718}. Han
+{overrasket|701} oss alltid med små gaver. Hver søndag satt vi en {stund|702} sammen og drakk kaffe. Når vi spurte
+hvordan det gikk, svarte han «{Sånn passe|717}» og smilte. {Fortsatt|692} savner jeg ham hver dag. «{Det er
+synd|683} at dere ikke kjente ham bedre», sier jeg ofte til barna mine.

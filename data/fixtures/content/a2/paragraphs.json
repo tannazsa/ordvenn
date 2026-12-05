@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a2-b01-p1",
+    "block": 1,
+    "text": "Mandag var en [[a2-0009|travel]] dag. Jeg sto opp [[a2-0038|tidlig]] fordi jeg hadde et [[a2-0007|møte]] klokka åtte. Toget var [[a2-0004|forsinket]], så jeg måtte [[a2-0040|vente]] i tjue minutter. Jeg kom for [[a2-0039|sent]] til møtet. En [[a2-0006|kollega]] sa: «Du kan [[a2-0013|kanskje]] ta bussen [[a2-0005|i stedet for]] toget i morgen.» Etter møtet skulle jeg [[a2-0002|bestille]] en [[a2-0003|billett]] til Bergen, men [[a2-0010|plutselig]] husket jeg at jeg hadde en [[a2-0001|avtale]] hos legen. Jeg hadde helt [[a2-0008|glemt]] den!",
+    "targets": ["a2-0009", "a2-0038", "a2-0007", "a2-0004", "a2-0040", "a2-0039", "a2-0006", "a2-0013", "a2-0005", "a2-0002", "a2-0003", "a2-0010", "a2-0001", "a2-0008"]
+  },
+  {
+    "id": "a2-b01-p2",
+    "block": 1,
+    "text": "Jeg har nettopp [[a2-0016|flyttet]] til en ny [[a2-0015|leilighet]]. [[a2-0017|Husleien]] er ikke [[a2-0023|billig]], og den første [[a2-0011|regningen]] kom i går. Jeg må [[a2-0012|betale]] den før fredag. I kveld var jeg [[a2-0018|sulten]], så jeg gikk for å [[a2-0021|handle]]. [[a2-0022|Butikken]] ved siden av huset er ganske [[a2-0024|dyr]], men den er åpen til klokka elleve. Hjemme ville jeg [[a2-0019|lage]] [[a2-0020|middag]]. Da ringte [[a2-0014|naboen]] min på døra og spurte om vi kunne spise sammen.",
+    "targets": ["a2-0016", "a2-0015", "a2-0017", "a2-0023", "a2-0011", "a2-0012", "a2-0018", "a2-0021", "a2-0022", "a2-0024", "a2-0019", "a2-0020", "a2-0014"]
+  },
+  {
+    "id": "a2-b01-p3",
+    "block": 1,
+    "text": "På lørdag hadde søsteren min [[a2-0033|bursdag]]. Hun hadde [[a2-0032|invitert]] hele familien. [[a2-0026|Været]] var dårlig: Det [[a2-0027|regnet]], og det var [[a2-0028|kaldt]] ute. Men inne var det [[a2-0029|varmt]] og hyggelig. Jeg [[a2-0031|hilste]] på alle og ga henne en [[a2-0034|gave]], en bok om [[a2-0025|dyr]]. Hun ble veldig [[a2-0035|glad]]. Sent på kvelden var jeg [[a2-0036|trøtt]]. Jeg sa [[a2-0030|ha det]] og gikk hjem for å [[a2-0037|sove]].",
+    "targets": ["a2-0033", "a2-0032", "a2-0026", "a2-0027", "a2-0028", "a2-0029", "a2-0031", "a2-0034", "a2-0025", "a2-0035", "a2-0036", "a2-0030", "a2-0037"]
+  }
+]

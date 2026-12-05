@@ -1,0 +1,211 @@
+# A2 source list, continued. Same columns as a2-1.txt.
+
+## block 11: nature and weather / free time, sport and culture / opinions and discussion / useful everyday words
+hav | n | et | 0 | sea, ocean | | Huset ligger rett ved havet. | The house is right by the sea.
+elv | n | ei | | river | | Vi badet i elva hele sommeren. | We swam in the river all summer.
+innsjø | n | en | | lake | | Det er mange innsjøer i Finland. | There are many lakes in Finland.
+øy | n | ei | | island | | De har ei hytte på ei lita øy. | They have a cabin on a small island.
+dal | n | en | | valley | | Gården ligger i dalen. | The farm is in the valley.
+bakke | n | en | | hill, slope; ground | | Barna løper ned bakken. | The children run down the hill.
+stein | n | en | | stone, rock | | Han satt på en stor stein ved vannet. | He sat on a big rock by the water.
+tørr | adj | | tørt,tørre | dry | | Sommeren i fjor var veldig tørr. | Last summer was very dry.
+ta vare på | expr | | | take care of, look after | | Kan du ta vare på katten mens vi er borte? | Can you look after the cat while we are away?
+gress | n | et | - | grass | | Vi satt i gresset og spiste is. | We sat in the grass and ate ice cream.
+blad | n | et | 0 | leaf; magazine | | Om høsten blir bladene gule og røde. | In autumn the leaves turn yellow and red.
+ku | n | ei | kyr,kua,kyrne | cow | | Kyrne står ute om sommeren. | The cows are outside in summer.
+sau | n | en | | sheep | | Det går mange sauer på fjellet. | There are many sheep grazing in the mountains.
+våt | adj | | vått,våte | wet | | Skoene mine er helt våte. | My shoes are completely wet.
+vanne | v | | a | water (plants) | | Jeg vanner blomstene hver kveld. | I water the flowers every evening.
+miljø | n | et | | environment | | Vi må ta vare på miljøet. | We must take care of the environment.
+luft | n | ei | - | air | | Det er godt å komme ut i frisk luft. | It's good to get out into the fresh air.
+årstid | n | en | | season (of the year) | | Høsten er min favorittårstid. | Autumn is my favourite season.
+gård | n | en | | farm | | Besteforeldrene mine bor på en gård. | My grandparents live on a farm.
+overskyet | adj | | overskyet,overskyede | cloudy, overcast | | I dag er det overskyet, men varmt. | Today it is cloudy, but warm.
+bonde | n | en | bønder,bonden,bøndene | farmer |  | Bonden har mange kyr og sauer. | The farmer has many cows and sheep.
+plante | n | en | | plant | | Husk å vanne plantene mens jeg er borte. | Remember to water the plants while I'm away.
+klima | n | et | - | climate | | Klimaet i Nord-Norge er kaldt. | The climate in Northern Norway is cold.
+interesse | n | en | | interest | | Vi har mange felles interesser. | We have many interests in common.
+aktivitet | n | en | | activity | | Skolen har mange aktiviteter etter skoletid. | The school has many activities after school.
+tape | v | | te | lose (a match, game) | | Laget vårt tapte to mot null. | Our team lost two-nil.
+kunst | n | en | - | art | | Hun er interessert i moderne kunst. | She is interested in modern art.
+museum | n | et | museer,museet,museene | museum | | Vi besøkte et museum i Oslo. | We visited a museum in Oslo.
+utstilling | n | en | | exhibition | | Det er en ny utstilling på museet. | There is a new exhibition at the museum.
+gi opp | expr | | | give up | | Ikke gi opp, du klarer det! | Don't give up, you can do it!
+teater | n | et | teatre,teateret,teatrene | theatre | | Vi skal i teateret på lørdag. | We are going to the theatre on Saturday.
+jogge | v | | a | jog | | Jeg jogger rundt vannet tre ganger i uka. | I jog around the lake three times a week.
+slappe av | expr | | | relax | | I helgen skal jeg bare slappe av. | At the weekend I'm just going to relax.
+ha rett | expr | | | be right | | Du har rett, det var min feil. | You're right, it was my fault.
+dessuten | adv | | | besides, moreover | | Det er for dyrt, og dessuten har vi ikke tid. | It's too expensive, and besides we don't have time.
+ta feil | expr | | | be wrong, be mistaken | | Jeg tok feil av datoen. | I got the date wrong.
+altså | adv | | | so, that is (to say) | | Vi møtes altså klokka fem? | So we're meeting at five?
+velge | v | | velger,valgte,valgt | choose; elect | | Du kan velge mellom kaffe og te. | You can choose between coffee and tea.
+bestemme | v | | te | decide | | Det er du som bestemmer. | You're the one who decides.
+farlig | adj | | farlig,farlige | dangerous | | Det er farlig å bade i elva. | It's dangerous to swim in the river.
+
+## block 12: free time, sport and culture / communication, media and technology / opinions and discussion / useful everyday words
+forestilling | n | en | | performance, show | | Forestillingen begynner klokka sju. | The performance starts at seven.
+interessert | adj | | interessert,interesserte | interested | | Er du interessert i fotball? | Are you interested in football?
+heie | v | | a | cheer (for: heie på) | | Vi heier på det norske laget. | We are cheering for the Norwegian team.
+instrument | n | et | | (musical) instrument | | Spiller du et instrument? | Do you play an instrument?
+gitar | n | en | | guitar | | Sønnen min spiller gitar i et band. | My son plays guitar in a band.
+fiske | v | | a | fish | | Bestefar lærte meg å fiske. | Grandad taught me to fish.
+piano | n | et | | piano | | Hun har spilt piano siden hun var liten. | She has played the piano since she was little.
+band | n | et | 0 | band | | Bandet spiller på festivalen i sommer. | The band is playing at the festival this summer.
+roman | n | en | | novel | | Jeg leser en spennende roman nå. | I'm reading an exciting novel right now.
+dikt | n | et | 0 | poem | | Hun skrev et dikt til mora si. | She wrote a poem for her mother.
+strikke | v | | a | knit | | Bestemor strikker gensere til hele familien. | Grandma knits sweaters for the whole family.
+holde på med | expr | | | be busy with, be doing | | Hva holder du på med? | What are you doing?
+forfatter | n | en | | author, writer | | Hvem er din favorittforfatter? | Who is your favourite author?
+kamp | n | en | | match, game; fight | | Vi så fotballkampen på TV. | We watched the football match on TV.
+lag | n | et | 0 | team |  | Hvilket lag liker du best? | Which team do you like best?
+spiller | n | en | | player | | Han er den beste spilleren på laget. | He is the best player on the team.
+bake | v | | te | bake | | Vi baker kake til bursdagen. | We are baking a cake for the birthday.
+konkurranse | n | en | | competition | | Hun vant en konkurranse på skolen. | She won a competition at school.
+slå | v | | slår,slo,slått | hit, beat; strike | | Norge slo Sverige tre mot en. | Norway beat Sweden three-one.
+trener | n | en | | coach, trainer | | Treneren var fornøyd med laget. | The coach was pleased with the team.
+populær | adj | | populært,populære | popular | | Denne kafeen er veldig populær. | This café is very popular.
+klubb | n | en | | club | | Han er med i en fotballklubb. | He is a member of a football club.
+melde seg på | v | | te | sign up, register (for) | | Jeg har meldt meg på et norskkurs. | I have signed up for a Norwegian course.
+fotografere | v | | te | photograph, take photos | | Hun liker å fotografere fugler. | She likes photographing birds.
+medlem | n | et | medlemmer,medlemmet,medlemmene | member | | Laget har over hundre medlemmer. | The team has over a hundred members.
+samle på | expr | | | collect (as a hobby) | | Han samler på gamle frimerker. | He collects old stamps.
+festival | n | en | | festival | | Vi drar på musikkfestival i juli. | We are going to a music festival in July.
+håndball | n | en | - | handball | | Dattera min spiller håndball. | My daughter plays handball.
+treningssenter | n | et | treningssentre,treningssenteret,treningssentrene | gym, fitness centre | | Jeg går på treningssenter to ganger i uka. | I go to the gym twice a week.
+nett | n | et | 0 | internet; net | | Jeg fant oppskriften på nettet. | I found the recipe on the internet.
+nettside | n | en | | website | | Du finner mer informasjon på nettsiden vår. | You'll find more information on our website.
+laste ned | expr | | | download | | Du kan laste ned appen gratis. | You can download the app for free.
+lade | v | | a | charge (a battery) | | Jeg må lade mobilen. | I need to charge my phone.
+app | n | en | | app | | Jeg betaler regningene med en app. | I pay the bills with an app.
+skjerm | n | en | | screen | | Skjermen på mobilen min er ødelagt. | The screen on my mobile phone is broken.
+passord | n | et | 0 | password | | Jeg har glemt passordet mitt. | I have forgotten my password.
+logge inn | expr | | | log in | | Jeg får ikke logget inn. | I can't log in.
+jo | adv | | | after all, you know (particle); yes (to a negative question) | | Du vet jo at jeg ikke liker kaffe. | You know I don't like coffee, after all.
+umulig | adj | | umulig,umulige | impossible | | Det er umulig å finne parkering her. | It's impossible to find parking here.
+usikker | adj | | usikkert,usikre | unsure, uncertain | | Jeg er usikker på hva jeg skal velge. | I'm unsure what to choose.
+
+## block 13: communication, media and technology / town, services and rules / useful everyday words
+batteri | n | et | | battery | | Batteriet er nesten tomt. | The battery is almost flat.
+klikke | v | | a | click | | Klikk på den blå knappen. | Click the blue button.
+samtale | n | en | | conversation; (phone) call | | Vi hadde en lang samtale om jobben. | We had a long conversation about work.
+prate | v | | a | chat, talk | | Vi pratet lenge i telefonen. | We chatted on the phone for a long time.
+beskjed | n | en | | message | | Kan du gi ham beskjed om møtet? | Can you let him know about the meeting?
+kontakt | n | en | - | contact | | Vi har god kontakt med naboene. | We have good contact with the neighbours.
+ta kontakt | expr | | | get in touch, contact | | Ta kontakt hvis du har spørsmål. | Get in touch if you have any questions.
+nyhet | n | en | | (piece of) news | | Jeg har en god nyhet til deg! | I have some good news for you!
+lagre | v | | a | save, store | | Husk å lagre dokumentet. | Remember to save the document.
+artikkel | n | en | artikler,artikkelen,artiklene | article | | Jeg leste en interessant artikkel i avisa. | I read an interesting article in the newspaper.
+informasjon | n | en | - | information | | Du får mer informasjon i resepsjonen. | You can get more information at reception.
+sosiale medier | expr | | | social media | | Han bruker mye tid på sosiale medier. | He spends a lot of time on social media.
+digital | adj | | digitalt,digitale | digital | | Nå er nesten alt digitalt. | Now almost everything is digital.
+reklame | n | en | | advertising; advert | | Det er for mye reklame på TV. | There is too much advertising on TV.
+program | n | et | programmer,programmet,programmene | programme; program | | Hva er ditt favorittprogram på TV? | What is your favourite TV programme?
+slette | v | | a | delete | | Jeg slettet bildet ved en feil. | I deleted the picture by mistake.
+serie | n | en | | series | | Vi ser en ny serie hver kveld. | We are watching a new series every evening.
+skrive ut | expr | | | print (out) | | Kan du skrive ut billettene? | Can you print the tickets?
+video | n | en | | video | | Hun la ut en video av hunden. | She posted a video of the dog.
+kamera | n | et | | camera | | Jeg tok bildet med et gammelt kamera. | I took the picture with an old camera.
+dele | v | | te | share; divide | | Vi deler en pizza. | We are sharing a pizza.
+kommentar | n | en | | comment | | Takk for alle hyggelige kommentarer! | Thanks for all the kind comments!
+legge ut | expr | | | post (online) | | Hun la ut bilder fra ferien. | She posted pictures from the holiday.
+nettbrett | n | et | 0 | tablet (computer) | | Barna ser film på nettbrettet. | The children watch films on the tablet.
+tekstmelding | n | en | | text message | | Jeg sendte ham en tekstmelding. | I sent him a text message.
+bruker | n | en | | user | | Appen har over en million brukere. | The app has over a million users.
+virke | v | | a | work, function; seem | | Virker internettet hos deg? | Is the internet working at your place?
+søke etter | expr | | | search for | | Jeg søkte etter billige flybilletter. | I searched for cheap plane tickets.
+dokument | n | et | | document | | Send meg dokumentet på e-post. | Send me the document by email.
+e-post | n | en | | email | | Jeg fikk en e-post fra sjefen. | I got an email from the boss.
+kommune | n | en | | municipality, local council | | Kommunen har bygd en ny skole. | The municipality has built a new school.
+skjema | n | et | | form (to fill in) | | Du må fylle ut et skjema. | You have to fill in a form.
+underskrift | n | en | | signature | | Vi trenger underskriften din her. | We need your signature here.
+offentlig | adj | | offentlig,offentlige | public | | Vi reiser mest med offentlig transport. | We mostly travel by public transport.
+personnummer | n | et | personnumre,personnummeret,personnumrene | (Norwegian) national identity number | | Du trenger personnummer for å åpne en bankkonto. | You need a national identity number to open a bank account.
+fylle ut | expr | | | fill in | | Fyll ut navn og adresse her. | Fill in your name and address here.
+melde | v |  | te | report, notify; announce |  | Hun meldte fra til politiet. | She reported it to the police.
+legitimasjon | n | en | - | ID, identification | | Har du legitimasjon? | Do you have ID?
+perfekt | adj | | perfekt,perfekte | perfect | | Været var perfekt for en tur. | The weather was perfect for a trip.
+annerledes | adj | | annerledes,annerledes | different | | Livet i Norge er annerledes enn jeg trodde. | Life in Norway is different from what I thought.
+
+## block 14: town, services and rules / feelings and personality
+skatt | n | en | | tax | | Vi betaler mye skatt i Norge. | We pay a lot of tax in Norway.
+post | n | en | - | post, mail | | Har det kommet noe post i dag? | Has any post come today?
+postkontor | n | et | | post office | | Jeg må hente en pakke på postkontoret. | I need to collect a parcel at the post office.
+frimerke | n | et | | stamp | | Jeg trenger et frimerke til dette brevet. | I need a stamp for this letter.
+brann | n | en | | fire | | Det var brann i en leilighet i natt. | There was a fire in a flat last night.
+tyv | n | en | | thief | | Politiet tok tyven samme dag. | The police caught the thief the same day.
+privat | adj | | privat,private | private | | Dette er en privat vei. | This is a private road.
+ulykke | n | en |  | accident |  | Det skjedde en ulykke i krysset i går. | There was an accident at the junction yesterday.
+torg | n | et | 0 | (market) square | | Vi møtes på torget klokka tolv. | We'll meet in the square at twelve.
+skrive under | expr | | | sign | | Kan du skrive under her? | Can you sign here?
+stjele | v | | stjeler,stjal,stjålet | steal | | Noen har stjålet sykkelen min! | Someone has stolen my bike!
+kirke | n | en | | church | | Kirken i byen er over 800 år gammel. | The church in the town is over 800 years old.
+skilt | n | et | 0 | sign | | Skiltet sier at det er forbudt å parkere her. | The sign says that parking is forbidden here.
+bro | n | en | | bridge | | Vi syklet over broen. | We cycled across the bridge.
+forbudt | adj | | forbudt,forbudte | forbidden, not allowed | | Det er forbudt å røyke inne. | Smoking is not allowed inside.
+hjørne | n | et | | corner | | Butikken ligger på hjørnet. | The shop is on the corner.
+tjeneste | n | en | | service; favour | | Kan du gjøre meg en tjeneste? | Can you do me a favour?
+regel | n | en | regler,regelen,reglene | rule | | Det er viktig å følge reglene. | It is important to follow the rules.
+lov | n | en | | law | law | Det er mot loven å kjøre for fort. | It is against the law to drive too fast.
+transport | n | en | - | transport | | Offentlig transport er dyr i Norge. | Public transport is expensive in Norway.
+sentrum | n | et | -,sentrum,- | city centre, town centre |  | Vi bor ti minutter fra sentrum. | We live ten minutes from the city centre.
+ha lov til | expr | | | be allowed to, may | | Har vi lov til å parkere her? | Are we allowed to park here?
+følge | v | | følger,fulgte,fulgt | follow; accompany | | Jeg følger deg til stasjonen. | I'll walk you to the station.
+resepsjon | n | en | | reception (desk) | | Du får nøkkelen i resepsjonen. | You get the key at reception.
+tillatt | adj | | tillatt,tillatte | allowed, permitted | | Er det tillatt å ta med hund? | Is it allowed to bring a dog?
+søppelkasse | n | en | | rubbish bin | | Kast papiret i søppelkassen. | Throw the paper in the rubbish bin.
+brannvesen | n | et | - | fire service, fire brigade | | Ring brannvesenet på 110! | Call the fire service on 110!
+bekymret | adj | | bekymret,bekymrede | worried | | Mora er bekymret for sønnen sin. | The mother is worried about her son.
+nervøs | adj | | nervøst,nervøse | nervous | | Jeg er alltid nervøs før eksamen. | I am always nervous before an exam.
+følelse | n | en | | feeling | | Det er en god følelse å være ferdig. | It's a good feeling to be finished.
+glede seg | v |  | a | look forward (to: glede seg til); be glad |  | Jeg gleder meg til ferien! | I'm looking forward to the holiday!
+skuffet | adj | | skuffet,skuffede | disappointed | | Han ble skuffet da laget tapte. | He was disappointed when the team lost.
+overrasket | adj | | overrasket,overraskede | surprised | | Hun ble overrasket over gaven. | She was surprised by the present.
+føle | v | | te | feel | | Jeg føler meg mye bedre i dag. | I feel much better today.
+stolt | adj | | stolt,stolte | proud | | Foreldrene er stolte av dattera si. | The parents are proud of their daughter.
+glede | n | en | | joy, pleasure | | Barna hoppet av glede. | The children jumped for joy.
+bekymre seg | v |  | a | worry |  | Ikke bekymre deg, det går bra. | Don't worry, it'll be fine.
+fornøyd | adj | | fornøyd,fornøyde | pleased, satisfied | | Er du fornøyd med den nye jobben? | Are you pleased with the new job?
+kjærlighet | n | en | - | love |  | Kjærlighet er det viktigste i livet. | Love is the most important thing in life.
+være vant til | expr | | | be used to | | Jeg er ikke vant til så mye snø. | I'm not used to so much snow.
+
+## block 15: feelings and personality / relationships and celebrations
+sjalu | adj | | sjalu,sjalu | jealous | | Broren hans er sjalu på ham. | His brother is jealous of him.
+ensom | adj | | ensomt,ensomme | lonely | | Mange gamle mennesker er ensomme. | Many old people are lonely.
+irritert | adj | | irritert,irriterte | annoyed, irritated | | Hun ble irritert fordi bussen var sen. | She got annoyed because the bus was late.
+vennlig | adj | | vennlig,vennlige | friendly, kind | | Alle på kontoret er veldig vennlige. | Everyone at the office is very friendly.
+høflig | adj | | høflig,høflige | polite | | Det er høflig å si takk. | It's polite to say thank you.
+humør | n | et | - | mood, temper | | Sjefen er i godt humør i dag. | The boss is in a good mood today.
+savne | v | | a | miss | | Jeg savner familien min når jeg er borte. | I miss my family when I am away.
+minne | n | et | | memory | | Jeg har mange gode minner fra den sommeren. | I have many good memories from that summer.
+frekk | adj | | frekt,frekke | rude, cheeky | | Det var frekt å si det. | It was rude to say that.
+ærlig | adj | | ærlig,ærlige | honest | | Vær ærlig, liker du kaka? | Be honest, do you like the cake?
+være lei av | expr | | | be fed up with, be tired of | | Jeg er lei av regnet! | I'm fed up with the rain!
+sjenert | adj | | sjenert,sjenerte | shy | | Han er litt sjenert med nye folk. | He's a bit shy with new people.
+stemning | n | en | | mood, atmosphere | | Det var god stemning på festen. | There was a good atmosphere at the party.
+rar | adj | | rart,rare | strange, weird | | Det var en rar film. | It was a strange film.
+bry seg om | v |  | dde | care about |  | Han bryr seg ikke om hva andre mener. | He doesn't care what others think.
+trives | v | | trives,trivdes,trivdes | be happy, thrive, enjoy (a place) | | Jeg trives godt i Norge. | I am happy living in Norway.
+lykke til | expr | | | good luck | | Lykke til på intervjuet i morgen! | Good luck at the interview tomorrow!
+lykke | n | en | - | happiness; luck | | Penger gir ikke alltid lykke. | Money does not always bring happiness.
+forhold | n | et | 0 | relationship; conditions | | De har et godt forhold til naboene. | They have a good relationship with the neighbours.
+feire | v | | a | celebrate | | Vi feiret bursdagen hans med kake. | We celebrated his birthday with cake.
+bryllup | n | et | 0 | wedding | | Vi er invitert i bryllup i juni. | We are invited to a wedding in June.
+gifte seg | v |  | a | get married |  | De giftet seg i fjor sommer. | They got married last summer.
+samboer | n | en | | partner (living together) | | Jeg bor sammen med samboeren min. | I live with my partner.
+fetter | n | en | | (male) cousin | | Fetteren min bor i Stavanger. | My cousin lives in Stavanger.
+gratulere | v | | te | congratulate | | Jeg vil gratulere deg med den nye jobben! | I'd like to congratulate you on the new job!
+kusine | n | en | | (female) cousin | | Kusinen min og jeg er like gamle. | My cousin and I are the same age.
+slekt | n | ei | | relatives, family | | Hele slekta kom i bursdagen til bestemor. | All the relatives came to grandma's birthday.
+stole på | expr | | | trust, rely on | | Du kan alltid stole på meg. | You can always trust me.
+takke | v | | a | thank | | Jeg vil takke alle for hjelpen. | I want to thank everyone for the help.
+generasjon | n | en | | generation | | Tre generasjoner bor i det samme huset. | Three generations live in the same house.
+ungdom | n | en | ungdommer,ungdommen,ungdommene | youth; young people | | Mange ungdommer jobber i butikk om sommeren. | Many young people work in shops in summer.
+tenåring | n | en | | teenager | | Det er ikke lett å være tenåring. | It's not easy being a teenager.
+passe | v | | a | look after, take care of | look after | Kan du passe barna i kveld? | Can you look after the children tonight?
+hilse | v | | te | greet, say hello | | Hils familien din fra meg! | Say hello to your family from me!
+hilsen | n | en | | greeting; regards | | Mange hilsener fra oss alle! | Best wishes from all of us!
+takk for sist | expr | | | thanks for last time (said when meeting again) | | Hei, og takk for sist! Det var en hyggelig kveld. | Hi, and thanks for last time! It was a nice evening.
+påske | n | en | | Easter | | I påsken går vi på ski på fjellet. | At Easter we go skiing in the mountains.
+klemme | v | | te | hug; squeeze | | Han klemte barna før han dro. | He hugged the children before he left.
+nyttår | n | et | 0 | New Year | | Vi feiret nyttår hos venner i Oslo. | We celebrated New Year with friends in Oslo.
+invitasjon | n | en | | invitation | | Takk for invitasjonen! | Thank you for the invitation!

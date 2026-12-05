@@ -1,0 +1,291 @@
+/* Styles for the exercise screens (WP4). Uses the variables from src/styles.css. */
+
+.ex-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+.ex-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin: 8px 0;
+  min-height: 52px;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+a.ex-row:active {
+  background: var(--panel);
+}
+
+.ex-row.disabled {
+  opacity: 0.65;
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #e6efff;
+  color: var(--accent);
+}
+
+.ex-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.ex-links span {
+  display: contents;
+}
+
+/* Gap-fill */
+
+.gap-text {
+  line-height: 2.9;
+  margin: 12px 0;
+  font-size: 1.05rem;
+}
+
+.gap {
+  white-space: normal;
+}
+
+.masked {
+  display: inline-block;
+  min-width: 4ch;
+  padding: 0 6px;
+  border-bottom: 2px dashed var(--muted);
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.masked.shown {
+  color: var(--fg);
+  border-bottom-color: var(--good);
+}
+
+.gap-input {
+  /* --bank-h is the sticky word bank's measured height (set in GapFillScreens.tsx). */
+  scroll-margin-top: calc(var(--bank-h, 0px) + 8px);
+  font: inherit;
+  max-width: 100%;
+  min-height: var(--tap-min);
+  padding: 2px 6px;
+  border: 1px solid var(--border);
+  border-bottom: 2px solid var(--accent);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.gap-input.focused {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px #cfe0fb;
+}
+
+.gap-input.right {
+  border-color: var(--good);
+  background: #e9f6ec;
+}
+
+.gap-input.wrong {
+  border-color: var(--again);
+  background: #fbeaea;
+  text-decoration: line-through;
+}
+
+.gap-answer {
+  overflow-wrap: anywhere;
+  color: var(--good);
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+.bank {
+  /* Above the text and sticky, so it stays in view while typing (the keyboard covers the bottom). */
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 10px;
+  background: var(--panel);
+  border-radius: 12px;
+}
+
+.bank-item {
+  min-height: var(--tap-min);
+  padding: 4px 12px;
+}
+
+.result-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+.result-list li {
+  padding: 3px 0;
+  overflow-wrap: anywhere;
+}
+
+.result-list .right > span:first-child {
+  color: var(--good);
+}
+
+.result-list .wrong > span:first-child {
+  color: var(--again);
+}
+
+/* Reading */
+
+.reading-text {
+  white-space: pre-wrap;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+.gloss {
+  font: inherit;
+  min-height: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  display: inline;
+  text-decoration: underline dotted var(--accent);
+  text-underline-offset: 3px;
+  cursor: pointer;
+  /* Inline padding enlarges the tap area to about --tap-min without moving the text. */
+  padding: 11px 3px;
+  margin: -11px -3px;
+}
+
+.gloss-en {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.question {
+  margin: 14px 0;
+}
+
+.question p {
+  margin: 4px 0;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.option {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.option:disabled {
+  opacity: 1;
+}
+
+.option.right {
+  border: 2px solid var(--good);
+  background: #e9f6ec;
+}
+
+.option.wrong {
+  border: 2px solid var(--again);
+  background: #fbeaea;
+}
+
+.feedback.right {
+  color: var(--good);
+  font-weight: 600;
+}
+
+.feedback.wrong {
+  color: var(--again);
+}
+
+.ex-textarea {
+  font: inherit;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--fg);
+  resize: vertical;
+}
+
+.saved-note {
+  color: var(--good);
+}
+
+/* Situation sentences */
+
+.word-card {
+  min-height: 0;
+}
+
+.situation {
+  margin: 16px 0;
+}
+
+.situation p {
+  margin: 2px 0;
+}
+
+.warning {
+  color: var(--hard);
+  margin: 4px 0;
+}
+
+/* My writing */
+
+.writing-entry h2 {
+  margin: 6px 0;
+}
+
+.writing-text {
+  white-space: pre-wrap;
+  margin: 4px 0;
+  user-select: text;
+}
+
+.writing-sentences {
+  padding-left: 20px;
+  margin: 6px 0;
+}
+
+.writing-sentences li {
+  margin: 6px 0;
+}
+
+/* Keeps a gap (or masked blank) and the punctuation right after it on one line. */
+.nowrap {
+  white-space: nowrap;
+}
+
+.still-to-do span[lang] {
+  font-weight: 600;
+}
+
+.ex-links .tap {
+  min-height: var(--tap-min);
+}

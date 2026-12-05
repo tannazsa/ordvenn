@@ -1,0 +1,7 @@
+[
+  { "id": "sit-01", "no": "Du snakker med en kollega på jobb.", "en": "You are talking to a colleague at work." },
+  { "id": "sit-02", "no": "Du ringer legekontoret for å bestille time.", "en": "You are calling the doctor's office to book an appointment." },
+  { "id": "sit-03", "no": "Du skriver en melding til en venn.", "en": "You are writing a message to a friend." },
+  { "id": "sit-04", "no": "Du står i kø i butikken.", "en": "You are standing in a queue in the shop." },
+  { "id": "sit-05", "no": "Du forteller familien om helgen din.", "en": "You are telling your family about your weekend." }
+]

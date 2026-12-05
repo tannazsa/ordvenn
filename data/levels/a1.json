@@ -1,0 +1,9194 @@
+{
+  "level": "a1",
+  "version": 1,
+  "words": [
+    {
+      "id": "a1-0001",
+      "order": 1,
+      "lemma": "være",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "er",
+        "past": "var",
+        "perfect": "har vært"
+      },
+      "en": "be",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0002",
+      "order": 2,
+      "lemma": "mann",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "menn",
+        "defSg": "mannen",
+        "defPl": "mennene"
+      },
+      "en": "man; husband",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0003",
+      "order": 3,
+      "lemma": "norsk",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "norsk",
+        "plural": "norske"
+      },
+      "en": "Norwegian",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0004",
+      "order": 4,
+      "lemma": "ha det",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "bye, goodbye",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0005",
+      "order": 5,
+      "lemma": "hei",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "hi, hello",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0006",
+      "order": 6,
+      "lemma": "hete",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "heter",
+        "past": "het",
+        "perfect": "har hett"
+      },
+      "en": "be called",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0007",
+      "order": 7,
+      "lemma": "kvinne",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kvinner",
+        "defSg": "kvinnen",
+        "defPl": "kvinnene"
+      },
+      "en": "woman",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0008",
+      "order": 8,
+      "lemma": "engelsk",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "engelsk",
+        "plural": "engelske"
+      },
+      "en": "English",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0009",
+      "order": 9,
+      "lemma": "god morgen",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "good morning",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0010",
+      "order": 10,
+      "lemma": "bo",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "bor",
+        "past": "bodde",
+        "perfect": "har bodd"
+      },
+      "en": "live (reside)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0011",
+      "order": 11,
+      "lemma": "takk",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "thanks, thank you",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0012",
+      "order": 12,
+      "lemma": "land",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "land",
+        "defSg": "landet",
+        "defPl": "landene"
+      },
+      "en": "country",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0013",
+      "order": 13,
+      "lemma": "hyggelig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "hyggelig",
+        "plural": "hyggelige"
+      },
+      "en": "nice, pleasant",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0014",
+      "order": 14,
+      "lemma": "komme",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "kommer",
+        "past": "kom",
+        "perfect": "har kommet"
+      },
+      "en": "come",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0015",
+      "order": 15,
+      "lemma": "hva heter du",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "what is your name?",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0016",
+      "order": 16,
+      "lemma": "språk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "språk",
+        "defSg": "språket",
+        "defPl": "språkene"
+      },
+      "en": "language",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0017",
+      "order": 17,
+      "lemma": "god",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "godt",
+        "plural": "gode",
+        "comparative": "bedre",
+        "superlative": "best"
+      },
+      "en": "good",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0018",
+      "order": 18,
+      "lemma": "snakke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "snakker",
+        "past": "snakket",
+        "perfect": "har snakket"
+      },
+      "en": "speak, talk",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0019",
+      "order": 19,
+      "lemma": "ja",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "yes",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0020",
+      "order": 20,
+      "lemma": "hyggelig å hilse på deg",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "nice to meet you",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0021",
+      "order": 21,
+      "lemma": "person",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "personer",
+        "defSg": "personen",
+        "defPl": "personene"
+      },
+      "en": "person",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0022",
+      "order": 22,
+      "lemma": "forstå",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "forstår",
+        "past": "forsto",
+        "perfect": "har forstått"
+      },
+      "en": "understand",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0023",
+      "order": 23,
+      "lemma": "bra",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "bra",
+        "plural": "bra"
+      },
+      "en": "good, fine",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0024",
+      "order": 24,
+      "lemma": "nei",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "no",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0025",
+      "order": 25,
+      "lemma": "ha",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "har",
+        "past": "hadde",
+        "perfect": "har hatt"
+      },
+      "en": "have",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0026",
+      "order": 26,
+      "lemma": "navn",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "navn",
+        "defSg": "navnet",
+        "defPl": "navnene"
+      },
+      "en": "name",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0027",
+      "order": 27,
+      "lemma": "ny",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "nytt",
+        "plural": "nye"
+      },
+      "en": "new",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0028",
+      "order": 28,
+      "lemma": "hvor kommer du fra",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "where are you from?",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0029",
+      "order": 29,
+      "lemma": "si",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "sier",
+        "past": "sa",
+        "perfect": "har sagt"
+      },
+      "en": "say",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0030",
+      "order": 30,
+      "lemma": "by",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "byer",
+        "defSg": "byen",
+        "defPl": "byene"
+      },
+      "en": "town, city",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0031",
+      "order": 31,
+      "lemma": "gammel",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "gammelt",
+        "plural": "gamle",
+        "comparative": "eldre",
+        "superlative": "eldst"
+      },
+      "en": "old",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0032",
+      "order": 32,
+      "lemma": "unnskyld",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "excuse me, sorry",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0033",
+      "order": 33,
+      "lemma": "spørre",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "spør",
+        "past": "spurte",
+        "perfect": "har spurt"
+      },
+      "en": "ask",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0034",
+      "order": 34,
+      "lemma": "hvordan går det",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "how are you? how is it going?",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0035",
+      "order": 35,
+      "lemma": "venn",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "venner",
+        "defSg": "vennen",
+        "defPl": "vennene"
+      },
+      "en": "friend",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0036",
+      "order": 36,
+      "lemma": "venninne",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "venninner",
+        "defSg": "venninna",
+        "defPl": "venninnene"
+      },
+      "en": "(female) friend",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0037",
+      "order": 37,
+      "lemma": "ung",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "ungt",
+        "plural": "unge",
+        "comparative": "yngre",
+        "superlative": "yngst"
+      },
+      "en": "young",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0038",
+      "order": 38,
+      "lemma": "svare",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "svarer",
+        "past": "svarte",
+        "perfect": "har svart"
+      },
+      "en": "answer, reply",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0039",
+      "order": 39,
+      "lemma": "hallo",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "hello (also on the phone)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0040",
+      "order": 40,
+      "lemma": "det går bra",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "I'm fine, it's going well",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0041",
+      "order": 41,
+      "lemma": "ord",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "ord",
+        "defSg": "ordet",
+        "defPl": "ordene"
+      },
+      "en": "word",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0042",
+      "order": 42,
+      "lemma": "fin",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "fint",
+        "plural": "fine"
+      },
+      "en": "nice, fine",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0043",
+      "order": 43,
+      "lemma": "lære",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "lærer",
+        "past": "lærte",
+        "perfect": "har lært"
+      },
+      "en": "learn; teach",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0044",
+      "order": 44,
+      "lemma": "familie",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "familier",
+        "defSg": "familien",
+        "defPl": "familiene"
+      },
+      "en": "family",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0045",
+      "order": 45,
+      "lemma": "mor",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "mødre",
+        "defSg": "mora",
+        "defPl": "mødrene"
+      },
+      "en": "mother",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0046",
+      "order": 46,
+      "lemma": "far",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "fedre",
+        "defSg": "faren",
+        "defPl": "fedrene"
+      },
+      "en": "father",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0047",
+      "order": 47,
+      "lemma": "elske",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "elsker",
+        "past": "elsket",
+        "perfect": "har elsket"
+      },
+      "en": "love",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0048",
+      "order": 48,
+      "lemma": "foreldre",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": "foreldre",
+        "defSg": null,
+        "defPl": "foreldrene"
+      },
+      "en": "parents",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0049",
+      "order": 49,
+      "lemma": "barn",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "barn",
+        "defSg": "barnet",
+        "defPl": "barna"
+      },
+      "en": "child",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0050",
+      "order": 50,
+      "lemma": "sønn",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sønner",
+        "defSg": "sønnen",
+        "defPl": "sønnene"
+      },
+      "en": "son",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0051",
+      "order": 51,
+      "lemma": "datter",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "døtre",
+        "defSg": "dattera",
+        "defPl": "døtrene"
+      },
+      "en": "daughter",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0052",
+      "order": 52,
+      "lemma": "bror",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "brødre",
+        "defSg": "broren",
+        "defPl": "brødrene"
+      },
+      "en": "brother",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0053",
+      "order": 53,
+      "lemma": "gift",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "gift",
+        "plural": "gifte"
+      },
+      "en": "married",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0054",
+      "order": 54,
+      "lemma": "alene",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "alone",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0055",
+      "order": 55,
+      "lemma": "være glad i",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "love, be fond of",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0056",
+      "order": 56,
+      "lemma": "søster",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "søstre",
+        "defSg": "søstera",
+        "defPl": "søstrene"
+      },
+      "en": "sister",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0057",
+      "order": 57,
+      "lemma": "kjenne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "kjenner",
+        "past": "kjente",
+        "perfect": "har kjent"
+      },
+      "en": "know (a person or place)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0058",
+      "order": 58,
+      "lemma": "søsken",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": "søsken",
+        "defSg": null,
+        "defPl": "søsknene"
+      },
+      "en": "brothers and sisters, siblings",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0059",
+      "order": 59,
+      "lemma": "bestemor",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "bestemødre",
+        "defSg": "bestemora",
+        "defPl": "bestemødrene"
+      },
+      "en": "grandmother",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0060",
+      "order": 60,
+      "lemma": "bestefar",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "bestefedre",
+        "defSg": "bestefaren",
+        "defPl": "bestefedrene"
+      },
+      "en": "grandfather",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0061",
+      "order": 61,
+      "lemma": "kone",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "koner",
+        "defSg": "kona",
+        "defPl": "konene"
+      },
+      "en": "wife",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0062",
+      "order": 62,
+      "lemma": "gutt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "gutter",
+        "defSg": "gutten",
+        "defPl": "guttene"
+      },
+      "en": "boy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0063",
+      "order": 63,
+      "lemma": "jente",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "jenter",
+        "defSg": "jenta",
+        "defPl": "jentene"
+      },
+      "en": "girl",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0064",
+      "order": 64,
+      "lemma": "treffe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "treffer",
+        "past": "traff",
+        "perfect": "har truffet"
+      },
+      "en": "meet; hit",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0065",
+      "order": 65,
+      "lemma": "barnehage",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "barnehager",
+        "defSg": "barnehagen",
+        "defPl": "barnehagene"
+      },
+      "en": "kindergarten, nursery school",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0066",
+      "order": 66,
+      "lemma": "baby",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "babyer",
+        "defSg": "babyen",
+        "defPl": "babyene"
+      },
+      "en": "baby",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0067",
+      "order": 67,
+      "lemma": "onkel",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "onkler",
+        "defSg": "onkelen",
+        "defPl": "onklene"
+      },
+      "en": "uncle",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0068",
+      "order": 68,
+      "lemma": "tante",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "tanter",
+        "defSg": "tanta",
+        "defPl": "tantene"
+      },
+      "en": "aunt",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0069",
+      "order": 69,
+      "lemma": "kjæreste",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kjærester",
+        "defSg": "kjæresten",
+        "defPl": "kjærestene"
+      },
+      "en": "boyfriend, girlfriend",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0070",
+      "order": 70,
+      "lemma": "mamma",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "mammaer",
+        "defSg": "mammaen",
+        "defPl": "mammaene"
+      },
+      "en": "mum, mom",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0071",
+      "order": 71,
+      "lemma": "besøke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "besøker",
+        "past": "besøkte",
+        "perfect": "har besøkt"
+      },
+      "en": "visit",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0072",
+      "order": 72,
+      "lemma": "pappa",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "pappaer",
+        "defSg": "pappaen",
+        "defPl": "pappaene"
+      },
+      "en": "dad",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0073",
+      "order": 73,
+      "lemma": "hund",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "hunder",
+        "defSg": "hunden",
+        "defPl": "hundene"
+      },
+      "en": "dog",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0074",
+      "order": 74,
+      "lemma": "glad",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "glad",
+        "plural": "glade"
+      },
+      "en": "happy, glad",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0075",
+      "order": 75,
+      "lemma": "sammen",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "together",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0076",
+      "order": 76,
+      "lemma": "gratulerer med dagen",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "happy birthday",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0077",
+      "order": 77,
+      "lemma": "katt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "katter",
+        "defSg": "katten",
+        "defPl": "kattene"
+      },
+      "en": "cat",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0078",
+      "order": 78,
+      "lemma": "hest",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "hester",
+        "defSg": "hesten",
+        "defPl": "hestene"
+      },
+      "en": "horse",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0079",
+      "order": 79,
+      "lemma": "dyr",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "dyr",
+        "defSg": "dyret",
+        "defPl": "dyrene"
+      },
+      "en": "animal",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0080",
+      "order": 80,
+      "lemma": "år",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "år",
+        "defSg": "året",
+        "defPl": "årene"
+      },
+      "en": "year",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0081",
+      "order": 81,
+      "lemma": "bursdag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "bursdager",
+        "defSg": "bursdagen",
+        "defPl": "bursdagene"
+      },
+      "en": "birthday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0082",
+      "order": 82,
+      "lemma": "møte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "møter",
+        "past": "møtte",
+        "perfect": "har møtt"
+      },
+      "en": "meet",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0083",
+      "order": 83,
+      "lemma": "gave",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "gaver",
+        "defSg": "gaven",
+        "defPl": "gavene"
+      },
+      "en": "present, gift",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0084",
+      "order": 84,
+      "lemma": "jul",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "juler",
+        "defSg": "julen",
+        "defPl": "julene"
+      },
+      "en": "Christmas",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0085",
+      "order": 85,
+      "lemma": "fest",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "fester",
+        "defSg": "festen",
+        "defPl": "festene"
+      },
+      "en": "party",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0086",
+      "order": 86,
+      "lemma": "alder",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "aldre",
+        "defSg": "alderen",
+        "defPl": "aldrene"
+      },
+      "en": "age",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0087",
+      "order": 87,
+      "lemma": "hus",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "hus",
+        "defSg": "huset",
+        "defPl": "husene"
+      },
+      "en": "house",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0088",
+      "order": 88,
+      "lemma": "leilighet",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "leiligheter",
+        "defSg": "leiligheten",
+        "defPl": "leilighetene"
+      },
+      "en": "flat, apartment",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0089",
+      "order": 89,
+      "lemma": "sove",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "sover",
+        "past": "sov",
+        "perfect": "har sovet"
+      },
+      "en": "sleep",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0090",
+      "order": 90,
+      "lemma": "varm",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "varmt",
+        "plural": "varme"
+      },
+      "en": "warm, hot",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0091",
+      "order": 91,
+      "lemma": "rom",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "rom",
+        "defSg": "rommet",
+        "defPl": "rommene"
+      },
+      "en": "room",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0092",
+      "order": 92,
+      "lemma": "kjøkken",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "kjøkken",
+        "defSg": "kjøkkenet",
+        "defPl": "kjøkkenene"
+      },
+      "en": "kitchen",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0093",
+      "order": 93,
+      "lemma": "bad",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "bad",
+        "defSg": "badet",
+        "defPl": "badene"
+      },
+      "en": "bathroom; bath",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0094",
+      "order": 94,
+      "lemma": "stue",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "stuer",
+        "defSg": "stua",
+        "defPl": "stuene"
+      },
+      "en": "living room",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0095",
+      "order": 95,
+      "lemma": "våkne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "våkner",
+        "past": "våknet",
+        "perfect": "har våknet"
+      },
+      "en": "wake up",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0096",
+      "order": 96,
+      "lemma": "soverom",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "soverom",
+        "defSg": "soverommet",
+        "defPl": "soverommene"
+      },
+      "en": "bedroom",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0097",
+      "order": 97,
+      "lemma": "stå opp",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "get up",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0098",
+      "order": 98,
+      "lemma": "kald",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "kaldt",
+        "plural": "kalde"
+      },
+      "en": "cold",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0099",
+      "order": 99,
+      "lemma": "inne",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "inside, indoors",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0100",
+      "order": 100,
+      "lemma": "toalett",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "toaletter",
+        "defSg": "toalettet",
+        "defPl": "toalettene"
+      },
+      "en": "toilet",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0101",
+      "order": 101,
+      "lemma": "dør",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "dører",
+        "defSg": "døra",
+        "defPl": "dørene"
+      },
+      "en": "door",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0102",
+      "order": 102,
+      "lemma": "vindu",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "vinduer",
+        "defSg": "vinduet",
+        "defPl": "vinduene"
+      },
+      "en": "window",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0103",
+      "order": 103,
+      "lemma": "leie",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "leier",
+        "past": "leide",
+        "perfect": "har leid"
+      },
+      "en": "rent",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0104",
+      "order": 104,
+      "lemma": "gulv",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "gulv",
+        "defSg": "gulvet",
+        "defPl": "gulvene"
+      },
+      "en": "floor",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0105",
+      "order": 105,
+      "lemma": "tak",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "tak",
+        "defSg": "taket",
+        "defPl": "takene"
+      },
+      "en": "roof; ceiling",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0106",
+      "order": 106,
+      "lemma": "ren",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "rent",
+        "plural": "rene"
+      },
+      "en": "clean",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0107",
+      "order": 107,
+      "lemma": "bord",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "bord",
+        "defSg": "bordet",
+        "defPl": "bordene"
+      },
+      "en": "table",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0108",
+      "order": 108,
+      "lemma": "stol",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "stoler",
+        "defSg": "stolen",
+        "defPl": "stolene"
+      },
+      "en": "chair",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0109",
+      "order": 109,
+      "lemma": "seng",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "senger",
+        "defSg": "senga",
+        "defPl": "sengene"
+      },
+      "en": "bed",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0110",
+      "order": 110,
+      "lemma": "flytte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "flytter",
+        "past": "flyttet",
+        "perfect": "har flyttet"
+      },
+      "en": "move (house)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0111",
+      "order": 111,
+      "lemma": "sofa",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sofaer",
+        "defSg": "sofaen",
+        "defPl": "sofaene"
+      },
+      "en": "sofa",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0112",
+      "order": 112,
+      "lemma": "lampe",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "lamper",
+        "defSg": "lampen",
+        "defPl": "lampene"
+      },
+      "en": "lamp",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0113",
+      "order": 113,
+      "lemma": "lys",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "lys",
+        "defSg": "lyset",
+        "defPl": "lysene"
+      },
+      "en": "light; candle",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0114",
+      "order": 114,
+      "lemma": "skitten",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "skittent",
+        "plural": "skitne"
+      },
+      "en": "dirty",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0115",
+      "order": 115,
+      "lemma": "skap",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "skap",
+        "defSg": "skapet",
+        "defPl": "skapene"
+      },
+      "en": "cupboard, wardrobe",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0116",
+      "order": 116,
+      "lemma": "hylle",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "hyller",
+        "defSg": "hylla",
+        "defPl": "hyllene"
+      },
+      "en": "shelf",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0117",
+      "order": 117,
+      "lemma": "kjøleskap",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "kjøleskap",
+        "defSg": "kjøleskapet",
+        "defPl": "kjøleskapene"
+      },
+      "en": "fridge",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0118",
+      "order": 118,
+      "lemma": "vaske",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "vasker",
+        "past": "vasket",
+        "perfect": "har vasket"
+      },
+      "en": "wash",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0119",
+      "order": 119,
+      "lemma": "speil",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "speil",
+        "defSg": "speilet",
+        "defPl": "speilene"
+      },
+      "en": "mirror",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0120",
+      "order": 120,
+      "lemma": "nøkkel",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "nøkler",
+        "defSg": "nøkkelen",
+        "defPl": "nøklene"
+      },
+      "en": "key",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0121",
+      "order": 121,
+      "lemma": "hage",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "hager",
+        "defSg": "hagen",
+        "defPl": "hagene"
+      },
+      "en": "garden",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0122",
+      "order": 122,
+      "lemma": "legge seg",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "legger seg",
+        "past": "la seg",
+        "perfect": "har lagt seg"
+      },
+      "en": "go to bed, lie down",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0123",
+      "order": 123,
+      "lemma": "lys",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "lyst",
+        "plural": "lyse"
+      },
+      "en": "light, bright",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0124",
+      "order": 124,
+      "lemma": "ute",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "outside, outdoors",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0125",
+      "order": 125,
+      "lemma": "trapp",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "trapper",
+        "defSg": "trappa",
+        "defPl": "trappene"
+      },
+      "en": "stairs, staircase",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0126",
+      "order": 126,
+      "lemma": "rydde",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "rydder",
+        "past": "ryddet",
+        "perfect": "har ryddet"
+      },
+      "en": "tidy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0127",
+      "order": 127,
+      "lemma": "etasje",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "etasjer",
+        "defSg": "etasjen",
+        "defPl": "etasjene"
+      },
+      "en": "floor, storey",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0128",
+      "order": 128,
+      "lemma": "adresse",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "adresser",
+        "defSg": "adressen",
+        "defPl": "adressene"
+      },
+      "en": "address",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0129",
+      "order": 129,
+      "lemma": "nabo",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "naboer",
+        "defSg": "naboen",
+        "defPl": "naboene"
+      },
+      "en": "neighbour",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0130",
+      "order": 130,
+      "lemma": "teppe",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "tepper",
+        "defSg": "teppet",
+        "defPl": "teppene"
+      },
+      "en": "rug, carpet; blanket",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0131",
+      "order": 131,
+      "lemma": "mørk",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "mørkt",
+        "plural": "mørke"
+      },
+      "en": "dark",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0132",
+      "order": 132,
+      "lemma": "dusje",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "dusjer",
+        "past": "dusjet",
+        "perfect": "har dusjet"
+      },
+      "en": "have a shower",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0133",
+      "order": 133,
+      "lemma": "skrivebord",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "skrivebord",
+        "defSg": "skrivebordet",
+        "defPl": "skrivebordene"
+      },
+      "en": "desk",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0134",
+      "order": 134,
+      "lemma": "dusj",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "dusjer",
+        "defSg": "dusjen",
+        "defPl": "dusjene"
+      },
+      "en": "shower",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0135",
+      "order": 135,
+      "lemma": "såpe",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "såper",
+        "defSg": "såpen",
+        "defPl": "såpene"
+      },
+      "en": "soap",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0136",
+      "order": 136,
+      "lemma": "håndkle",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "håndklær",
+        "defSg": "håndkleet",
+        "defPl": "håndklærne"
+      },
+      "en": "towel",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0137",
+      "order": 137,
+      "lemma": "mat",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "maten",
+        "defPl": null
+      },
+      "en": "food",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0138",
+      "order": 138,
+      "lemma": "frokost",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "frokoster",
+        "defSg": "frokosten",
+        "defPl": "frokostene"
+      },
+      "en": "breakfast",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0139",
+      "order": 139,
+      "lemma": "brød",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "brød",
+        "defSg": "brødet",
+        "defPl": "brødene"
+      },
+      "en": "bread",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0140",
+      "order": 140,
+      "lemma": "ost",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "oster",
+        "defSg": "osten",
+        "defPl": "ostene"
+      },
+      "en": "cheese",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0141",
+      "order": 141,
+      "lemma": "sulten",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "sultent",
+        "plural": "sultne"
+      },
+      "en": "hungry",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0142",
+      "order": 142,
+      "lemma": "lunsj",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "lunsjer",
+        "defSg": "lunsjen",
+        "defPl": "lunsjene"
+      },
+      "en": "lunch",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0143",
+      "order": 143,
+      "lemma": "middag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "middager",
+        "defSg": "middagen",
+        "defPl": "middagene"
+      },
+      "en": "dinner",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0144",
+      "order": 144,
+      "lemma": "spise",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "spiser",
+        "past": "spiste",
+        "perfect": "har spist"
+      },
+      "en": "eat",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0145",
+      "order": 145,
+      "lemma": "melk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "melka",
+        "defPl": null
+      },
+      "en": "milk",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0146",
+      "order": 146,
+      "lemma": "egg",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "egg",
+        "defSg": "egget",
+        "defPl": "eggene"
+      },
+      "en": "egg",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0147",
+      "order": 147,
+      "lemma": "smør",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "smøret",
+        "defPl": null
+      },
+      "en": "butter",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0148",
+      "order": 148,
+      "lemma": "kjøtt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "kjøttet",
+        "defPl": null
+      },
+      "en": "meat",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0149",
+      "order": 149,
+      "lemma": "appelsin",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "appelsiner",
+        "defSg": "appelsinen",
+        "defPl": "appelsinene"
+      },
+      "en": "orange",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0150",
+      "order": 150,
+      "lemma": "tomat",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "tomater",
+        "defSg": "tomaten",
+        "defPl": "tomatene"
+      },
+      "en": "tomato",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0151",
+      "order": 151,
+      "lemma": "tørst",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "tørst",
+        "plural": "tørste"
+      },
+      "en": "thirsty",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0152",
+      "order": 152,
+      "lemma": "lage mat",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "cook, make food",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0153",
+      "order": 153,
+      "lemma": "fisk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "fisker",
+        "defSg": "fisken",
+        "defPl": "fiskene"
+      },
+      "en": "fish",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0154",
+      "order": 154,
+      "lemma": "kylling",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kyllinger",
+        "defSg": "kyllingen",
+        "defPl": "kyllingene"
+      },
+      "en": "chicken",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0155",
+      "order": 155,
+      "lemma": "pølse",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "pølser",
+        "defSg": "pølsa",
+        "defPl": "pølsene"
+      },
+      "en": "sausage",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0156",
+      "order": 156,
+      "lemma": "potet",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "poteter",
+        "defSg": "poteten",
+        "defPl": "potetene"
+      },
+      "en": "potato",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0157",
+      "order": 157,
+      "lemma": "løk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "løker",
+        "defSg": "løken",
+        "defPl": "løkene"
+      },
+      "en": "onion",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0158",
+      "order": 158,
+      "lemma": "drikke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "drikker",
+        "past": "drakk",
+        "perfect": "har drukket"
+      },
+      "en": "drink",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0159",
+      "order": 159,
+      "lemma": "gulrot",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "gulrøtter",
+        "defSg": "gulrota",
+        "defPl": "gulrøttene"
+      },
+      "en": "carrot",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0160",
+      "order": 160,
+      "lemma": "agurk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "agurker",
+        "defSg": "agurken",
+        "defPl": "agurkene"
+      },
+      "en": "cucumber",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0161",
+      "order": 161,
+      "lemma": "mett",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "mett",
+        "plural": "mette"
+      },
+      "en": "full (after eating)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0162",
+      "order": 162,
+      "lemma": "grønnsak",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "grønnsaker",
+        "defSg": "grønnsaken",
+        "defPl": "grønnsakene"
+      },
+      "en": "vegetable",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0163",
+      "order": 163,
+      "lemma": "frukt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "frukter",
+        "defSg": "frukten",
+        "defPl": "fruktene"
+      },
+      "en": "fruit",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0164",
+      "order": 164,
+      "lemma": "eple",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "epler",
+        "defSg": "eplet",
+        "defPl": "eplene"
+      },
+      "en": "apple",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0165",
+      "order": 165,
+      "lemma": "banan",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "bananer",
+        "defSg": "bananen",
+        "defPl": "bananene"
+      },
+      "en": "banana",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0166",
+      "order": 166,
+      "lemma": "skål",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "cheers",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0167",
+      "order": 167,
+      "lemma": "suppe",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "supper",
+        "defSg": "suppa",
+        "defPl": "suppene"
+      },
+      "en": "soup",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0168",
+      "order": 168,
+      "lemma": "ris",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "risen",
+        "defPl": null
+      },
+      "en": "rice",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0169",
+      "order": 169,
+      "lemma": "kake",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "kaker",
+        "defSg": "kaka",
+        "defPl": "kakene"
+      },
+      "en": "cake",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0170",
+      "order": 170,
+      "lemma": "is",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "iser",
+        "defSg": "isen",
+        "defPl": "isene"
+      },
+      "en": "ice cream; ice",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0171",
+      "order": 171,
+      "lemma": "søt",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "søtt",
+        "plural": "søte"
+      },
+      "en": "sweet; cute",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0172",
+      "order": 172,
+      "lemma": "pizza",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "pizzaer",
+        "defSg": "pizzaen",
+        "defPl": "pizzaene"
+      },
+      "en": "pizza",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0173",
+      "order": 173,
+      "lemma": "pasta",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "pastaen",
+        "defPl": null
+      },
+      "en": "pasta",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0174",
+      "order": 174,
+      "lemma": "koke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "koker",
+        "past": "kokte",
+        "perfect": "har kokt"
+      },
+      "en": "boil; cook",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0175",
+      "order": 175,
+      "lemma": "sukker",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "sukkeret",
+        "defPl": null
+      },
+      "en": "sugar",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0176",
+      "order": 176,
+      "lemma": "salt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "saltet",
+        "defPl": null
+      },
+      "en": "salt",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0177",
+      "order": 177,
+      "lemma": "vann",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "vannet",
+        "defPl": null
+      },
+      "en": "water",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0178",
+      "order": 178,
+      "lemma": "kaffe",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "kaffen",
+        "defPl": null
+      },
+      "en": "coffee",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0179",
+      "order": 179,
+      "lemma": "brus",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "brusen",
+        "defPl": null
+      },
+      "en": "fizzy drink, soda",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0180",
+      "order": 180,
+      "lemma": "yoghurt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "yoghurter",
+        "defSg": "yoghurten",
+        "defPl": "yoghurtene"
+      },
+      "en": "yoghurt",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0181",
+      "order": 181,
+      "lemma": "sur",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "surt",
+        "plural": "sure"
+      },
+      "en": "sour; grumpy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0182",
+      "order": 182,
+      "lemma": "takk for maten",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "thanks for the meal",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0183",
+      "order": 183,
+      "lemma": "skive",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "skiver",
+        "defSg": "skiva",
+        "defPl": "skivene"
+      },
+      "en": "slice",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0184",
+      "order": 184,
+      "lemma": "flaske",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "flasker",
+        "defSg": "flaska",
+        "defPl": "flaskene"
+      },
+      "en": "bottle",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0185",
+      "order": 185,
+      "lemma": "te",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "teen",
+        "defPl": null
+      },
+      "en": "tea",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0186",
+      "order": 186,
+      "lemma": "glass",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "glass",
+        "defSg": "glasset",
+        "defPl": "glassene"
+      },
+      "en": "glass",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0187",
+      "order": 187,
+      "lemma": "kopp",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kopper",
+        "defSg": "koppen",
+        "defPl": "koppene"
+      },
+      "en": "cup",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0188",
+      "order": 188,
+      "lemma": "smake",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "smaker",
+        "past": "smakte",
+        "perfect": "har smakt"
+      },
+      "en": "taste",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0189",
+      "order": 189,
+      "lemma": "tallerken",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "tallerkener",
+        "defSg": "tallerkenen",
+        "defPl": "tallerkenene"
+      },
+      "en": "plate",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0190",
+      "order": 190,
+      "lemma": "kniv",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kniver",
+        "defSg": "kniven",
+        "defPl": "knivene"
+      },
+      "en": "knife",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0191",
+      "order": 191,
+      "lemma": "deilig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "deilig",
+        "plural": "deilige"
+      },
+      "en": "delicious, lovely",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0192",
+      "order": 192,
+      "lemma": "gaffel",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "gafler",
+        "defSg": "gaffelen",
+        "defPl": "gaflene"
+      },
+      "en": "fork",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0193",
+      "order": 193,
+      "lemma": "sjokolade",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sjokolader",
+        "defSg": "sjokoladen",
+        "defPl": "sjokoladene"
+      },
+      "en": "chocolate",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0194",
+      "order": 194,
+      "lemma": "øl",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "øl",
+        "defSg": "ølet",
+        "defPl": "ølene"
+      },
+      "en": "beer",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0195",
+      "order": 195,
+      "lemma": "vin",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "viner",
+        "defSg": "vinen",
+        "defPl": "vinene"
+      },
+      "en": "wine",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0196",
+      "order": 196,
+      "lemma": "dag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "dager",
+        "defSg": "dagen",
+        "defPl": "dagene"
+      },
+      "en": "day",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0197",
+      "order": 197,
+      "lemma": "i dag",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "today",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0198",
+      "order": 198,
+      "lemma": "nå",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "now",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0199",
+      "order": 199,
+      "lemma": "uke",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "uker",
+        "defSg": "uka",
+        "defPl": "ukene"
+      },
+      "en": "week",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0200",
+      "order": 200,
+      "lemma": "i morgen",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "tomorrow",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0201",
+      "order": 201,
+      "lemma": "mandag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "mandager",
+        "defSg": "mandagen",
+        "defPl": "mandagene"
+      },
+      "en": "Monday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0202",
+      "order": 202,
+      "lemma": "tirsdag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "tirsdager",
+        "defSg": "tirsdagen",
+        "defPl": "tirsdagene"
+      },
+      "en": "Tuesday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0203",
+      "order": 203,
+      "lemma": "halv",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "halvt",
+        "plural": "halve"
+      },
+      "en": "half",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0204",
+      "order": 204,
+      "lemma": "i går",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "yesterday",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0205",
+      "order": 205,
+      "lemma": "snart",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "soon",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0206",
+      "order": 206,
+      "lemma": "onsdag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "onsdager",
+        "defSg": "onsdagen",
+        "defPl": "onsdagene"
+      },
+      "en": "Wednesday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0207",
+      "order": 207,
+      "lemma": "torsdag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "torsdager",
+        "defSg": "torsdagen",
+        "defPl": "torsdagene"
+      },
+      "en": "Thursday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0208",
+      "order": 208,
+      "lemma": "i helgen",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "at the weekend",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0209",
+      "order": 209,
+      "lemma": "fredag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "fredager",
+        "defSg": "fredagen",
+        "defPl": "fredagene"
+      },
+      "en": "Friday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0210",
+      "order": 210,
+      "lemma": "alltid",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "always",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0211",
+      "order": 211,
+      "lemma": "hva er klokka",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "what time is it?",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0212",
+      "order": 212,
+      "lemma": "lørdag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "lørdager",
+        "defSg": "lørdagen",
+        "defPl": "lørdagene"
+      },
+      "en": "Saturday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0213",
+      "order": 213,
+      "lemma": "søndag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "søndager",
+        "defSg": "søndagen",
+        "defPl": "søndagene"
+      },
+      "en": "Sunday",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0214",
+      "order": 214,
+      "lemma": "kvart over",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "quarter past",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0215",
+      "order": 215,
+      "lemma": "helg",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "helger",
+        "defSg": "helgen",
+        "defPl": "helgene"
+      },
+      "en": "weekend",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0216",
+      "order": 216,
+      "lemma": "aldri",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "never",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0217",
+      "order": 217,
+      "lemma": "om morgenen",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "in the morning",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0218",
+      "order": 218,
+      "lemma": "måned",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "måneder",
+        "defSg": "måneden",
+        "defPl": "månedene"
+      },
+      "en": "month",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0219",
+      "order": 219,
+      "lemma": "tidlig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "tidlig",
+        "plural": "tidlige"
+      },
+      "en": "early",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0220",
+      "order": 220,
+      "lemma": "time",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "timer",
+        "defSg": "timen",
+        "defPl": "timene"
+      },
+      "en": "hour; appointment, lesson",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0221",
+      "order": 221,
+      "lemma": "i kveld",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "this evening, tonight",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0222",
+      "order": 222,
+      "lemma": "ofte",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "often",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0223",
+      "order": 223,
+      "lemma": "minutt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "minutter",
+        "defSg": "minuttet",
+        "defPl": "minuttene"
+      },
+      "en": "minute",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0224",
+      "order": 224,
+      "lemma": "om kvelden",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "in the evening",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0225",
+      "order": 225,
+      "lemma": "kvarter",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "kvarter",
+        "defSg": "kvarteret",
+        "defPl": "kvarterene"
+      },
+      "en": "quarter of an hour",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0226",
+      "order": 226,
+      "lemma": "klokke",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "klokker",
+        "defSg": "klokka",
+        "defPl": "klokkene"
+      },
+      "en": "clock, watch",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0227",
+      "order": 227,
+      "lemma": "i natt",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "tonight; last night",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0228",
+      "order": 228,
+      "lemma": "først",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "first, at first",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0229",
+      "order": 229,
+      "lemma": "morgen",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "morgener",
+        "defSg": "morgenen",
+        "defPl": "morgenene"
+      },
+      "en": "morning",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0230",
+      "order": 230,
+      "lemma": "formiddag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "formiddager",
+        "defSg": "formiddagen",
+        "defPl": "formiddagene"
+      },
+      "en": "(late) morning",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0231",
+      "order": 231,
+      "lemma": "i morges",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "this morning (earlier today)",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0232",
+      "order": 232,
+      "lemma": "ettermiddag",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "ettermiddager",
+        "defSg": "ettermiddagen",
+        "defPl": "ettermiddagene"
+      },
+      "en": "afternoon",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0233",
+      "order": 233,
+      "lemma": "etterpå",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "afterwards",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0234",
+      "order": 234,
+      "lemma": "noen ganger",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "sometimes",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0235",
+      "order": 235,
+      "lemma": "sen",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "sent",
+        "plural": "sene"
+      },
+      "en": "late",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0236",
+      "order": 236,
+      "lemma": "kveld",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kvelder",
+        "defSg": "kvelden",
+        "defPl": "kveldene"
+      },
+      "en": "evening",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0237",
+      "order": 237,
+      "lemma": "natt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "netter",
+        "defSg": "natta",
+        "defPl": "nettene"
+      },
+      "en": "night",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0238",
+      "order": 238,
+      "lemma": "av og til",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "now and then",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0239",
+      "order": 239,
+      "lemma": "gang",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "ganger",
+        "defSg": "gangen",
+        "defPl": "gangene"
+      },
+      "en": "time, occasion",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0240",
+      "order": 240,
+      "lemma": "lenge",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "(for) a long time",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0241",
+      "order": 241,
+      "lemma": "hver dag",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "every day",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0242",
+      "order": 242,
+      "lemma": "tid",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "tider",
+        "defSg": "tiden",
+        "defPl": "tidene"
+      },
+      "en": "time",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0243",
+      "order": 243,
+      "lemma": "januar",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "January",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0244",
+      "order": 244,
+      "lemma": "februar",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "February",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0245",
+      "order": 245,
+      "lemma": "mars",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "March",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0246",
+      "order": 246,
+      "lemma": "april",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "April",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0247",
+      "order": 247,
+      "lemma": "pen",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "pent",
+        "plural": "pene"
+      },
+      "en": "pretty, nice",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0248",
+      "order": 248,
+      "lemma": "mai",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "May",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0249",
+      "order": 249,
+      "lemma": "juni",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "June",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0250",
+      "order": 250,
+      "lemma": "i år",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "this year",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0251",
+      "order": 251,
+      "lemma": "regne",
+      "pos": "verb",
+      "sense": "rain",
+      "gender": null,
+      "forms": {
+        "present": "regner",
+        "past": "regnet",
+        "perfect": "har regnet"
+      },
+      "en": "rain",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0252",
+      "order": 252,
+      "lemma": "juli",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "July",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0253",
+      "order": 253,
+      "lemma": "august",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "August",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0254",
+      "order": 254,
+      "lemma": "september",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "September",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0255",
+      "order": 255,
+      "lemma": "oktober",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "October",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0256",
+      "order": 256,
+      "lemma": "november",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "November",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0257",
+      "order": 257,
+      "lemma": "desember",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": null,
+        "defSg": null,
+        "defPl": null
+      },
+      "en": "December",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0258",
+      "order": 258,
+      "lemma": "dårlig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "dårlig",
+        "plural": "dårlige",
+        "comparative": "verre",
+        "superlative": "verst"
+      },
+      "en": "bad; poorly",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0259",
+      "order": 259,
+      "lemma": "vår",
+      "pos": "noun",
+      "sense": "season",
+      "gender": "en",
+      "forms": {
+        "indefPl": "vårer",
+        "defSg": "våren",
+        "defPl": "vårene"
+      },
+      "en": "spring",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0260",
+      "order": 260,
+      "lemma": "sommer",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "somrer",
+        "defSg": "sommeren",
+        "defPl": "somrene"
+      },
+      "en": "summer",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0261",
+      "order": 261,
+      "lemma": "høst",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "høster",
+        "defSg": "høsten",
+        "defPl": "høstene"
+      },
+      "en": "autumn",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0262",
+      "order": 262,
+      "lemma": "vinter",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "vintrer",
+        "defSg": "vinteren",
+        "defPl": "vintrene"
+      },
+      "en": "winter",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0263",
+      "order": 263,
+      "lemma": "vær",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "været",
+        "defPl": null
+      },
+      "en": "weather",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0264",
+      "order": 264,
+      "lemma": "i fjor",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "last year",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0265",
+      "order": 265,
+      "lemma": "snø",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "snør",
+        "past": "snødde",
+        "perfect": "har snødd"
+      },
+      "en": "snow",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0266",
+      "order": 266,
+      "lemma": "sol",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "soler",
+        "defSg": "sola",
+        "defPl": "solene"
+      },
+      "en": "sun",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0267",
+      "order": 267,
+      "lemma": "regn",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "regnet",
+        "defPl": null
+      },
+      "en": "rain",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0268",
+      "order": 268,
+      "lemma": "stille",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "stille",
+        "plural": "stille"
+      },
+      "en": "quiet, calm",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0269",
+      "order": 269,
+      "lemma": "snø",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "snøen",
+        "defPl": null
+      },
+      "en": "snow",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0270",
+      "order": 270,
+      "lemma": "vind",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "vinder",
+        "defSg": "vinden",
+        "defPl": "vindene"
+      },
+      "en": "wind",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0271",
+      "order": 271,
+      "lemma": "fugl",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "fugler",
+        "defSg": "fuglen",
+        "defPl": "fuglene"
+      },
+      "en": "bird",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0272",
+      "order": 272,
+      "lemma": "blomst",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "blomster",
+        "defSg": "blomsten",
+        "defPl": "blomstene"
+      },
+      "en": "flower",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0273",
+      "order": 273,
+      "lemma": "tre",
+      "pos": "noun",
+      "sense": "tree",
+      "gender": "et",
+      "forms": {
+        "indefPl": "trær",
+        "defSg": "treet",
+        "defPl": "trærne"
+      },
+      "en": "tree",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0274",
+      "order": 274,
+      "lemma": "sky",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "skyer",
+        "defSg": "skyen",
+        "defPl": "skyene"
+      },
+      "en": "cloud",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0275",
+      "order": 275,
+      "lemma": "grad",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "grader",
+        "defSg": "graden",
+        "defPl": "gradene"
+      },
+      "en": "degree",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0276",
+      "order": 276,
+      "lemma": "kropp",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kropper",
+        "defSg": "kroppen",
+        "defPl": "kroppene"
+      },
+      "en": "body",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0277",
+      "order": 277,
+      "lemma": "hvile",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "hviler",
+        "past": "hvilte",
+        "perfect": "har hvilt"
+      },
+      "en": "rest",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0278",
+      "order": 278,
+      "lemma": "hode",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "hoder",
+        "defSg": "hodet",
+        "defPl": "hodene"
+      },
+      "en": "head",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0279",
+      "order": 279,
+      "lemma": "øye",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "øyne",
+        "defSg": "øyet",
+        "defPl": "øynene"
+      },
+      "en": "eye",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0280",
+      "order": 280,
+      "lemma": "syk",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "sykt",
+        "plural": "syke"
+      },
+      "en": "ill, sick",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0281",
+      "order": 281,
+      "lemma": "øre",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "ører",
+        "defSg": "øret",
+        "defPl": "ørene"
+      },
+      "en": "ear",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0282",
+      "order": 282,
+      "lemma": "gråte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "gråter",
+        "past": "gråt",
+        "perfect": "har grått"
+      },
+      "en": "cry",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0283",
+      "order": 283,
+      "lemma": "nese",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "neser",
+        "defSg": "nesa",
+        "defPl": "nesene"
+      },
+      "en": "nose",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0284",
+      "order": 284,
+      "lemma": "munn",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "munner",
+        "defSg": "munnen",
+        "defPl": "munnene"
+      },
+      "en": "mouth",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0285",
+      "order": 285,
+      "lemma": "tann",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "tenner",
+        "defSg": "tanna",
+        "defPl": "tennene"
+      },
+      "en": "tooth",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0286",
+      "order": 286,
+      "lemma": "ha vondt i",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "have a pain in, hurt",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0287",
+      "order": 287,
+      "lemma": "hjelpe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "hjelper",
+        "past": "hjalp",
+        "perfect": "har hjulpet"
+      },
+      "en": "help",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0288",
+      "order": 288,
+      "lemma": "hår",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "hår",
+        "defSg": "håret",
+        "defPl": "hårene"
+      },
+      "en": "hair",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0289",
+      "order": 289,
+      "lemma": "hals",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "halser",
+        "defSg": "halsen",
+        "defPl": "halsene"
+      },
+      "en": "throat; neck",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0290",
+      "order": 290,
+      "lemma": "ligge",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "ligger",
+        "past": "lå",
+        "perfect": "har ligget"
+      },
+      "en": "lie (be lying)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0291",
+      "order": 291,
+      "lemma": "arm",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "armer",
+        "defSg": "armen",
+        "defPl": "armene"
+      },
+      "en": "arm",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0292",
+      "order": 292,
+      "lemma": "frisk",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "friskt",
+        "plural": "friske"
+      },
+      "en": "healthy, well",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0293",
+      "order": 293,
+      "lemma": "hånd",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "hender",
+        "defSg": "hånda",
+        "defPl": "hendene"
+      },
+      "en": "hand",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0294",
+      "order": 294,
+      "lemma": "finger",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "fingrer",
+        "defSg": "fingeren",
+        "defPl": "fingrene"
+      },
+      "en": "finger",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0295",
+      "order": 295,
+      "lemma": "sitte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "sitter",
+        "past": "satt",
+        "perfect": "har sittet"
+      },
+      "en": "sit",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0296",
+      "order": 296,
+      "lemma": "bein",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "bein",
+        "defSg": "beinet",
+        "defPl": "beinene"
+      },
+      "en": "leg; bone",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0297",
+      "order": 297,
+      "lemma": "fot",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "føtter",
+        "defSg": "foten",
+        "defPl": "føttene"
+      },
+      "en": "foot",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0298",
+      "order": 298,
+      "lemma": "mage",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "mager",
+        "defSg": "magen",
+        "defPl": "magene"
+      },
+      "en": "stomach, tummy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0299",
+      "order": 299,
+      "lemma": "stå",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "står",
+        "past": "sto",
+        "perfect": "har stått"
+      },
+      "en": "stand",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0300",
+      "order": 300,
+      "lemma": "rygg",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "rygger",
+        "defSg": "ryggen",
+        "defPl": "ryggene"
+      },
+      "en": "back",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0301",
+      "order": 301,
+      "lemma": "hjerte",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "hjerter",
+        "defSg": "hjertet",
+        "defPl": "hjertene"
+      },
+      "en": "heart",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0302",
+      "order": 302,
+      "lemma": "trøtt",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "trøtt",
+        "plural": "trøtte"
+      },
+      "en": "tired",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0303",
+      "order": 303,
+      "lemma": "ansikt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "ansikter",
+        "defSg": "ansiktet",
+        "defPl": "ansiktene"
+      },
+      "en": "face",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0304",
+      "order": 304,
+      "lemma": "gå",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "går",
+        "past": "gikk",
+        "perfect": "har gått"
+      },
+      "en": "go; walk",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0305",
+      "order": 305,
+      "lemma": "kne",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "knær",
+        "defSg": "kneet",
+        "defPl": "knærne"
+      },
+      "en": "knee",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0306",
+      "order": 306,
+      "lemma": "lege",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "leger",
+        "defSg": "legen",
+        "defPl": "legene"
+      },
+      "en": "doctor",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0307",
+      "order": 307,
+      "lemma": "føle seg",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "føler seg",
+        "past": "følte seg",
+        "perfect": "har følt seg"
+      },
+      "en": "feel (well, ill, tired)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0308",
+      "order": 308,
+      "lemma": "løpe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "løper",
+        "past": "løp",
+        "perfect": "har løpt"
+      },
+      "en": "run",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0309",
+      "order": 309,
+      "lemma": "sykehus",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "sykehus",
+        "defSg": "sykehuset",
+        "defPl": "sykehusene"
+      },
+      "en": "hospital",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0310",
+      "order": 310,
+      "lemma": "apotek",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "apotek",
+        "defSg": "apoteket",
+        "defPl": "apotekene"
+      },
+      "en": "pharmacy, chemist's",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0311",
+      "order": 311,
+      "lemma": "tannlege",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "tannleger",
+        "defSg": "tannlegen",
+        "defPl": "tannlegene"
+      },
+      "en": "dentist",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0312",
+      "order": 312,
+      "lemma": "sykepleier",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sykepleiere",
+        "defSg": "sykepleieren",
+        "defPl": "sykepleierne"
+      },
+      "en": "nurse",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0313",
+      "order": 313,
+      "lemma": "se",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "ser",
+        "past": "så",
+        "perfect": "har sett"
+      },
+      "en": "see",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0314",
+      "order": 314,
+      "lemma": "medisin",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "medisiner",
+        "defSg": "medisinen",
+        "defPl": "medisinene"
+      },
+      "en": "medicine",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0315",
+      "order": 315,
+      "lemma": "vond",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "vondt",
+        "plural": "vonde"
+      },
+      "en": "painful, sore; bad",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0316",
+      "order": 316,
+      "lemma": "hjelp",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "hjelpen",
+        "defPl": null
+      },
+      "en": "help",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0317",
+      "order": 317,
+      "lemma": "menneske",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "mennesker",
+        "defSg": "mennesket",
+        "defPl": "menneskene"
+      },
+      "en": "human being, person",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0318",
+      "order": 318,
+      "lemma": "høre",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "hører",
+        "past": "hørte",
+        "perfect": "har hørt"
+      },
+      "en": "hear",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0319",
+      "order": 319,
+      "lemma": "folk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "folk",
+        "defSg": "folket",
+        "defPl": "folkene"
+      },
+      "en": "people",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0320",
+      "order": 320,
+      "lemma": "gate",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "gater",
+        "defSg": "gata",
+        "defPl": "gatene"
+      },
+      "en": "street",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0321",
+      "order": 321,
+      "lemma": "vei",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "veier",
+        "defSg": "veien",
+        "defPl": "veiene"
+      },
+      "en": "road; way",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0322",
+      "order": 322,
+      "lemma": "kjøre",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "kjører",
+        "past": "kjørte",
+        "perfect": "har kjørt"
+      },
+      "en": "drive; go (by car or bus)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0323",
+      "order": 323,
+      "lemma": "butikk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "butikker",
+        "defSg": "butikken",
+        "defPl": "butikkene"
+      },
+      "en": "shop",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0324",
+      "order": 324,
+      "lemma": "til høyre",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "to the right, on the right",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0325",
+      "order": 325,
+      "lemma": "buss",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "busser",
+        "defSg": "bussen",
+        "defPl": "bussene"
+      },
+      "en": "bus",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0326",
+      "order": 326,
+      "lemma": "tog",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "tog",
+        "defSg": "toget",
+        "defPl": "togene"
+      },
+      "en": "train",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0327",
+      "order": 327,
+      "lemma": "reise",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "reiser",
+        "past": "reiste",
+        "perfect": "har reist"
+      },
+      "en": "travel",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0328",
+      "order": 328,
+      "lemma": "bank",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "banker",
+        "defSg": "banken",
+        "defPl": "bankene"
+      },
+      "en": "bank",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0329",
+      "order": 329,
+      "lemma": "lang",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "langt",
+        "plural": "lange",
+        "comparative": "lengre",
+        "superlative": "lengst"
+      },
+      "en": "long",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0330",
+      "order": 330,
+      "lemma": "park",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "parker",
+        "defSg": "parken",
+        "defPl": "parkene"
+      },
+      "en": "park",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0331",
+      "order": 331,
+      "lemma": "bil",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "biler",
+        "defSg": "bilen",
+        "defPl": "bilene"
+      },
+      "en": "car",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0332",
+      "order": 332,
+      "lemma": "stoppe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "stopper",
+        "past": "stoppet",
+        "perfect": "har stoppet"
+      },
+      "en": "stop",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0333",
+      "order": 333,
+      "lemma": "restaurant",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "restauranter",
+        "defSg": "restauranten",
+        "defPl": "restaurantene"
+      },
+      "en": "restaurant",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0334",
+      "order": 334,
+      "lemma": "til venstre",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "to the left, on the left",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0335",
+      "order": 335,
+      "lemma": "kafé",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kafeer",
+        "defSg": "kafeen",
+        "defPl": "kafeene"
+      },
+      "en": "café",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0336",
+      "order": 336,
+      "lemma": "sykkel",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sykler",
+        "defSg": "sykkelen",
+        "defPl": "syklene"
+      },
+      "en": "bicycle",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0337",
+      "order": 337,
+      "lemma": "sykle",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "sykler",
+        "past": "syklet",
+        "perfect": "har syklet"
+      },
+      "en": "cycle",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0338",
+      "order": 338,
+      "lemma": "sjåfør",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sjåfører",
+        "defSg": "sjåføren",
+        "defPl": "sjåførene"
+      },
+      "en": "driver",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0339",
+      "order": 339,
+      "lemma": "hotell",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "hoteller",
+        "defSg": "hotellet",
+        "defPl": "hotellene"
+      },
+      "en": "hotel",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0340",
+      "order": 340,
+      "lemma": "langt",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "far",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0341",
+      "order": 341,
+      "lemma": "stasjon",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "stasjoner",
+        "defSg": "stasjonen",
+        "defPl": "stasjonene"
+      },
+      "en": "station",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0342",
+      "order": 342,
+      "lemma": "vente",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "venter",
+        "past": "ventet",
+        "perfect": "har ventet"
+      },
+      "en": "wait",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0343",
+      "order": 343,
+      "lemma": "fly",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "fly",
+        "defSg": "flyet",
+        "defPl": "flyene"
+      },
+      "en": "plane",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0344",
+      "order": 344,
+      "lemma": "båt",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "båter",
+        "defSg": "båten",
+        "defPl": "båtene"
+      },
+      "en": "boat",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0345",
+      "order": 345,
+      "lemma": "rett fram",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "straight ahead",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0346",
+      "order": 346,
+      "lemma": "billett",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "billetter",
+        "defSg": "billetten",
+        "defPl": "billettene"
+      },
+      "en": "ticket",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0347",
+      "order": 347,
+      "lemma": "dra",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "drar",
+        "past": "dro",
+        "perfect": "har dratt"
+      },
+      "en": "go, leave",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0348",
+      "order": 348,
+      "lemma": "plass",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "plasser",
+        "defSg": "plassen",
+        "defPl": "plassene"
+      },
+      "en": "place; room, space; square",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0349",
+      "order": 349,
+      "lemma": "sted",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "steder",
+        "defSg": "stedet",
+        "defPl": "stedene"
+      },
+      "en": "place",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0350",
+      "order": 350,
+      "lemma": "kort",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "kort",
+        "plural": "korte"
+      },
+      "en": "short",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0351",
+      "order": 351,
+      "lemma": "tur",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "turer",
+        "defSg": "turen",
+        "defPl": "turene"
+      },
+      "en": "trip; walk",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0352",
+      "order": 352,
+      "lemma": "ta",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "tar",
+        "past": "tok",
+        "perfect": "har tatt"
+      },
+      "en": "take",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0353",
+      "order": 353,
+      "lemma": "politi",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "politiet",
+        "defPl": null
+      },
+      "en": "police",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0354",
+      "order": 354,
+      "lemma": "kart",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "kart",
+        "defSg": "kartet",
+        "defPl": "kartene"
+      },
+      "en": "map",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0355",
+      "order": 355,
+      "lemma": "gå tur",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "go for a walk",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0356",
+      "order": 356,
+      "lemma": "skole",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "skoler",
+        "defSg": "skolen",
+        "defPl": "skolene"
+      },
+      "en": "school",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0357",
+      "order": 357,
+      "lemma": "finne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "finner",
+        "past": "fant",
+        "perfect": "har funnet"
+      },
+      "en": "find",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0358",
+      "order": 358,
+      "lemma": "bibliotek",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "biblioteker",
+        "defSg": "biblioteket",
+        "defPl": "bibliotekene"
+      },
+      "en": "library",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0359",
+      "order": 359,
+      "lemma": "kino",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kinoer",
+        "defSg": "kinoen",
+        "defPl": "kinoene"
+      },
+      "en": "cinema",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0360",
+      "order": 360,
+      "lemma": "penger",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": "penger",
+        "defSg": null,
+        "defPl": "pengene"
+      },
+      "en": "money",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0361",
+      "order": 361,
+      "lemma": "billig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "billig",
+        "plural": "billige"
+      },
+      "en": "cheap",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0362",
+      "order": 362,
+      "lemma": "kjøpe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "kjøper",
+        "past": "kjøpte",
+        "perfect": "har kjøpt"
+      },
+      "en": "buy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0363",
+      "order": 363,
+      "lemma": "pris",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "priser",
+        "defSg": "prisen",
+        "defPl": "prisene"
+      },
+      "en": "price",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0364",
+      "order": 364,
+      "lemma": "dyr",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "dyrt",
+        "plural": "dyre"
+      },
+      "en": "expensive",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0365",
+      "order": 365,
+      "lemma": "selge",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "selger",
+        "past": "solgte",
+        "perfect": "har solgt"
+      },
+      "en": "sell",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0366",
+      "order": 366,
+      "lemma": "krone",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "kroner",
+        "defSg": "krona",
+        "defPl": "kronene"
+      },
+      "en": "krone (Norwegian money)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0367",
+      "order": 367,
+      "lemma": "vanlig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "vanlig",
+        "plural": "vanlige"
+      },
+      "en": "usual, ordinary, common",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0368",
+      "order": 368,
+      "lemma": "klær",
+      "pos": "noun",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "indefPl": "klær",
+        "defSg": null,
+        "defPl": "klærne"
+      },
+      "en": "clothes",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0369",
+      "order": 369,
+      "lemma": "betale",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "betaler",
+        "past": "betalte",
+        "perfect": "har betalt"
+      },
+      "en": "pay",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0370",
+      "order": 370,
+      "lemma": "hvor mye koster det",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "how much does it cost?",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0371",
+      "order": 371,
+      "lemma": "rød",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "rødt",
+        "plural": "røde"
+      },
+      "en": "red",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0372",
+      "order": 372,
+      "lemma": "genser",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "gensere",
+        "defSg": "genseren",
+        "defPl": "genserne"
+      },
+      "en": "sweater, jumper",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0373",
+      "order": 373,
+      "lemma": "bukse",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "bukser",
+        "defSg": "buksa",
+        "defPl": "buksene"
+      },
+      "en": "trousers",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0374",
+      "order": 374,
+      "lemma": "blå",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "blått",
+        "plural": "blå"
+      },
+      "en": "blue",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0375",
+      "order": 375,
+      "lemma": "koste",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "koster",
+        "past": "kostet",
+        "perfect": "har kostet"
+      },
+      "en": "cost",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0376",
+      "order": 376,
+      "lemma": "skjorte",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "skjorter",
+        "defSg": "skjorta",
+        "defPl": "skjortene"
+      },
+      "en": "shirt",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0377",
+      "order": 377,
+      "lemma": "grønn",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "grønt",
+        "plural": "grønne"
+      },
+      "en": "green",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0378",
+      "order": 378,
+      "lemma": "bestille",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "bestiller",
+        "past": "bestilte",
+        "perfect": "har bestilt"
+      },
+      "en": "order, book",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0379",
+      "order": 379,
+      "lemma": "kjole",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kjoler",
+        "defSg": "kjolen",
+        "defPl": "kjolene"
+      },
+      "en": "dress",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0380",
+      "order": 380,
+      "lemma": "gul",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "gult",
+        "plural": "gule"
+      },
+      "en": "yellow",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0381",
+      "order": 381,
+      "lemma": "jakke",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "jakker",
+        "defSg": "jakka",
+        "defPl": "jakkene"
+      },
+      "en": "jacket",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0382",
+      "order": 382,
+      "lemma": "låne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "låner",
+        "past": "lånte",
+        "perfect": "har lånt"
+      },
+      "en": "borrow; lend",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0383",
+      "order": 383,
+      "lemma": "hvit",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "hvitt",
+        "plural": "hvite"
+      },
+      "en": "white",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0384",
+      "order": 384,
+      "lemma": "sko",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sko",
+        "defSg": "skoen",
+        "defPl": "skoene"
+      },
+      "en": "shoe",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0385",
+      "order": 385,
+      "lemma": "handle",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "handler",
+        "past": "handlet",
+        "perfect": "har handlet"
+      },
+      "en": "shop, do the shopping",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0386",
+      "order": 386,
+      "lemma": "svart",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "svart",
+        "plural": "svarte"
+      },
+      "en": "black",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0387",
+      "order": 387,
+      "lemma": "sokk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sokker",
+        "defSg": "sokken",
+        "defPl": "sokkene"
+      },
+      "en": "sock",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0388",
+      "order": 388,
+      "lemma": "lue",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "luer",
+        "defSg": "lua",
+        "defPl": "luene"
+      },
+      "en": "(knitted) hat",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0389",
+      "order": 389,
+      "lemma": "brun",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "brunt",
+        "plural": "brune"
+      },
+      "en": "brown",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0390",
+      "order": 390,
+      "lemma": "prøve",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "prøver",
+        "past": "prøvde",
+        "perfect": "har prøvd"
+      },
+      "en": "try; try on",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0391",
+      "order": 391,
+      "lemma": "vær så god",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "here you are; please (help yourself)",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0392",
+      "order": 392,
+      "lemma": "veske",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "vesker",
+        "defSg": "veska",
+        "defPl": "veskene"
+      },
+      "en": "bag, handbag",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0393",
+      "order": 393,
+      "lemma": "grå",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "grått",
+        "plural": "grå"
+      },
+      "en": "grey",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0394",
+      "order": 394,
+      "lemma": "pose",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "poser",
+        "defSg": "posen",
+        "defPl": "posene"
+      },
+      "en": "(plastic or paper) bag",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0395",
+      "order": 395,
+      "lemma": "åpne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "åpner",
+        "past": "åpnet",
+        "perfect": "har åpnet"
+      },
+      "en": "open",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0396",
+      "order": 396,
+      "lemma": "rosa",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "rosa",
+        "plural": "rosa"
+      },
+      "en": "pink",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0397",
+      "order": 397,
+      "lemma": "farge",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "farger",
+        "defSg": "fargen",
+        "defPl": "fargene"
+      },
+      "en": "colour",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0398",
+      "order": 398,
+      "lemma": "lukke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "lukker",
+        "past": "lukket",
+        "perfect": "har lukket"
+      },
+      "en": "close, shut",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0399",
+      "order": 399,
+      "lemma": "åpen",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "åpent",
+        "plural": "åpne"
+      },
+      "en": "open",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0400",
+      "order": 400,
+      "lemma": "kort",
+      "pos": "noun",
+      "sense": "card",
+      "gender": "et",
+      "forms": {
+        "indefPl": "kort",
+        "defSg": "kortet",
+        "defPl": "kortene"
+      },
+      "en": "card",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0401",
+      "order": 401,
+      "lemma": "jobb",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "jobber",
+        "defSg": "jobben",
+        "defPl": "jobbene"
+      },
+      "en": "job",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0402",
+      "order": 402,
+      "lemma": "jobbe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "jobber",
+        "past": "jobbet",
+        "perfect": "har jobbet"
+      },
+      "en": "work",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0403",
+      "order": 403,
+      "lemma": "ferdig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "ferdig",
+        "plural": "ferdige"
+      },
+      "en": "finished, done",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0404",
+      "order": 404,
+      "lemma": "arbeid",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "arbeidet",
+        "defPl": null
+      },
+      "en": "work",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0405",
+      "order": 405,
+      "lemma": "kontor",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "kontorer",
+        "defSg": "kontoret",
+        "defPl": "kontorene"
+      },
+      "en": "office",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0406",
+      "order": 406,
+      "lemma": "lese",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "leser",
+        "past": "leste",
+        "perfect": "har lest"
+      },
+      "en": "read",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0407",
+      "order": 407,
+      "lemma": "sjef",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sjefer",
+        "defSg": "sjefen",
+        "defPl": "sjefene"
+      },
+      "en": "boss",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0408",
+      "order": 408,
+      "lemma": "lett",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "lett",
+        "plural": "lette"
+      },
+      "en": "easy; light",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0409",
+      "order": 409,
+      "lemma": "kollega",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "kolleger",
+        "defSg": "kollegaen",
+        "defPl": "kollegene"
+      },
+      "en": "colleague",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0410",
+      "order": 410,
+      "lemma": "skrive",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "skriver",
+        "past": "skrev",
+        "perfect": "har skrevet"
+      },
+      "en": "write",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0411",
+      "order": 411,
+      "lemma": "lærer",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "lærere",
+        "defSg": "læreren",
+        "defPl": "lærerne"
+      },
+      "en": "teacher",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0412",
+      "order": 412,
+      "lemma": "elev",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "elever",
+        "defSg": "eleven",
+        "defPl": "elevene"
+      },
+      "en": "pupil",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0413",
+      "order": 413,
+      "lemma": "vanskelig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "vanskelig",
+        "plural": "vanskelige"
+      },
+      "en": "difficult",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0414",
+      "order": 414,
+      "lemma": "studere",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "studerer",
+        "past": "studerte",
+        "perfect": "har studert"
+      },
+      "en": "study",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0415",
+      "order": 415,
+      "lemma": "student",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "studenter",
+        "defSg": "studenten",
+        "defPl": "studentene"
+      },
+      "en": "student",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0416",
+      "order": 416,
+      "lemma": "klasse",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "klasser",
+        "defSg": "klassen",
+        "defPl": "klassene"
+      },
+      "en": "class",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0417",
+      "order": 417,
+      "lemma": "begynne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "begynner",
+        "past": "begynte",
+        "perfect": "har begynt"
+      },
+      "en": "begin, start",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0418",
+      "order": 418,
+      "lemma": "bok",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "bøker",
+        "defSg": "boka",
+        "defPl": "bøkene"
+      },
+      "en": "book",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0419",
+      "order": 419,
+      "lemma": "viktig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "viktig",
+        "plural": "viktige"
+      },
+      "en": "important",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0420",
+      "order": 420,
+      "lemma": "penn",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "penner",
+        "defSg": "pennen",
+        "defPl": "pennene"
+      },
+      "en": "pen",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0421",
+      "order": 421,
+      "lemma": "slutte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "slutter",
+        "past": "sluttet",
+        "perfect": "har sluttet"
+      },
+      "en": "stop, finish; quit",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0422",
+      "order": 422,
+      "lemma": "papir",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "papirer",
+        "defSg": "papiret",
+        "defPl": "papirene"
+      },
+      "en": "paper",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0423",
+      "order": 423,
+      "lemma": "lekse",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "lekser",
+        "defSg": "leksa",
+        "defPl": "leksene"
+      },
+      "en": "homework",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0424",
+      "order": 424,
+      "lemma": "travel",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "travelt",
+        "plural": "travle"
+      },
+      "en": "busy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0425",
+      "order": 425,
+      "lemma": "kurs",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "kurs",
+        "defSg": "kurset",
+        "defPl": "kursene"
+      },
+      "en": "course",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0426",
+      "order": 426,
+      "lemma": "telle",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "teller",
+        "past": "talte",
+        "perfect": "har talt"
+      },
+      "en": "count",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0427",
+      "order": 427,
+      "lemma": "spørsmål",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "spørsmål",
+        "defSg": "spørsmålet",
+        "defPl": "spørsmålene"
+      },
+      "en": "question",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0428",
+      "order": 428,
+      "lemma": "opptatt",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "opptatt",
+        "plural": "opptatte"
+      },
+      "en": "busy; taken, occupied",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0429",
+      "order": 429,
+      "lemma": "svar",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "svar",
+        "defSg": "svaret",
+        "defPl": "svarene"
+      },
+      "en": "answer",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0430",
+      "order": 430,
+      "lemma": "øve",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "øver",
+        "past": "øvde",
+        "perfect": "har øvd"
+      },
+      "en": "practise",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0431",
+      "order": 431,
+      "lemma": "pause",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "pauser",
+        "defSg": "pausen",
+        "defPl": "pausene"
+      },
+      "en": "break",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0432",
+      "order": 432,
+      "lemma": "radio",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "radioer",
+        "defSg": "radioen",
+        "defPl": "radioene"
+      },
+      "en": "radio",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0433",
+      "order": 433,
+      "lemma": "starte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "starter",
+        "past": "startet",
+        "perfect": "har startet"
+      },
+      "en": "start",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0434",
+      "order": 434,
+      "lemma": "fri",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "fritt",
+        "plural": "frie"
+      },
+      "en": "free; off (work)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0435",
+      "order": 435,
+      "lemma": "datamaskin",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "datamaskiner",
+        "defSg": "datamaskinen",
+        "defPl": "datamaskinene"
+      },
+      "en": "computer",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0436",
+      "order": 436,
+      "lemma": "internett",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": null,
+        "defSg": "internettet",
+        "defPl": null
+      },
+      "en": "internet",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0437",
+      "order": 437,
+      "lemma": "tegne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "tegner",
+        "past": "tegnet",
+        "perfect": "har tegnet"
+      },
+      "en": "draw",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0438",
+      "order": 438,
+      "lemma": "telefon",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "telefoner",
+        "defSg": "telefonen",
+        "defPl": "telefonene"
+      },
+      "en": "telephone",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0439",
+      "order": 439,
+      "lemma": "feil",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "feil",
+        "plural": "feil"
+      },
+      "en": "wrong",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0440",
+      "order": 440,
+      "lemma": "mobil",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "mobiler",
+        "defSg": "mobilen",
+        "defPl": "mobilene"
+      },
+      "en": "mobile phone",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0441",
+      "order": 441,
+      "lemma": "regne",
+      "pos": "verb",
+      "sense": "calculate",
+      "gender": null,
+      "forms": {
+        "present": "regner",
+        "past": "regnet",
+        "perfect": "har regnet"
+      },
+      "en": "calculate, do sums",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0442",
+      "order": 442,
+      "lemma": "melding",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "meldinger",
+        "defSg": "meldingen",
+        "defPl": "meldingene"
+      },
+      "en": "message, text message",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0443",
+      "order": 443,
+      "lemma": "møte",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "møter",
+        "defSg": "møtet",
+        "defPl": "møtene"
+      },
+      "en": "meeting",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0444",
+      "order": 444,
+      "lemma": "riktig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "riktig",
+        "plural": "riktige"
+      },
+      "en": "right, correct",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0445",
+      "order": 445,
+      "lemma": "feil",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "feil",
+        "defSg": "feilen",
+        "defPl": "feilene"
+      },
+      "en": "mistake, error",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0446",
+      "order": 446,
+      "lemma": "sende",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "sender",
+        "past": "sendte",
+        "perfect": "har sendt"
+      },
+      "en": "send",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0447",
+      "order": 447,
+      "lemma": "brev",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "brev",
+        "defSg": "brevet",
+        "defPl": "brevene"
+      },
+      "en": "letter",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0448",
+      "order": 448,
+      "lemma": "fritid",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "fritiden",
+        "defPl": null
+      },
+      "en": "free time, leisure",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0449",
+      "order": 449,
+      "lemma": "synge",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "synger",
+        "past": "sang",
+        "perfect": "har sunget"
+      },
+      "en": "sing",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0450",
+      "order": 450,
+      "lemma": "kose seg",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "koser seg",
+        "past": "koset seg",
+        "perfect": "har koset seg"
+      },
+      "en": "enjoy oneself, have a nice time",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0451",
+      "order": 451,
+      "lemma": "koselig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "koselig",
+        "plural": "koselige"
+      },
+      "en": "cosy, nice",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0452",
+      "order": 452,
+      "lemma": "hobby",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "hobbyer",
+        "defSg": "hobbyen",
+        "defPl": "hobbyene"
+      },
+      "en": "hobby",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0453",
+      "order": 453,
+      "lemma": "film",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "filmer",
+        "defSg": "filmen",
+        "defPl": "filmene"
+      },
+      "en": "film, movie",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0454",
+      "order": 454,
+      "lemma": "danse",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "danser",
+        "past": "danset",
+        "perfect": "har danset"
+      },
+      "en": "dance",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0455",
+      "order": 455,
+      "lemma": "musikk",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": null,
+        "defSg": "musikken",
+        "defPl": null
+      },
+      "en": "music",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0456",
+      "order": 456,
+      "lemma": "gå på ski",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "go skiing",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0457",
+      "order": 457,
+      "lemma": "morsom",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "morsomt",
+        "plural": "morsomme"
+      },
+      "en": "fun, funny",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0458",
+      "order": 458,
+      "lemma": "lytte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "lytter",
+        "past": "lyttet",
+        "perfect": "har lyttet"
+      },
+      "en": "listen",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0459",
+      "order": 459,
+      "lemma": "sang",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sanger",
+        "defSg": "sangen",
+        "defPl": "sangene"
+      },
+      "en": "song",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0460",
+      "order": 460,
+      "lemma": "fotball",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "fotballer",
+        "defSg": "fotballen",
+        "defPl": "fotballene"
+      },
+      "en": "football",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0461",
+      "order": 461,
+      "lemma": "bade",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "bader",
+        "past": "badet",
+        "perfect": "har badet"
+      },
+      "en": "bathe, go swimming",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0462",
+      "order": 462,
+      "lemma": "ski",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "ski",
+        "defSg": "skien",
+        "defPl": "skiene"
+      },
+      "en": "ski",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0463",
+      "order": 463,
+      "lemma": "på ferie",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "on holiday",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0464",
+      "order": 464,
+      "lemma": "kjedelig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "kjedelig",
+        "plural": "kjedelige"
+      },
+      "en": "boring",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0465",
+      "order": 465,
+      "lemma": "bilde",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "bilder",
+        "defSg": "bildet",
+        "defPl": "bildene"
+      },
+      "en": "picture, photo",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0466",
+      "order": 466,
+      "lemma": "spille",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "spiller",
+        "past": "spilte",
+        "perfect": "har spilt"
+      },
+      "en": "play (a game, an instrument)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0467",
+      "order": 467,
+      "lemma": "avis",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "aviser",
+        "defSg": "avisa",
+        "defPl": "avisene"
+      },
+      "en": "newspaper",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0468",
+      "order": 468,
+      "lemma": "se på",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "look at; watch",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0469",
+      "order": 469,
+      "lemma": "gøy",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "gøy",
+        "plural": "gøye"
+      },
+      "en": "fun",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0470",
+      "order": 470,
+      "lemma": "spill",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "spill",
+        "defSg": "spillet",
+        "defPl": "spillene"
+      },
+      "en": "game",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0471",
+      "order": 471,
+      "lemma": "leke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "leker",
+        "past": "lekte",
+        "perfect": "har lekt"
+      },
+      "en": "play (children)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0472",
+      "order": 472,
+      "lemma": "fjell",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "fjell",
+        "defSg": "fjellet",
+        "defPl": "fjellene"
+      },
+      "en": "mountain",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0473",
+      "order": 473,
+      "lemma": "skog",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "skoger",
+        "defSg": "skogen",
+        "defPl": "skogene"
+      },
+      "en": "forest, woods",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0474",
+      "order": 474,
+      "lemma": "trene",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "trener",
+        "past": "trente",
+        "perfect": "har trent"
+      },
+      "en": "train, work out",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0475",
+      "order": 475,
+      "lemma": "ha lyst til",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "want to, feel like (doing)",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0476",
+      "order": 476,
+      "lemma": "interessant",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "interessant",
+        "plural": "interessante"
+      },
+      "en": "interesting",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0477",
+      "order": 477,
+      "lemma": "sjø",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sjøer",
+        "defSg": "sjøen",
+        "defPl": "sjøene"
+      },
+      "en": "sea; lake",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0478",
+      "order": 478,
+      "lemma": "svømme",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "svømmer",
+        "past": "svømte",
+        "perfect": "har svømt"
+      },
+      "en": "swim",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0479",
+      "order": 479,
+      "lemma": "strand",
+      "pos": "noun",
+      "sense": null,
+      "gender": "ei/en",
+      "forms": {
+        "indefPl": "strender",
+        "defSg": "stranda",
+        "defPl": "strendene"
+      },
+      "en": "beach",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0480",
+      "order": 480,
+      "lemma": "ferie",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "ferier",
+        "defSg": "ferien",
+        "defPl": "feriene"
+      },
+      "en": "holiday, vacation",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0481",
+      "order": 481,
+      "lemma": "ha lyst på",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "want, feel like (having)",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0482",
+      "order": 482,
+      "lemma": "spennende",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "spennende",
+        "plural": "spennende"
+      },
+      "en": "exciting",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0483",
+      "order": 483,
+      "lemma": "like",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "liker",
+        "past": "likte",
+        "perfect": "har likt"
+      },
+      "en": "like",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0484",
+      "order": 484,
+      "lemma": "konsert",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "konserter",
+        "defSg": "konserten",
+        "defPl": "konsertene"
+      },
+      "en": "concert",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0485",
+      "order": 485,
+      "lemma": "null",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "zero",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0486",
+      "order": 486,
+      "lemma": "hel",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "helt",
+        "plural": "hele"
+      },
+      "en": "whole",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0487",
+      "order": 487,
+      "lemma": "veldig",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "very",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0488",
+      "order": 488,
+      "lemma": "to",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "two",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0489",
+      "order": 489,
+      "lemma": "full",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "fullt",
+        "plural": "fulle"
+      },
+      "en": "full",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0490",
+      "order": 490,
+      "lemma": "tre",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "three",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0491",
+      "order": 491,
+      "lemma": "få",
+      "pos": "determiner",
+      "sense": "few",
+      "gender": null,
+      "forms": {},
+      "en": "few",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0492",
+      "order": 492,
+      "lemma": "ganske",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "quite, rather",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0493",
+      "order": 493,
+      "lemma": "fire",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "four",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0494",
+      "order": 494,
+      "lemma": "tom",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "tomt",
+        "plural": "tomme"
+      },
+      "en": "empty",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0495",
+      "order": 495,
+      "lemma": "fem",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "five",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0496",
+      "order": 496,
+      "lemma": "høy",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "høyt",
+        "plural": "høye"
+      },
+      "en": "high; tall; loud",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0497",
+      "order": 497,
+      "lemma": "seks",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "six",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0498",
+      "order": 498,
+      "lemma": "nesten",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "almost",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0499",
+      "order": 499,
+      "lemma": "sju",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "seven",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0500",
+      "order": 500,
+      "lemma": "lav",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "lavt",
+        "plural": "lave"
+      },
+      "en": "low",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0501",
+      "order": 501,
+      "lemma": "åtte",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "eight",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0502",
+      "order": 502,
+      "lemma": "igjen",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "again",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0503",
+      "order": 503,
+      "lemma": "tung",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "tungt",
+        "plural": "tunge",
+        "comparative": "tyngre",
+        "superlative": "tyngst"
+      },
+      "en": "heavy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0504",
+      "order": 504,
+      "lemma": "myk",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "mykt",
+        "plural": "myke"
+      },
+      "en": "soft",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0505",
+      "order": 505,
+      "lemma": "hard",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "hardt",
+        "plural": "harde"
+      },
+      "en": "hard",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0506",
+      "order": 506,
+      "lemma": "ni",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "nine",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0507",
+      "order": 507,
+      "lemma": "ti",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "ten",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0508",
+      "order": 508,
+      "lemma": "neste",
+      "pos": "determiner",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "next",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0509",
+      "order": 509,
+      "lemma": "siste",
+      "pos": "determiner",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "last",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0510",
+      "order": 510,
+      "lemma": "rask",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "raskt",
+        "plural": "raske"
+      },
+      "en": "fast, quick",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0511",
+      "order": 511,
+      "lemma": "tilbake",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "back",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0512",
+      "order": 512,
+      "lemma": "elleve",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "eleven",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0513",
+      "order": 513,
+      "lemma": "tolv",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "twelve",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0514",
+      "order": 514,
+      "lemma": "stor",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "stort",
+        "plural": "store",
+        "comparative": "større",
+        "superlative": "størst"
+      },
+      "en": "big, large",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0515",
+      "order": 515,
+      "lemma": "fort",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "fast, quickly",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0516",
+      "order": 516,
+      "lemma": "femten",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "fifteen",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0517",
+      "order": 517,
+      "lemma": "liten",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "lite",
+        "plural": "små",
+        "comparative": "mindre",
+        "superlative": "minst"
+      },
+      "en": "small, little",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0518",
+      "order": 518,
+      "lemma": "tjue",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "twenty",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0519",
+      "order": 519,
+      "lemma": "helt",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "completely, quite",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0520",
+      "order": 520,
+      "lemma": "tretti",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "thirty",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0521",
+      "order": 521,
+      "lemma": "enkel",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "enkelt",
+        "plural": "enkle"
+      },
+      "en": "simple, easy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0522",
+      "order": 522,
+      "lemma": "femti",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "fifty",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0523",
+      "order": 523,
+      "lemma": "mulig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "mulig",
+        "plural": "mulige"
+      },
+      "en": "possible",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0524",
+      "order": 524,
+      "lemma": "hundre",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "hundred",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0525",
+      "order": 525,
+      "lemma": "egen",
+      "pos": "determiner",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "own",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0526",
+      "order": 526,
+      "lemma": "allerede",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "already",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0527",
+      "order": 527,
+      "lemma": "tusen",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "thousand",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0528",
+      "order": 528,
+      "lemma": "klar",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "klart",
+        "plural": "klare"
+      },
+      "en": "ready; clear",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0529",
+      "order": 529,
+      "lemma": "første",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "first",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0530",
+      "order": 530,
+      "lemma": "sakte",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "slowly",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0531",
+      "order": 531,
+      "lemma": "sikker",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "sikkert",
+        "plural": "sikre"
+      },
+      "en": "sure, certain; safe",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0532",
+      "order": 532,
+      "lemma": "tredje",
+      "pos": "numeral",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "third",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0533",
+      "order": 533,
+      "lemma": "smile",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "smiler",
+        "past": "smilte",
+        "perfect": "har smilt"
+      },
+      "en": "smile",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0534",
+      "order": 534,
+      "lemma": "le",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "ler",
+        "past": "lo",
+        "perfect": "har ledd"
+      },
+      "en": "laugh",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0535",
+      "order": 535,
+      "lemma": "trist",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "trist",
+        "plural": "triste"
+      },
+      "en": "sad",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0536",
+      "order": 536,
+      "lemma": "tenke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "tenker",
+        "past": "tenkte",
+        "perfect": "har tenkt"
+      },
+      "en": "think",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0537",
+      "order": 537,
+      "lemma": "kanskje",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "maybe, perhaps",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0538",
+      "order": 538,
+      "lemma": "tro",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "tror",
+        "past": "trodde",
+        "perfect": "har trodd"
+      },
+      "en": "believe, think",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0539",
+      "order": 539,
+      "lemma": "synes",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "synes",
+        "past": "syntes",
+        "perfect": "har syntes"
+      },
+      "en": "think (have an opinion)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0540",
+      "order": 540,
+      "lemma": "redd",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "redd",
+        "plural": "redde"
+      },
+      "en": "afraid, scared",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0541",
+      "order": 541,
+      "lemma": "mene",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "mener",
+        "past": "mente",
+        "perfect": "har ment"
+      },
+      "en": "mean; think",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0542",
+      "order": 542,
+      "lemma": "vite",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "vet",
+        "past": "visste",
+        "perfect": "har visst"
+      },
+      "en": "know (a fact)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0543",
+      "order": 543,
+      "lemma": "være lei seg",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "be sad, be sorry",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0544",
+      "order": 544,
+      "lemma": "kunne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "kan",
+        "past": "kunne",
+        "perfect": "har kunnet"
+      },
+      "en": "can, be able to",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0545",
+      "order": 545,
+      "lemma": "sint",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "sint",
+        "plural": "sinte"
+      },
+      "en": "angry",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0546",
+      "order": 546,
+      "lemma": "skulle",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "skal",
+        "past": "skulle",
+        "perfect": "har skullet"
+      },
+      "en": "shall, will, be going to",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0547",
+      "order": 547,
+      "lemma": "gjerne",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "gladly, with pleasure",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0548",
+      "order": 548,
+      "lemma": "ville",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "vil",
+        "past": "ville",
+        "perfect": "har villet"
+      },
+      "en": "want to, will",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0549",
+      "order": 549,
+      "lemma": "måtte",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "må",
+        "past": "måtte",
+        "perfect": "har måttet"
+      },
+      "en": "must, have to",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0550",
+      "order": 550,
+      "lemma": "få",
+      "pos": "verb",
+      "sense": "get",
+      "gender": null,
+      "forms": {
+        "present": "får",
+        "past": "fikk",
+        "perfect": "har fått"
+      },
+      "en": "get, receive; be allowed to",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0551",
+      "order": 551,
+      "lemma": "lykkelig",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "lykkelig",
+        "plural": "lykkelige"
+      },
+      "en": "happy",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0552",
+      "order": 552,
+      "lemma": "ønske",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "ønsker",
+        "past": "ønsket",
+        "perfect": "har ønsket"
+      },
+      "en": "wish, want",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0553",
+      "order": 553,
+      "lemma": "håpe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "håper",
+        "past": "håpet",
+        "perfect": "har håpet"
+      },
+      "en": "hope",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0554",
+      "order": 554,
+      "lemma": "trenge",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "trenger",
+        "past": "trengte",
+        "perfect": "har trengt"
+      },
+      "en": "need",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0555",
+      "order": 555,
+      "lemma": "snill",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "snilt",
+        "plural": "snille"
+      },
+      "en": "kind",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0556",
+      "order": 556,
+      "lemma": "dessverre",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "unfortunately",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0557",
+      "order": 557,
+      "lemma": "glemme",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "glemmer",
+        "past": "glemte",
+        "perfect": "har glemt"
+      },
+      "en": "forget",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0558",
+      "order": 558,
+      "lemma": "huske",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "husker",
+        "past": "husket",
+        "perfect": "har husket"
+      },
+      "en": "remember",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0559",
+      "order": 559,
+      "lemma": "skje",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "skjer",
+        "past": "skjedde",
+        "perfect": "har skjedd"
+      },
+      "en": "happen",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0560",
+      "order": 560,
+      "lemma": "stygg",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "stygt",
+        "plural": "stygge"
+      },
+      "en": "ugly",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0561",
+      "order": 561,
+      "lemma": "hente",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "henter",
+        "past": "hentet",
+        "perfect": "har hentet"
+      },
+      "en": "fetch, pick up",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0562",
+      "order": 562,
+      "lemma": "kaste",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "kaster",
+        "past": "kastet",
+        "perfect": "har kastet"
+      },
+      "en": "throw; throw away",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0563",
+      "order": 563,
+      "lemma": "vinne",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "vinner",
+        "past": "vant",
+        "perfect": "har vunnet"
+      },
+      "en": "win",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0564",
+      "order": 564,
+      "lemma": "selvfølgelig",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "of course",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0565",
+      "order": 565,
+      "lemma": "miste",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "mister",
+        "past": "mistet",
+        "perfect": "har mistet"
+      },
+      "en": "lose",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0566",
+      "order": 566,
+      "lemma": "sterk",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "sterkt",
+        "plural": "sterke"
+      },
+      "en": "strong",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0567",
+      "order": 567,
+      "lemma": "ikke sant",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "right? isn't it?",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0568",
+      "order": 568,
+      "lemma": "bli",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "blir",
+        "past": "ble",
+        "perfect": "har blitt"
+      },
+      "en": "become, get; stay",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0569",
+      "order": 569,
+      "lemma": "gjøre",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "gjør",
+        "past": "gjorde",
+        "perfect": "har gjort"
+      },
+      "en": "do, make",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0570",
+      "order": 570,
+      "lemma": "lage",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "lager",
+        "past": "laget",
+        "perfect": "har laget"
+      },
+      "en": "make",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0571",
+      "order": 571,
+      "lemma": "flink",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "flinkt",
+        "plural": "flinke"
+      },
+      "en": "clever, good (at something)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0572",
+      "order": 572,
+      "lemma": "gi",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "gir",
+        "past": "ga",
+        "perfect": "har gitt"
+      },
+      "en": "give",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0573",
+      "order": 573,
+      "lemma": "legge",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "legger",
+        "past": "la",
+        "perfect": "har lagt"
+      },
+      "en": "put, lay",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0574",
+      "order": 574,
+      "lemma": "derfor",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "therefore, that is why",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0575",
+      "order": 575,
+      "lemma": "sette",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "setter",
+        "past": "satte",
+        "perfect": "har satt"
+      },
+      "en": "put, place",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0576",
+      "order": 576,
+      "lemma": "dum",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "dumt",
+        "plural": "dumme"
+      },
+      "en": "stupid, silly",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0577",
+      "order": 577,
+      "lemma": "bruke",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "bruker",
+        "past": "brukte",
+        "perfect": "har brukt"
+      },
+      "en": "use",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0578",
+      "order": 578,
+      "lemma": "vise",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "viser",
+        "past": "viste",
+        "perfect": "har vist"
+      },
+      "en": "show",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0579",
+      "order": 579,
+      "lemma": "ting",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "ting",
+        "defSg": "tingen",
+        "defPl": "tingene"
+      },
+      "en": "thing",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0580",
+      "order": 580,
+      "lemma": "vær så snill",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "please",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0581",
+      "order": 581,
+      "lemma": "ut",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "out",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0582",
+      "order": 582,
+      "lemma": "ringe",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "ringer",
+        "past": "ringte",
+        "perfect": "har ringt"
+      },
+      "en": "call, phone; ring",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0583",
+      "order": 583,
+      "lemma": "problem",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "problemer",
+        "defSg": "problemet",
+        "defPl": "problemene"
+      },
+      "en": "problem",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0584",
+      "order": 584,
+      "lemma": "tusen takk",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "thank you very much",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0585",
+      "order": 585,
+      "lemma": "inn",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "in",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0586",
+      "order": 586,
+      "lemma": "idé",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "ideer",
+        "defSg": "ideen",
+        "defPl": "ideene"
+      },
+      "en": "idea",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0587",
+      "order": 587,
+      "lemma": "ingen årsak",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "you're welcome, don't mention it",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0588",
+      "order": 588,
+      "lemma": "fortelle",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "forteller",
+        "past": "fortalte",
+        "perfect": "har fortalt"
+      },
+      "en": "tell",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0589",
+      "order": 589,
+      "lemma": "opp",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "up",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0590",
+      "order": 590,
+      "lemma": "historie",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "historier",
+        "defSg": "historien",
+        "defPl": "historiene"
+      },
+      "en": "story; history",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0591",
+      "order": 591,
+      "lemma": "god natt",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "good night",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0592",
+      "order": 592,
+      "lemma": "velkommen",
+      "pos": "adjective",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "neuter": "velkomment",
+        "plural": "velkomne"
+      },
+      "en": "welcome",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0593",
+      "order": 593,
+      "lemma": "snakkes",
+      "pos": "interjection",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "see you, talk to you later",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0594",
+      "order": 594,
+      "lemma": "del",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "deler",
+        "defSg": "delen",
+        "defPl": "delene"
+      },
+      "en": "part",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0595",
+      "order": 595,
+      "lemma": "ha det bra",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "goodbye, take care",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0596",
+      "order": 596,
+      "lemma": "ned",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "down",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0597",
+      "order": 597,
+      "lemma": "nede",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "down, downstairs",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0598",
+      "order": 598,
+      "lemma": "oppe",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "up, upstairs",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0599",
+      "order": 599,
+      "lemma": "holde",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "holder",
+        "past": "holdt",
+        "perfect": "har holdt"
+      },
+      "en": "hold",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0600",
+      "order": 600,
+      "lemma": "side",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "sider",
+        "defSg": "siden",
+        "defPl": "sidene"
+      },
+      "en": "side; page",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0601",
+      "order": 601,
+      "lemma": "for eksempel",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "for example",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0602",
+      "order": 602,
+      "lemma": "hjem",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "home (to home)",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0603",
+      "order": 603,
+      "lemma": "nummer",
+      "pos": "noun",
+      "sense": null,
+      "gender": "et",
+      "forms": {
+        "indefPl": "numre",
+        "defSg": "nummeret",
+        "defPl": "numrene"
+      },
+      "en": "number",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0604",
+      "order": 604,
+      "lemma": "kjenne igjen",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "recognise",
+      "example": null,
+      "isExpression": true
+    },
+    {
+      "id": "a1-0605",
+      "order": 605,
+      "lemma": "leve",
+      "pos": "verb",
+      "sense": null,
+      "gender": null,
+      "forms": {
+        "present": "lever",
+        "past": "levde",
+        "perfect": "har levd"
+      },
+      "en": "live, be alive",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0606",
+      "order": 606,
+      "lemma": "hjemme",
+      "pos": "adverb",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "at home",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0607",
+      "order": 607,
+      "lemma": "pakke",
+      "pos": "noun",
+      "sense": null,
+      "gender": "en",
+      "forms": {
+        "indefPl": "pakker",
+        "defSg": "pakken",
+        "defPl": "pakkene"
+      },
+      "en": "parcel, package",
+      "example": null,
+      "isExpression": false
+    },
+    {
+      "id": "a1-0608",
+      "order": 608,
+      "lemma": "sove godt",
+      "pos": "expression",
+      "sense": null,
+      "gender": null,
+      "forms": {},
+      "en": "sleep well",
+      "example": null,
+      "isExpression": true
+    }
+  ]
+}

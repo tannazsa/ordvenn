@@ -1,0 +1,212 @@
+# A2 source list, part 1. Same columns as a1.txt plus two example columns:
+# lemma | pos | gender | forms | en | sense | example (Norwegian) | example (English)
+
+## block 1: daily routine and time / opinions and discussion
+hverdag | n | en | | everyday life; weekday | | På hverdager står jeg opp klokka seks. | On weekdays I get up at six o'clock.
+skynde seg | v |  | te | hurry |  | Vi må skynde oss, bussen går snart. | We must hurry, the bus leaves soon.
+pleie | v | | de | usually (do), be in the habit of | | Jeg pleier å drikke kaffe om morgenen. | I usually drink coffee in the morning.
+vanligvis | adv | | | usually, normally | | Vanligvis tar jeg bussen til jobben. | I usually take the bus to work.
+sjelden | adv | | | rarely, seldom | | Vi går sjelden på kino. | We rarely go to the cinema.
+avtale | n | en | | appointment; agreement | | Jeg har en avtale med legen klokka to. | I have an appointment with the doctor at two.
+rolig | adj | | rolig,rolige | calm, quiet | | Søndag er en rolig dag hjemme hos oss. | Sunday is a quiet day at our home.
+ha god tid | expr | | | have plenty of time | | Du trenger ikke skynde deg, vi har god tid. | You don't need to hurry, we have plenty of time.
+sekund | n | et | | second | | Vent et sekund, jeg kommer! | Wait a second, I'm coming!
+rekke | v | | rekker,rakk,rukket | have time to; catch (a bus, train) | | Jeg rakk ikke toget i dag. | I didn't catch the train today.
+ha tid | expr | | | have time | | Har du tid til en kopp kaffe? | Do you have time for a cup of coffee?
+døgn | n | et | 0 | day and night, 24 hours | | Butikken er åpen hele døgnet. | The shop is open around the clock.
+plutselig | adv | | | suddenly | | Plutselig begynte det å regne. | Suddenly it started to rain.
+for sent | expr | | | too late, late | | Hun kom for sent til jobben i dag. | She was late for work today.
+dato | n | en | | date (day of the month) | | Hvilken dato er det i dag? | What is the date today?
+avtale | v | | te | agree on, arrange | | Vi avtalte å møtes på kafeen. | We arranged to meet at the café.
+stresset | adj | | stresset,stressede | stressed | | Han er alltid stresset på mandager. | He is always stressed on Mondays.
+rutine | n | en | | routine | | Jeg har samme rutine hver morgen. | I have the same routine every morning.
+i tide | expr | | | in time | | Vi kom heldigvis i tide til filmen. | Luckily we arrived in time for the film.
+vekke | v | | a | wake (someone) up | | Kan du vekke meg klokka sju? | Can you wake me up at seven?
+endelig | adv | | | finally, at last | | Endelig er det helg! | Finally it's the weekend!
+nettopp | adv | | | just (a moment ago) | | Jeg har nettopp spist. | I have just eaten.
+akkurat | adv | | | just; exactly | | Bussen har akkurat gått. | The bus has just left.
+kle på seg | v |  | kler,kledde,kledd | get dressed |  | Barna kler på seg og spiser frokost. | The children get dressed and eat breakfast.
+oppvask | n | en | - | washing-up, dishes | | Hvem tar oppvasken i kveld? | Who is doing the dishes tonight?
+med en gang | expr | | | at once, right away | | Jeg kommer med en gang! | I'm coming right away!
+frist | n | en | | deadline | | Fristen for søknaden er på fredag. | The deadline for the application is on Friday.
+daglig | adj | | daglig,daglige | daily | | Trening er en del av min daglige rutine. | Exercise is part of my daily routine.
+pusse | v | | a | brush (teeth); polish | | Husk å pusse tennene før du legger deg. | Remember to brush your teeth before you go to bed.
+midnatt | n | en | - | midnight | | Vi kom hjem etter midnatt. | We came home after midnight.
+ta på seg | v |  | tar,tok,tatt | put on (clothes) |  | Ta på deg jakka, det er kaldt ute. | Put on your jacket, it's cold outside.
+tidligere | adv | | | earlier; before, formerly | | Jeg bodde tidligere i Bergen. | I used to live in Bergen.
+tannbørste | n | en | | toothbrush | | Jeg glemte tannbørsten hjemme. | I forgot my toothbrush at home.
+etter hvert | expr | | | gradually; eventually | | Etter hvert ble norsken min bedre. | Gradually my Norwegian got better.
+støvsuge | v | | a | vacuum, hoover | | Jeg støvsuger stua hver lørdag. | I vacuum the living room every Saturday.
+kalender | n | en | | calendar | | Jeg skriver alle avtaler i kalenderen. | I write all my appointments in the calendar.
+til slutt | expr | | | in the end, finally | | Til slutt fant vi en ledig parkeringsplass. | In the end we found a free parking space.
+vekkerklokke | n | ei | | alarm clock | | Vekkerklokka ringte klokka seks. | The alarm clock rang at six o'clock.
+senere | adv | | | later | | Jeg ringer deg senere i dag. | I'll call you later today.
+forskjellig | adj | | forskjellig,forskjellige | different | | Vi har veldig forskjellige interesser. | We have very different interests.
+
+## block 2: daily routine and time / home and housing
+ordne | v | | a | sort out, arrange, fix | | Ikke tenk på det, jeg ordner det. | Don't worry about it, I'll sort it out.
+ha det travelt | expr | | | be busy | | Jeg har det veldig travelt denne uka. | I am very busy this week.
+vane | n | en | | habit | | Det er en dårlig vane å spise sent. | It's a bad habit to eat late.
+bolig | n | en | | home, housing, dwelling | | Det er dyrt å kjøpe bolig i Oslo. | It is expensive to buy a home in Oslo.
+husleie | n | ei | | rent | | Husleia er åtte tusen kroner i måneden. | The rent is eight thousand kroner a month.
+eie | v | | de | own | | Vi eier ikke huset, vi leier det. | We don't own the house, we rent it.
+skru på | expr | | | turn on, switch on | | Kan du skru på lyset? | Can you turn on the light?
+moderne | adj | | moderne,moderne | modern | | Kjøkkenet er nytt og moderne. | The kitchen is new and modern.
+hybel | n | en | hybler,hybelen,hyblene | bedsit, rented room | | Han leier en liten hybel nær universitetet. | He rents a small bedsit near the university.
+vegg | n | en | | wall | | Bildet henger på veggen i stua. | The picture hangs on the wall in the living room.
+møbel | n | et | møbler,møbelet,møblene | piece of furniture | | Vi trenger nye møbler til stua. | We need new furniture for the living room.
+reparere | v | | te | repair | | Han reparerer sykkelen selv. | He repairs the bike himself.
+eier | n | en | eiere,eieren,eierne | owner | | Eieren av leiligheten bor i Spania. | The owner of the flat lives in Spain.
+skru av | expr | | | turn off, switch off | | Husk å skru av komfyren. | Remember to turn off the cooker.
+praktisk | adj | | praktisk,praktiske | practical | | Det er praktisk å bo nær jobben. | It is practical to live near work.
+strøm | n | en | -,strømmen,- | electricity, power; current | | Strømmen er dyr om vinteren. | Electricity is expensive in winter.
+regning | n | en | | bill | | Jeg må betale strømregningen i dag. | I have to pay the electricity bill today.
+male | v | | te | paint | | Vi skal male soverommet blått. | We are going to paint the bedroom blue.
+varme | n | en | - | heat, heating; warmth | | Varmen i leiligheten virker ikke. | The heating in the flat isn't working.
+balkong | n | en | | balcony | | Vi spiser frokost på balkongen om sommeren. | We eat breakfast on the balcony in summer.
+heis | n | en | | lift, elevator | | Heisen er ødelagt, så vi må ta trappa. | The lift is broken, so we have to take the stairs.
+bygge | v | | bygger,bygde,bygd | build | | De bygde huset sitt selv. | They built their house themselves.
+i nærheten | expr | | | nearby, close by | | Er det en butikk i nærheten? | Is there a shop nearby?
+trang | adj | | trangt,trange | cramped, narrow; tight | | Leiligheten er fin, men litt trang. | The flat is nice, but a bit cramped.
+kjeller | n | en | | basement, cellar | | Syklene står i kjelleren. | The bikes are in the basement.
+garasje | n | en | | garage | | Bilen står i garasjen. | The car is in the garage.
+område | n | et | | area | | Dette er et rolig område med mange barn. | This is a quiet area with many children.
+utsikt | n | en | | view | | Fra hytta har vi fin utsikt over sjøen. | From the cabin we have a nice view of the lake.
+mangle | v | | a | lack, be missing | | Det mangler en stol på kjøkkenet. | There is a chair missing in the kitchen.
+bygning | n | en | | building | | Skolen ligger i en gammel bygning. | The school is in an old building.
+hytte | n | ei | | cabin, holiday cottage | | Vi drar på hytta i påsken. | We are going to the cabin at Easter.
+pusse opp | expr | | | renovate, do up | | Naboene pusser opp kjøkkenet. | The neighbours are renovating the kitchen.
+romslig | adj | | romslig,romslige | spacious, roomy | | Vi har en romslig stue med stort vindu. | We have a spacious living room with a big window.
+dyne | n | ei | | duvet | | Om vinteren trenger jeg en varm dyne. | In winter I need a warm duvet.
+pute | n | ei | | pillow; cushion | | Puta er for hard for meg. | The pillow is too hard for me.
+ødelegge | v | | ødelegger,ødela,ødelagt | destroy, break, ruin | | Regnet ødela hele turen. | The rain ruined the whole trip.
+oppvaskmaskin | n | en | | dishwasher | | Sett koppene i oppvaskmaskinen. | Put the cups in the dishwasher.
+vaskemaskin | n | en | | washing machine | | Vaskemaskinen står på badet. | The washing machine is in the bathroom.
+passe på | expr | | | look after; be careful, make sure | | Pass på at du ikke mister billetten. | Make sure you don't lose the ticket.
+ødelagt | adj | | ødelagt,ødelagte | broken | | Vaskemaskinen er ødelagt igjen. | The washing machine is broken again.
+
+## block 3: home and housing / food, cooking and eating out
+fikse | v | | a | fix | | Kan du fikse lampen på soverommet? | Can you fix the lamp in the bedroom?
+komfyr | n | en | | cooker, stove | | Det står en kjele på komfyren. | There is a pot on the stove.
+søppel | n | et | - | rubbish, garbage | | Kan du ta ut søppelet? | Can you take out the rubbish?
+oppskrift | n | en | | recipe | | Har du en god oppskrift på fiskesuppe? | Do you have a good recipe for fish soup?
+steke | v | | te | fry; roast | | Jeg steker egg til frokost. | I'm frying eggs for breakfast.
+smak | n | en | | taste, flavour | | Denne osten har en sterk smak. | This cheese has a strong taste.
+krydder | n | et | krydder,krydderet,krydderne | spice | | Suppa trenger mer krydder. | The soup needs more spice.
+sunn | adj | | sunt,sunne | healthy (good for you) | | Fisk og grønnsaker er sunn mat. | Fish and vegetables are healthy food.
+pepper | n | en | - | pepper | | Vil du ha salt og pepper? | Would you like salt and pepper?
+skjære | v | | skjærer,skar,skåret | cut | | Kan du skjære brødet? | Can you cut the bread?
+varme opp | expr | | | heat up | | Jeg varmer opp suppa fra i går. | I'm heating up yesterday's soup.
+mel | n | et | - | flour | | Vi har ikke mer mel, så jeg kan ikke bake. | We don't have any more flour, so I can't bake.
+olje | n | en | | oil | | Stek løken i litt olje. | Fry the onion in a little oil.
+bær | n | et | 0 | berry | | Om høsten plukker vi bær i skogen. | In autumn we pick berries in the forest.
+plukke | v | | a | pick | | Vi plukket epler i hagen. | We picked apples in the garden.
+blande | v | | a | mix | | Bland melk og egg i en bolle. | Mix milk and eggs in a bowl.
+jordbær | n | et | 0 | strawberry | | Norske jordbær er veldig søte. | Norwegian strawberries are very sweet.
+porsjon | n | en | | portion, helping | | Porsjonene på denne restauranten er store. | The portions at this restaurant are big.
+usunn | adj | | usunt,usunne | unhealthy | | Godteri er usunt, men godt. | Sweets are unhealthy, but tasty.
+meny | n | en | | menu | | Kan vi få se menyen? | Can we see the menu?
+servere | v | | te | serve | | De serverer frokost fra klokka sju. | They serve breakfast from seven o'clock.
+servitør | n | en | | waiter, waitress | | Servitøren kom med maten med en gang. | The waiter brought the food right away.
+rett | n | en | | dish, course | dish | Fiskesuppe er en typisk norsk rett. | Fish soup is a typical Norwegian dish.
+typisk | adj | | typisk,typiske | typical | | Det er typisk norsk å gå på tur på søndag. | It is typically Norwegian to go for a walk on Sunday.
+vegetarianer | n | en | | vegetarian | | Hun er vegetarianer og spiser ikke kjøtt. | She is a vegetarian and doesn't eat meat.
+lukte | v | | a | smell | | Det lukter godt fra kjøkkenet! | It smells good from the kitchen!
+vel bekomme | expr | | | you're welcome (reply to "takk for maten") | | «Takk for maten!» «Vel bekomme!» | "Thanks for the meal!" "You're welcome!"
+matpakke | n | ei | | packed lunch | | Barna tar med matpakke på skolen. | The children take a packed lunch to school.
+måltid | n | et | | meal | | Frokost er dagens viktigste måltid. | Breakfast is the most important meal of the day.
+nyte | v | | nyter,nøt,nytt | enjoy | | Vi nøt maten og den fine utsikten. | We enjoyed the food and the nice view.
+dessert | n | en | | dessert | | Til dessert har vi is og jordbær. | For dessert we have ice cream and strawberries.
+fersk | adj | | ferskt,ferske | fresh | | Jeg kjøper fersk fisk på torget. | I buy fresh fish at the market square.
+gjest | n | en | | guest | | Vi venter fire gjester til middag. | We are expecting four guests for dinner.
+invitere | v | | te | invite | | Vi vil invitere deg på middag. | We would like to invite you to dinner.
+brødskive | n | ei | | slice of bread | | Jeg spiste to brødskiver med ost. | I ate two slices of bread with cheese.
+pålegg | n | et | 0 | topping for bread (cheese, ham, jam ...) | | Hva vil du ha som pålegg? | What would you like on your bread?
+kjeks | n | en | 0 | biscuit, cracker | | Vil du ha en kjeks til kaffen? | Would you like a biscuit with your coffee?
+boks | n | en | | tin, can; box | | Kjøp en boks tomater, er du snill. | Buy a tin of tomatoes, please.
+dekke | v | | dekker,dekket,dekket | cover; lay (the table) | | Kan du dekke på bordet? | Can you lay the table?
+forsyne seg | v |  | te | help oneself (to food) |  | Vær så god, forsyn deg! | Here you are, help yourself!
+
+## block 4: food, cooking and eating out / shopping and money / opinions and discussion
+bolle | n | en | | bowl; bun | | Hun bakte boller til barna. | She baked buns for the children.
+frossen | adj | | frossent,frosne | frozen | | Vi har frosne grønnsaker i fryseren. | We have frozen vegetables in the freezer.
+fryser | n | en | | freezer | | Det er mer is i fryseren. | There is more ice cream in the freezer.
+kjele | n | en | | saucepan, pot | | Kok vann i en stor kjele. | Boil water in a big pot.
+smøre | v | | smører,smurte,smurt | spread (butter); make (a sandwich) | | Jeg smører matpakke hver morgen. | I make a packed lunch every morning.
+godteri | n | et | - | sweets, candy | | Barna får godteri på lørdag. | The children get sweets on Saturday.
+kunde | n | en | | customer | | Butikken har mange kunder før jul. | The shop has many customers before Christmas.
+kasse | n | en | | till, checkout | | Du kan betale i kassen der borte. | You can pay at the checkout over there.
+spare | v | | te | save (money, time) | | Vi sparer penger til en ny bil. | We are saving money for a new car.
+gratis | adj | | gratis,gratis | free (of charge) | | Kaffen er gratis for alle gjester. | The coffee is free for all guests.
+kø | n | en | | queue, line | | Det var lang kø på postkontoret. | There was a long queue at the post office.
+tilbud | n | et | 0 | special offer; offer | | Kaffen er på tilbud denne uka. | The coffee is on special offer this week.
+bruke penger | expr | | | spend money | | Hun bruker mye penger på klær. | She spends a lot of money on clothes.
+salg | n | et | 0 | sale | | Det er stort salg på sko denne uka. | There is a big sale on shoes this week.
+rabatt | n | en | | discount | | Studenter får ti prosent rabatt. | Students get a ten percent discount.
+tjene | v | | te | earn | | Hvor mye tjener en lærer i Norge? | How much does a teacher earn in Norway?
+kvittering | n | en | | receipt | | Ta vare på kvitteringen. | Keep the receipt.
+rimelig | adj | | rimelig,rimelige | reasonable, affordable | | Maten på kafeen er god og rimelig. | The food at the café is good and affordable.
+kontanter | n | - | kontanter,-,kontantene | cash | | Kan jeg betale med kontanter? | Can I pay in cash?
+bankkort | n | et | 0 | bank card, debit card | | Jeg har glemt bankkortet hjemme. | I have forgotten my bank card at home.
+lommebok | n | ei | lommebøker,lommeboka,lommebøkene | wallet | | Jeg har mistet lommeboka mi. | I have lost my wallet.
+passe | v | | a | fit, suit | fit | Skoene passer ikke, de er for små. | The shoes don't fit, they are too small.
+lønn | n | en | | pay, salary, wage | | Lønnen kommer den tjuende hver måned. | The salary comes on the twentieth of every month.
+størrelse | n | en | | size | | Har du denne genseren i en større størrelse? | Do you have this sweater in a bigger size?
+for mye | expr | | | too much | | Jeg spiste for mye til middag. | I ate too much for dinner.
+ekstra | adj | | ekstra,ekstra | extra | | Frokost koster femti kroner ekstra. | Breakfast costs fifty kroner extra.
+omtrent | adv | | | about, approximately | | Turen tar omtrent to timer. | The trip takes about two hours.
+vare | n | en | | item, product; (pl.) goods | | Butikken har mange billige varer. | The shop has many cheap goods.
+bytte | v | | a | exchange, swap; change | | Kan jeg bytte buksa i en mindre størrelse? | Can I exchange the trousers for a smaller size?
+merke | n | et | | brand; mark | | Hvilket merke er mobilen din? | What brand is your mobile phone?
+kvalitet | n | en | | quality | | Disse skoene har god kvalitet. | These shoes are good quality.
+betaling | n | en | | payment | | Betalingen gikk ikke gjennom. | The payment didn't go through.
+stengt | adj | | stengt,stengte | closed | | Banken er stengt i helgen. | The bank is closed at the weekend.
+konto | n | en | kontoer,kontoen,kontoene | (bank) account | | Lønnen kommer inn på kontoen min. | The salary is paid into my account.
+levere | v | | te | deliver; hand in | | Pakken blir levert i morgen. | The parcel will be delivered tomorrow.
+lån | n | et | 0 | loan | | De tok opp lån for å kjøpe leilighet. | They took out a loan to buy a flat.
+gjeld | n | en | - | debt | | Han har mye gjeld etter studiene. | He has a lot of debt after his studies.
+ha råd til | expr | | | can afford | | Vi har ikke råd til en ny bil. | We can't afford a new car.
+åpningstid | n | en | | opening hours | | Hva er åpningstidene på søndag? | What are the opening hours on Sunday?
+virkelig | adv | | | really, truly | | Maten var virkelig god. | The food was really good.
+
+## block 5: shopping and money / clothes and appearance
+kjøpesenter | n | et | kjøpesentre,kjøpesenteret,kjøpesentrene | shopping centre, mall | | Vi handler ofte på kjøpesenteret. | We often shop at the shopping centre.
+ledig | adj | | ledig,ledige | free, vacant, available | | Er denne plassen ledig? | Is this seat free?
+stenge | v | | te | close, shut | | Butikken stenger klokka åtte. | The shop closes at eight.
+handlekurv | n | en | | shopping basket | | Hun la melk og brød i handlekurven. | She put milk and bread in the shopping basket.
+bære | v | | bærer,bar,båret | carry | | Kan du hjelpe meg å bære posene? | Can you help me carry the bags?
+sum | n | en | summer,summen,summene | sum, amount | | Det er en stor sum penger. | That is a large sum of money.
+skjerf | n | et | 0 | scarf | | Ta på deg skjerf og lue, det er kaldt. | Put on a scarf and hat, it's cold.
+hanske | n | en | | glove | | Jeg har mistet den ene hansken min. | I have lost one of my gloves.
+kle | v | | kler,kledde,kledd | suit (of clothes, colours) | | Den blå fargen kler deg. | The blue colour suits you.
+kjekk | adj | | kjekt,kjekke | good-looking; nice | | Broren hennes er høy og kjekk. | Her brother is tall and good-looking.
+belte | n | et | | belt | | Buksa er for stor, jeg trenger et belte. | The trousers are too big, I need a belt.
+støvel | n | en | støvler,støvelen,støvlene | boot | | Om vinteren går jeg med støvler. | In winter I wear boots.
+se ut | expr | | | look (like), seem | | Du ser trøtt ut i dag. | You look tired today.
+regnjakke | n | ei | | raincoat, rain jacket | | I Bergen trenger du en god regnjakke. | In Bergen you need a good rain jacket.
+dress | n | en | | suit | | Han hadde på seg dress i bryllupet. | He wore a suit at the wedding.
+veie | v |  | de | weigh |  | Hvor mye veier du? | How much do you weigh?
+vakker | adj | | vakkert,vakre | beautiful | | Bergen er en vakker by. | Bergen is a beautiful city.
+undertøy | n | et | - | underwear | | Husk å pakke nok undertøy. | Remember to pack enough underwear.
+briller | n | - | briller,-,brillene | glasses, spectacles | | Jeg finner ikke brillene mine. | I can't find my glasses.
+skifte | v | | a | change (clothes); replace | | Jeg må skifte før festen. | I have to change before the party.
+tynn | adj | | tynt,tynne | thin | | Jakka er for tynn til vinteren. | The jacket is too thin for winter.
+ring | n | en | | ring | | Hun fikk en ring av kjæresten sin. | She got a ring from her boyfriend.
+smykke | n | et |  | piece of jewellery |  | Hun bruker ikke mange smykker. | She doesn't wear much jewellery.
+ta av seg | v |  | tar,tok,tatt | take off (clothes) |  | Ta av deg skoene i gangen. | Take off your shoes in the hall.
+paraply | n | en | | umbrella | | Ta med paraply, det skal regne. | Take an umbrella, it's going to rain.
+lomme | n | ei | | pocket | | Nøkkelen ligger i lomma mi. | The key is in my pocket.
+stryke | v | | stryker,strøk,strøket | iron | iron | Jeg stryker skjorta før møtet. | I iron the shirt before the meeting.
+tykk | adj | | tykt,tykke | thick; fat | | Jeg kjøpte en tykk genser til turen. | I bought a thick sweater for the trip.
+knapp | n | en | | button | | Det mangler en knapp på skjorta. | There is a button missing on the shirt.
+mote | n | en | - | fashion | | Hun er veldig interessert i mote. | She is very interested in fashion.
+stil | n | en | | style | | Jeg liker stilen din! | I like your style!
+skjegg | n | et | 0 | beard | | Faren min har langt skjegg. | My father has a long beard.
+henge | v | | henger,hang,hengt | hang (be hanging) | | Jakka di henger i gangen. | Your jacket is hanging in the hall.
+krøllete | adj | | krøllete,krøllete | curly | | Dattera min har langt, krøllete hår. | My daughter has long, curly hair.
+høyde | n | en | | height | | Han har samme høyde som faren sin. | He is the same height as his father.
+ha på seg | v |  | har,hadde,hatt | wear, have on |  | Hun hadde på seg en rød kjole. | She was wearing a red dress.
+vekt | n | en | | weight; scales | | Han prøver å gå ned i vekt. | He is trying to lose weight.
+klippe | v | | a | cut (with scissors) | | Jeg må klippe håret snart. | I need to get my hair cut soon.
+blek | adj | | blekt,bleke | pale | | Du er så blek, er du syk? | You are so pale, are you ill?
+frisør | n | en | | hairdresser | | Jeg har time hos frisøren i morgen. | I have an appointment at the hairdresser's tomorrow.

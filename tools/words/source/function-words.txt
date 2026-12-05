@@ -1,0 +1,132 @@
+# Function words: lemma | en | note
+# Closed-class grammar words. They are not cards and count as known for every learner.
+# A level entry may share a lemma with a function word only if it carries a `sense`
+# (a different word that happens to be spelled the same, e.g. "vår" = spring).
+
+## articles
+en | a, an (masculine); one | indefinite article; also the numeral "one" and the pronoun "one"
+ei | a, an (feminine) | indefinite article for feminine nouns; "en" is also allowed
+et | a, an (neuter) | indefinite article for neuter nouns
+
+## personal pronouns
+jeg | I | subject form
+meg | me | object form of "jeg"
+du | you (singular) | subject form
+deg | you (singular, object) | object form of "du"
+han | he | subject form
+ham | him | object form of "han"; "han" is also allowed
+hun | she | subject form
+henne | her | object form of "hun"
+den | it; the (with adjective); that | pronoun for en/ei nouns; also determiner
+det | it; that; there (as in "det er") | pronoun for et nouns; formal subject; also determiner
+vi | we | subject form
+oss | us | object form of "vi"
+dere | you (plural) | subject and object form
+de | they; the (with adjective); those | subject form; also determiner
+dem | them | object form of "de"
+seg | himself, herself, itself, themselves | reflexive pronoun
+selv | self; even | "meg selv" = myself; "selv om" = even though
+man | one, you (people in general) | generic pronoun
+hverandre | each other | reciprocal pronoun
+
+## possessives
+min | my, mine | forms: min, mi, mitt, mine
+din | your, yours (singular) | forms: din, di, ditt, dine
+hans | his | does not change
+hennes | her, hers | does not change
+dens | its (en/ei nouns) | rare in speech
+dets | its (et nouns) | rare in speech
+sin | his/her/its/their own | forms: sin, si, sitt, sine; refers back to the subject
+vår | our, ours | forms: vår, vårt, våre
+deres | your (plural); their | does not change
+
+## demonstratives and quantifiers
+denne | this (en/ei nouns) | forms: denne, dette, disse
+dette | this (et nouns); this (as pronoun) |
+disse | these |
+slik | such, like this | forms: slik, slikt, slike
+sånn | such, like that | informal; forms: sånn, sånt, sånne
+noen | some, any; someone, anyone |
+noe | something, anything; some | neuter of "noen"
+ingen | no, none; nobody | "ikke noen" is also common
+ingenting | nothing | "ikke noe" is also common
+alle | all; everybody | plural of "all"
+all | all | forms: all, alt, alle
+alt | everything; all | neuter of "all"
+hver | each, every | forms: hver, hvert
+begge | both |
+samme | same | "den samme", "det samme"
+annen | other; second | forms: annen, anna, annet, andre
+andre | other, others; second | plural of "annen"; also the ordinal "second"
+mye | much, a lot | used with uncountables; comparative "mer", superlative "mest"
+mange | many | comparative "flere", superlative "flest"
+mer | more | comparative of "mye"
+mest | most | superlative of "mye"
+flere | more; several | comparative of "mange"
+flest | most | superlative of "mange"
+litt | a little, a bit |
+
+## question words
+hva | what |
+hvem | who |
+hvor | where; how (with adjective) | "hvor gammel er du?"
+hvordan | how |
+hvorfor | why |
+når | when | question word and conjunction
+hvilken | which, what | forms: hvilken, hvilket, hvilke
+
+## prepositions
+i | in, at |
+på | on, at |
+til | to, for; until |
+av | of, by, from |
+for | for; too | "for mye" = too much; also conjunction "for" (because)
+med | with |
+fra | from |
+om | about; in (time); if, whether | "om morgenen"; also conjunction
+ved | by, at, near |
+over | over, above; past (time) | "kvart over to"
+under | under, below; during |
+etter | after; for (looking for) |
+før | before |
+mot | towards; against |
+mellom | between |
+uten | without |
+gjennom | through |
+rundt | around |
+hos | at (someone's place) | "hos legen" = at the doctor's
+bak | behind |
+foran | in front of |
+utenfor | outside |
+innenfor | inside, within |
+siden | since; ago | "for to år siden" = two years ago; also conjunction
+forbi | past, by |
+per | per |
+
+## conjunctions and subjunctions
+og | and |
+men | but |
+eller | or |
+så | so; then | also adverb "så" (so, then)
+både | both (både ... og) |
+enten | either (enten ... eller) |
+verken | neither (verken ... eller) |
+at | that | "Jeg vet at ..."
+som | who, which, that; as, like |
+hvis | if |
+da | when (past); then; since | also adverb and particle
+fordi | because |
+mens | while |
+enn | than |
+selv om | even though, although |
+slik at | so that |
+
+## particles and small adverbs
+å | to (infinitive marker) |
+ikke | not |
+også | also, too |
+bare | only, just |
+her | here |
+der | there |
+hit | here (towards here) |
+dit | there (towards there) |

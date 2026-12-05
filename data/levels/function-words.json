@@ -1,0 +1,562 @@
+[
+  {
+    "lemma": "en",
+    "en": "a, an (masculine); one",
+    "note": "indefinite article; also the numeral \"one\" and the pronoun \"one\""
+  },
+  {
+    "lemma": "ei",
+    "en": "a, an (feminine)",
+    "note": "indefinite article for feminine nouns; \"en\" is also allowed"
+  },
+  {
+    "lemma": "et",
+    "en": "a, an (neuter)",
+    "note": "indefinite article for neuter nouns"
+  },
+  {
+    "lemma": "jeg",
+    "en": "I",
+    "note": "subject form"
+  },
+  {
+    "lemma": "meg",
+    "en": "me",
+    "note": "object form of \"jeg\""
+  },
+  {
+    "lemma": "du",
+    "en": "you (singular)",
+    "note": "subject form"
+  },
+  {
+    "lemma": "deg",
+    "en": "you (singular, object)",
+    "note": "object form of \"du\""
+  },
+  {
+    "lemma": "han",
+    "en": "he",
+    "note": "subject form"
+  },
+  {
+    "lemma": "ham",
+    "en": "him",
+    "note": "object form of \"han\"; \"han\" is also allowed"
+  },
+  {
+    "lemma": "hun",
+    "en": "she",
+    "note": "subject form"
+  },
+  {
+    "lemma": "henne",
+    "en": "her",
+    "note": "object form of \"hun\""
+  },
+  {
+    "lemma": "den",
+    "en": "it; the (with adjective); that",
+    "note": "pronoun for en/ei nouns; also determiner"
+  },
+  {
+    "lemma": "det",
+    "en": "it; that; there (as in \"det er\")",
+    "note": "pronoun for et nouns; formal subject; also determiner"
+  },
+  {
+    "lemma": "vi",
+    "en": "we",
+    "note": "subject form"
+  },
+  {
+    "lemma": "oss",
+    "en": "us",
+    "note": "object form of \"vi\""
+  },
+  {
+    "lemma": "dere",
+    "en": "you (plural)",
+    "note": "subject and object form"
+  },
+  {
+    "lemma": "de",
+    "en": "they; the (with adjective); those",
+    "note": "subject form; also determiner"
+  },
+  {
+    "lemma": "dem",
+    "en": "them",
+    "note": "object form of \"de\""
+  },
+  {
+    "lemma": "seg",
+    "en": "himself, herself, itself, themselves",
+    "note": "reflexive pronoun"
+  },
+  {
+    "lemma": "selv",
+    "en": "self; even",
+    "note": "\"meg selv\" = myself; \"selv om\" = even though"
+  },
+  {
+    "lemma": "man",
+    "en": "one, you (people in general)",
+    "note": "generic pronoun"
+  },
+  {
+    "lemma": "hverandre",
+    "en": "each other",
+    "note": "reciprocal pronoun"
+  },
+  {
+    "lemma": "min",
+    "en": "my, mine",
+    "note": "forms: min, mi, mitt, mine"
+  },
+  {
+    "lemma": "din",
+    "en": "your, yours (singular)",
+    "note": "forms: din, di, ditt, dine"
+  },
+  {
+    "lemma": "hans",
+    "en": "his",
+    "note": "does not change"
+  },
+  {
+    "lemma": "hennes",
+    "en": "her, hers",
+    "note": "does not change"
+  },
+  {
+    "lemma": "dens",
+    "en": "its (en/ei nouns)",
+    "note": "rare in speech"
+  },
+  {
+    "lemma": "dets",
+    "en": "its (et nouns)",
+    "note": "rare in speech"
+  },
+  {
+    "lemma": "sin",
+    "en": "his/her/its/their own",
+    "note": "forms: sin, si, sitt, sine; refers back to the subject"
+  },
+  {
+    "lemma": "vår",
+    "en": "our, ours",
+    "note": "forms: vår, vårt, våre"
+  },
+  {
+    "lemma": "deres",
+    "en": "your (plural); their",
+    "note": "does not change"
+  },
+  {
+    "lemma": "denne",
+    "en": "this (en/ei nouns)",
+    "note": "forms: denne, dette, disse"
+  },
+  {
+    "lemma": "dette",
+    "en": "this (et nouns); this (as pronoun)",
+    "note": ""
+  },
+  {
+    "lemma": "disse",
+    "en": "these",
+    "note": ""
+  },
+  {
+    "lemma": "slik",
+    "en": "such, like this",
+    "note": "forms: slik, slikt, slike"
+  },
+  {
+    "lemma": "sånn",
+    "en": "such, like that",
+    "note": "informal; forms: sånn, sånt, sånne"
+  },
+  {
+    "lemma": "noen",
+    "en": "some, any; someone, anyone",
+    "note": ""
+  },
+  {
+    "lemma": "noe",
+    "en": "something, anything; some",
+    "note": "neuter of \"noen\""
+  },
+  {
+    "lemma": "ingen",
+    "en": "no, none; nobody",
+    "note": "\"ikke noen\" is also common"
+  },
+  {
+    "lemma": "ingenting",
+    "en": "nothing",
+    "note": "\"ikke noe\" is also common"
+  },
+  {
+    "lemma": "alle",
+    "en": "all; everybody",
+    "note": "plural of \"all\""
+  },
+  {
+    "lemma": "all",
+    "en": "all",
+    "note": "forms: all, alt, alle"
+  },
+  {
+    "lemma": "alt",
+    "en": "everything; all",
+    "note": "neuter of \"all\""
+  },
+  {
+    "lemma": "hver",
+    "en": "each, every",
+    "note": "forms: hver, hvert"
+  },
+  {
+    "lemma": "begge",
+    "en": "both",
+    "note": ""
+  },
+  {
+    "lemma": "samme",
+    "en": "same",
+    "note": "\"den samme\", \"det samme\""
+  },
+  {
+    "lemma": "annen",
+    "en": "other; second",
+    "note": "forms: annen, anna, annet, andre"
+  },
+  {
+    "lemma": "andre",
+    "en": "other, others; second",
+    "note": "plural of \"annen\"; also the ordinal \"second\""
+  },
+  {
+    "lemma": "mye",
+    "en": "much, a lot",
+    "note": "used with uncountables; comparative \"mer\", superlative \"mest\""
+  },
+  {
+    "lemma": "mange",
+    "en": "many",
+    "note": "comparative \"flere\", superlative \"flest\""
+  },
+  {
+    "lemma": "mer",
+    "en": "more",
+    "note": "comparative of \"mye\""
+  },
+  {
+    "lemma": "mest",
+    "en": "most",
+    "note": "superlative of \"mye\""
+  },
+  {
+    "lemma": "flere",
+    "en": "more; several",
+    "note": "comparative of \"mange\""
+  },
+  {
+    "lemma": "flest",
+    "en": "most",
+    "note": "superlative of \"mange\""
+  },
+  {
+    "lemma": "litt",
+    "en": "a little, a bit",
+    "note": ""
+  },
+  {
+    "lemma": "hva",
+    "en": "what",
+    "note": ""
+  },
+  {
+    "lemma": "hvem",
+    "en": "who",
+    "note": ""
+  },
+  {
+    "lemma": "hvor",
+    "en": "where; how (with adjective)",
+    "note": "\"hvor gammel er du?\""
+  },
+  {
+    "lemma": "hvordan",
+    "en": "how",
+    "note": ""
+  },
+  {
+    "lemma": "hvorfor",
+    "en": "why",
+    "note": ""
+  },
+  {
+    "lemma": "når",
+    "en": "when",
+    "note": "question word and conjunction"
+  },
+  {
+    "lemma": "hvilken",
+    "en": "which, what",
+    "note": "forms: hvilken, hvilket, hvilke"
+  },
+  {
+    "lemma": "i",
+    "en": "in, at",
+    "note": ""
+  },
+  {
+    "lemma": "på",
+    "en": "on, at",
+    "note": ""
+  },
+  {
+    "lemma": "til",
+    "en": "to, for; until",
+    "note": ""
+  },
+  {
+    "lemma": "av",
+    "en": "of, by, from",
+    "note": ""
+  },
+  {
+    "lemma": "for",
+    "en": "for; too",
+    "note": "\"for mye\" = too much; also conjunction \"for\" (because)"
+  },
+  {
+    "lemma": "med",
+    "en": "with",
+    "note": ""
+  },
+  {
+    "lemma": "fra",
+    "en": "from",
+    "note": ""
+  },
+  {
+    "lemma": "om",
+    "en": "about; in (time); if, whether",
+    "note": "\"om morgenen\"; also conjunction"
+  },
+  {
+    "lemma": "ved",
+    "en": "by, at, near",
+    "note": ""
+  },
+  {
+    "lemma": "over",
+    "en": "over, above; past (time)",
+    "note": "\"kvart over to\""
+  },
+  {
+    "lemma": "under",
+    "en": "under, below; during",
+    "note": ""
+  },
+  {
+    "lemma": "etter",
+    "en": "after; for (looking for)",
+    "note": ""
+  },
+  {
+    "lemma": "før",
+    "en": "before",
+    "note": ""
+  },
+  {
+    "lemma": "mot",
+    "en": "towards; against",
+    "note": ""
+  },
+  {
+    "lemma": "mellom",
+    "en": "between",
+    "note": ""
+  },
+  {
+    "lemma": "uten",
+    "en": "without",
+    "note": ""
+  },
+  {
+    "lemma": "gjennom",
+    "en": "through",
+    "note": ""
+  },
+  {
+    "lemma": "rundt",
+    "en": "around",
+    "note": ""
+  },
+  {
+    "lemma": "hos",
+    "en": "at (someone's place)",
+    "note": "\"hos legen\" = at the doctor's"
+  },
+  {
+    "lemma": "bak",
+    "en": "behind",
+    "note": ""
+  },
+  {
+    "lemma": "foran",
+    "en": "in front of",
+    "note": ""
+  },
+  {
+    "lemma": "utenfor",
+    "en": "outside",
+    "note": ""
+  },
+  {
+    "lemma": "innenfor",
+    "en": "inside, within",
+    "note": ""
+  },
+  {
+    "lemma": "siden",
+    "en": "since; ago",
+    "note": "\"for to år siden\" = two years ago; also conjunction"
+  },
+  {
+    "lemma": "forbi",
+    "en": "past, by",
+    "note": ""
+  },
+  {
+    "lemma": "per",
+    "en": "per",
+    "note": ""
+  },
+  {
+    "lemma": "og",
+    "en": "and",
+    "note": ""
+  },
+  {
+    "lemma": "men",
+    "en": "but",
+    "note": ""
+  },
+  {
+    "lemma": "eller",
+    "en": "or",
+    "note": ""
+  },
+  {
+    "lemma": "så",
+    "en": "so; then",
+    "note": "also adverb \"så\" (so, then)"
+  },
+  {
+    "lemma": "både",
+    "en": "both (både ... og)",
+    "note": ""
+  },
+  {
+    "lemma": "enten",
+    "en": "either (enten ... eller)",
+    "note": ""
+  },
+  {
+    "lemma": "verken",
+    "en": "neither (verken ... eller)",
+    "note": ""
+  },
+  {
+    "lemma": "at",
+    "en": "that",
+    "note": "\"Jeg vet at ...\""
+  },
+  {
+    "lemma": "som",
+    "en": "who, which, that; as, like",
+    "note": ""
+  },
+  {
+    "lemma": "hvis",
+    "en": "if",
+    "note": ""
+  },
+  {
+    "lemma": "da",
+    "en": "when (past); then; since",
+    "note": "also adverb and particle"
+  },
+  {
+    "lemma": "fordi",
+    "en": "because",
+    "note": ""
+  },
+  {
+    "lemma": "mens",
+    "en": "while",
+    "note": ""
+  },
+  {
+    "lemma": "enn",
+    "en": "than",
+    "note": ""
+  },
+  {
+    "lemma": "selv om",
+    "en": "even though, although",
+    "note": ""
+  },
+  {
+    "lemma": "slik at",
+    "en": "so that",
+    "note": ""
+  },
+  {
+    "lemma": "å",
+    "en": "to (infinitive marker)",
+    "note": ""
+  },
+  {
+    "lemma": "ikke",
+    "en": "not",
+    "note": ""
+  },
+  {
+    "lemma": "også",
+    "en": "also, too",
+    "note": ""
+  },
+  {
+    "lemma": "bare",
+    "en": "only, just",
+    "note": ""
+  },
+  {
+    "lemma": "her",
+    "en": "here",
+    "note": ""
+  },
+  {
+    "lemma": "der",
+    "en": "there",
+    "note": ""
+  },
+  {
+    "lemma": "hit",
+    "en": "here (towards here)",
+    "note": ""
+  },
+  {
+    "lemma": "dit",
+    "en": "there (towards there)",
+    "note": ""
+  }
+]

@@ -1,0 +1,127 @@
+# A2 source list, continued. Same columns as a2-1.txt.
+
+## block 16: feelings and personality / relationships and celebrations / society, news and the world
+merkelig | adj | | merkelig,merkelige | strange, odd | | Jeg hørte en merkelig lyd i natt. | I heard a strange sound last night.
+tålmodig | adj | | tålmodig,tålmodige | patient | | Du må være tålmodig når du lærer et språk. | You have to be patient when you learn a language.
+modig | adj | | modig,modige | brave | | Det var modig av deg å si ifra. | It was brave of you to speak up.
+lat | adj | | lat,late | lazy | | I dag er jeg lat og blir i senga. | Today I'm lazy and staying in bed.
+heldig | adj | | heldig,heldige | lucky | | Vi var heldige med været på ferien. | We were lucky with the weather on holiday.
+forelsket | adj | | forelsket,forelskede | in love | | Hun er forelsket i en gutt i klassen. | She is in love with a boy in her class.
+hjelpsom | adj | | hjelpsomt,hjelpsomme | helpful | | Naboene våre er veldig hjelpsomme. | Our neighbours are very helpful.
+skilt | adj | | skilt,skilte | divorced | | Foreldrene mine er skilt. | My parents are divorced.
+voksen | adj | | voksent,voksne | adult, grown-up | | Barna våre er voksne nå. | Our children are grown up now.
+selskap | n | et | | party, company | | Vi skal i selskap hos naboen i kveld. | We are going to a party at the neighbour's tonight.
+kysse | v | | a | kiss | | Hun kysset ham og sa ha det. | She kissed him and said goodbye.
+bli kjent med | expr | | | get to know | | Jeg ble kjent med henne på norskkurset. | I got to know her on the Norwegian course.
+klem | n | en | klemmer,klemmen,klemmene | hug | | Hun ga meg en stor klem. | She gave me a big hug.
+besøk | n | et | 0 | visit; visitors | | Vi får besøk fra Polen i helgen. | We are having visitors from Poland at the weekend.
+krangle | v | | a | quarrel, argue | | Barna krangler om hvem som skal sitte foran. | The children argue about who gets to sit in front.
+oppføre seg | v |  | te | behave |  | Barna oppførte seg fint i bursdagen. | The children behaved nicely at the party.
+bestevenn | n | en | | best friend | | Bestevennen min heter Ali. | My best friend's name is Ali.
+tilgi | v | | tilgir,tilga,tilgitt | forgive | | Kan du tilgi meg? | Can you forgive me?
+omsorg | n | en | - | care | | Barn trenger omsorg og kjærlighet. | Children need care and love.
+samfunn | n | et | 0 | society, community | | Norge er et rikt samfunn. | Norway is a rich society.
+liv | n | et | 0 | life | | Livet i en liten by er rolig. | Life in a small town is quiet.
+verden | n | en | verdener,verden,verdenene | world | | Hun har reist rundt i hele verden. | She has travelled all over the world.
+stemme | v | | te | vote; be right | | Hvem skal du stemme på i valget? | Who are you going to vote for in the election?
+politikk | n | en | - | politics; policy | | Jeg er ikke så interessert i politikk. | I'm not that interested in politics.
+politiker | n | en | | politician | | Politikerne diskuterer skolen. | The politicians are discussing schools.
+stemme | n | en | | voice; vote | | Hun har en vakker stemme. | She has a beautiful voice.
+krig | n | en | | war | | Bestefar opplevde krigen som barn. | Grandad experienced the war as a child.
+fred | n | en | - | peace | | Alle mennesker ønsker fred. | All people want peace.
+øke | v | | te | increase, rise | | Prisene har økt mye i år. | Prices have risen a lot this year.
+forandre | v | | a | change (make different) | | Vi har forandret planene. | We have changed the plans.
+flyktning | n | en | | refugee | | Mange flyktninger kom til Norge i fjor. | Many refugees came to Norway last year.
+innvandrer | n | en | | immigrant | | Det bor mange innvandrere i Oslo. | Many immigrants live in Oslo.
+hjemland | n | et | 0 | home country | | Hun reiser til hjemlandet sitt hver sommer. | She travels to her home country every summer.
+innbygger | n | en | | inhabitant, resident | | Byen har omtrent hundre tusen innbyggere. | The town has about a hundred thousand inhabitants.
+konge | n | en | | king | | Kongen snakker til folket hvert nyttår. | The king speaks to the people every New Year.
+synke | v | | synker,sank,sunket | sink; fall, go down | | Temperaturen sank til null i natt. | The temperature fell to zero last night.
+dronning | n | en | | queen | | Dronningen besøkte skolen vår. | The queen visited our school.
+tradisjon | n | en | | tradition | | Det er en gammel tradisjon å bake til jul. | It is an old tradition to bake for Christmas.
+kultur | n | en | | culture | | Jeg vil lære mer om norsk kultur. | I want to learn more about Norwegian culture.
+religion | n | en | | religion | | De har forskjellig religion. | They have different religions.
+
+## block 17: relationships and celebrations / society, news and the world / opinions and discussion / useful everyday words
+enig | adj | | enig,enige | in agreement, agreed | | Jeg er enig med deg. | I agree with you.
+uenig | adj | | uenig,uenige | in disagreement | | Vi er uenige om mye, men vi er gode venner. | We disagree about a lot, but we are good friends.
+nær | adj |  | nært,nære,nærmere,nærmest | close, near |  | Vi er nære venner. | We are close friends.
+kjær | adj | | kjært,kjære | dear | | Kjære Anna, takk for brevet! | Dear Anna, thank you for the letter!
+internasjonal | adj | | internasjonalt,internasjonale | international | | Hun jobber i et internasjonalt firma. | She works in an international firm.
+utenlandsk | adj | | utenlandsk,utenlandske | foreign | | Han har en utenlandsk bil. | He has a foreign car.
+fattig | adj | | fattig,fattige | poor | | Familien var fattig da hun var liten. | The family was poor when she was little.
+stige | v | | stiger,steg,steget | rise, go up | | Prisen på strøm stiger om vinteren. | The price of electricity rises in winter.
+rik | adj | | rikt,rike | rich | | Han ble rik på å selge biler. | He got rich selling cars.
+million | n | en | | million | | Det bor over fem millioner mennesker i Norge. | Over five million people live in Norway.
+prosent | n | en | prosent,prosenten,prosentene | percent | | Prisene steg med fem prosent. | Prices rose by five percent.
+nasjonaldag | n | en | | national day | | På nasjonaldagen går barna i tog. | On the national day the children walk in a parade.
+vokse | v |  | te | grow |  | Barna vokser så fort! | The children are growing so fast!
+presis | adj | | presist,presise | precise; punctual; exactly (with times) | | Møtet begynner klokka åtte presis. | The meeting starts at eight o'clock sharp.
+frihet | n | en | - | freedom | | Frihet er viktig for alle. | Freedom is important for everyone.
+mening | n | en | | opinion; meaning | | Hva er din mening om saken? | What is your opinion on the matter?
+grunn | n | en | | reason | | Det er ingen grunn til å være redd. | There is no reason to be afraid.
+årsak | n | en | | cause, reason | | Hva var årsaken til ulykken? | What was the cause of the accident?
+fordel | n | en | | advantage | | En fordel med byen er at alt er nær. | One advantage of the city is that everything is close.
+ulempe | n | en | | disadvantage | | Ulempen er at det er dyrt. | The disadvantage is that it is expensive.
+forskjell | n | en | | difference | | Hva er forskjellen på de to ordene? | What is the difference between the two words?
+endre | v | | a | change, alter; (endre seg) change | | Prisene har endret seg mye i år. | Prices have changed a lot this year.
+mulighet | n | en | | possibility, opportunity, chance | | Jeg fikk muligheten til å studere i Norge. | I got the opportunity to study in Norway.
+foreslå | v | | foreslår,foreslo,foreslått | suggest, propose | | Jeg foreslår at vi tar en pause. | I suggest that we take a break.
+valg | n | et | 0 | choice; election | | Det var et vanskelig valg. | It was a difficult choice.
+forslag | n | et | 0 | suggestion, proposal | | Har du et bedre forslag? | Do you have a better suggestion?
+burde | v | | bør,burde,burdet | should, ought to | | Du bør gå til legen med den hosten. | You should see a doctor about that cough.
+løse | v | | te | solve | | Hun løste oppgaven på fem minutter. | She solved the task in five minutes.
+løsning | n | en | | solution | | Vi må finne en løsning på problemet. | We must find a solution to the problem.
+plan | n | en | | plan | | Har du noen planer for helgen? | Do you have any plans for the weekend?
+eksempel | n | et | eksempler,eksempelet,eksemplene | example | | Kan du gi meg et eksempel? | Can you give me an example?
+tvile | v | | te | doubt | | Jeg tviler på at han kommer i tide. | I doubt that he'll come on time.
+sak | n | en | | matter, issue, case | | Det er en viktig sak for meg. | It's an important matter for me.
+påvirke | v | | a | influence, affect | | Været påvirker humøret mitt. | The weather affects my mood.
+tvil | n | en | - | doubt | | Det er ingen tvil om at hun er flink. | There is no doubt that she is clever.
+fylle | v | | fyller,fylte,fylt | fill | | Fyll glasset med vann. | Fill the glass with water.
+utfordring | n | en | | challenge | | Det er en utfordring å lære et nytt språk. | It's a challenge to learn a new language.
+legge merke til | expr | | | notice | | La du merke til at hun hadde klippet håret? | Did you notice that she had had her hair cut?
+skikkelig | adv | | | really, properly | | Jeg er skikkelig sliten i dag. | I'm really tired today.
+planlegge | v | | planlegger,planla,planlagt | plan | | Vi planlegger en tur til Lofoten. | We are planning a trip to Lofoten.
+
+## block 18: useful everyday words
+liste | n | en | | list | | Jeg skriver en liste før jeg handler. | I write a list before I go shopping.
+unngå | v | | unngår,unngikk,unngått | avoid | | Jeg prøver å unngå sukker. | I try to avoid sugar.
+det er synd | expr | | | it's a pity, what a shame | | Det er synd at du ikke kan komme. | It's a pity you can't come.
+oppleve | v | | de | experience | | Vi opplevde mye spennende på turen. | We experienced a lot of exciting things on the trip.
+bakgrunn | n | en | | background | | Elevene har forskjellig bakgrunn. | The pupils have different backgrounds.
+ennå | adv | | | yet; still | | Er du ikke ferdig ennå? | Aren't you finished yet?
+beskrive | v | | beskriver,beskrev,beskrevet | describe | | Kan du beskrive mannen du så? | Can you describe the man you saw?
+til tross for | expr | | | despite, in spite of | | Vi gikk tur til tross for regnet. | We went for a walk despite the rain.
+dø | v | | dør,døde,dødd | die | | Bestefaren hans døde i fjor. | His grandfather died last year.
+sjanse | n | en | | chance | | Gi meg en sjanse til! | Give me one more chance!
+love | v | | a | promise | | Jeg lover å ringe deg i kveld. | I promise to call you tonight.
+fortsatt | adv | | | still | | Bor du fortsatt i Bergen? | Do you still live in Bergen?
+så klart | expr | | | of course | | Så klart kan du låne bilen. | Of course you can borrow the car.
+opplevelse | n | en | | experience | | Konserten var en stor opplevelse. | The concert was a great experience.
+forsvinne | v | | forsvinner,forsvant,forsvunnet | disappear | | Katten forsvant i tre dager. | The cat disappeared for three days.
+forrige | det | | | last, previous | | Forrige uke var jeg syk. | Last week I was ill.
+sjekke | v | | a | check | | Jeg må sjekke e-posten min. | I need to check my email.
+lyd | n | en | | sound | | Jeg hørte en rar lyd fra bilen. | I heard a strange sound from the car.
+ikke noe problem | expr | | | no problem | | Kan du hjelpe meg? Ja, ikke noe problem. | Can you help me? Yes, no problem.
+borte | adv | | | away, gone | | Nøklene mine er borte! | My keys are gone!
+overraske | v | | a | surprise | | Vi vil overraske mamma på bursdagen hennes. | We want to surprise mum on her birthday.
+stund | n | en | | while | | Kan du vente en liten stund? | Can you wait a little while?
+oppdage | v | | a | discover, notice | | Jeg oppdaget at jeg hadde glemt lommeboka. | I discovered that I had forgotten my wallet.
+på tide | expr | | | about time, time to | | Det er på tide å dra hjem. | It's time to go home.
+lete | v | | leter,lette,lett | look for, search | | Jeg leter etter nøklene mine. | I'm looking for my keys.
+stykke | n | et | | piece | | Vil du ha et stykke kake? | Would you like a piece of cake?
+heldigvis | adv | | | luckily, fortunately | | Heldigvis hadde jeg paraply. | Luckily I had an umbrella.
+nyttig | adj | | nyttig,nyttige | useful | | Takk, det var nyttig informasjon! | Thanks, that was useful information!
+drømme | v | | te | dream | | Jeg drømte om deg i natt. | I dreamt about you last night.
+i hvert fall | expr | | | at least; in any case | | Jeg kommer i hvert fall på fredag. | I'm coming on Friday at least.
+forsiktig | adj | | forsiktig,forsiktige | careful | | Vær forsiktig, det er glatt! | Be careful, it's slippery!
+brenne | v | | brenner,brant,brent | burn | | Huset brant ned i natt. | The house burned down last night.
+drøm | n | en | drømmer,drømmen,drømmene | dream | | Det er en drøm å bo ved sjøen. | It's a dream to live by the sea.
+ekte | adj |  | ekte,ekte | real, genuine |  | Disse blomstene er ikke ekte. | These flowers are not real.
+hoppe | v | | a | jump | | Barna hopper i vannet. | The children jump into the water.
+forresten | adv | | | by the way | | Forresten, har du sett Ola i dag? | By the way, have you seen Ola today?
+sånn passe | expr | | | so-so, all right | | Hvordan var filmen? Sånn passe. | How was the film? So-so.
+håp | n | et | - | hope | | Vi har fortsatt håp. | We still have hope.
+nydelig | adj | | nydelig,nydelige | lovely, beautiful | | For et nydelig vær i dag! | What lovely weather today!
+skremme | v | | te | frighten, scare | | Du skremte meg! | You scared me!

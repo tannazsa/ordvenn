@@ -1,0 +1,644 @@
+# A1 source list. One entry per line, in study order.
+# Columns: lemma | pos | gender | forms | en | sense
+# pos: n v adj adv prep conj pron det interj num expr
+# gender (nouns): en | ei (= "ei/en") | et | - (plural-only noun, no article)
+# forms: empty = regular rules in build.mjs; codes: nouns "0" (zero plural), "-" (no plural);
+#        verbs "a" (-et), "te" (-te/-t), "de" (-de/-d), "dde" (-dde/-dd);
+#        or explicit comma list (nouns: indefPl,defSg,defPl; verbs: present,past,perfect without "har";
+#        adjectives: neuter,plural[,comparative,superlative]); "-" inside a list = form does not exist.
+
+## hello and me
+være | v | | er,var,vært | be
+mann | n | en | menn,mannen,mennene | man; husband
+norsk | adj | | norsk,norske | Norwegian
+ha det | expr | | | bye, goodbye
+hei | interj | | | hi, hello
+hete | v | | heter,het,hett | be called
+kvinne | n | en | | woman
+engelsk | adj | | engelsk,engelske | English
+god morgen | expr | | | good morning
+bo | v | | dde | live (reside)
+takk | interj | | | thanks, thank you
+land | n | et | 0 | country
+hyggelig | adj | | hyggelig,hyggelige | nice, pleasant
+komme | v | | kommer,kom,kommet | come
+hva heter du | expr | | | what is your name?
+språk | n | et | 0 | language
+god | adj | | godt,gode,bedre,best | good
+snakke | v | | a | speak, talk
+ja | interj | | | yes
+hyggelig å hilse på deg | expr | | | nice to meet you
+person | n | en | | person
+forstå | v | | forstår,forsto,forstått | understand
+bra | adj | | bra,bra | good, fine
+nei | interj | | | no
+ha | v | | har,hadde,hatt | have
+navn | n | et | 0 | name
+ny | adj | | nytt,nye | new
+hvor kommer du fra | expr | | | where are you from?
+si | v | | sier,sa,sagt | say
+by | n | en | | town, city
+gammel | adj | | gammelt,gamle,eldre,eldst | old
+unnskyld | interj | | | excuse me, sorry
+spørre | v | | spør,spurte,spurt | ask
+hvordan går det | expr | | | how are you? how is it going?
+venn | n | en | | friend
+venninne | n | ei | | (female) friend
+ung | adj | | ungt,unge,yngre,yngst | young
+svare | v | | te | answer, reply
+hallo | interj | | | hello (also on the phone)
+det går bra | expr | | | I'm fine, it's going well
+ord | n | et | 0 | word
+fin | adj | | fint,fine | nice, fine
+lære | v | | te | learn; teach
+
+## family
+familie | n | en | | family
+mor | n | ei | mødre,mora,mødrene | mother
+far | n | en | fedre,faren,fedrene | father
+elske | v | | a | love
+foreldre | n | - | foreldre,-,foreldrene | parents
+barn | n | et | barn,barnet,barna | child
+sønn | n | en | | son
+datter | n | ei | døtre,dattera,døtrene | daughter
+bror | n | en | brødre,broren,brødrene | brother
+gift | adj | | gift,gifte | married
+alene | adv | | | alone
+være glad i | expr | | | love, be fond of
+søster | n | ei | søstre,søstera,søstrene | sister
+kjenne | v | | te | know (a person or place)
+søsken | n | - | søsken,-,søsknene | brothers and sisters, siblings
+bestemor | n | ei | bestemødre,bestemora,bestemødrene | grandmother
+bestefar | n | en | bestefedre,bestefaren,bestefedrene | grandfather
+kone | n | ei | | wife
+gutt | n | en | | boy
+jente | n | ei | | girl
+treffe | v | | treffer,traff,truffet | meet; hit
+barnehage | n | en | | kindergarten, nursery school
+baby | n | en | babyer,babyen,babyene | baby
+onkel | n | en | onkler,onkelen,onklene | uncle
+tante | n | ei | | aunt
+kjæreste | n | en | | boyfriend, girlfriend
+mamma | n | en | mammaer,mammaen,mammaene | mum, mom
+besøke | v | | te | visit
+pappa | n | en | pappaer,pappaen,pappaene | dad
+hund | n | en | | dog
+glad | adj | | glad,glade | happy, glad
+sammen | adv | | | together
+gratulerer med dagen | expr | | | happy birthday
+katt | n | en | | cat
+hest | n | en | | horse
+dyr | n | et | 0 | animal
+år | n | et | 0 | year
+bursdag | n | en | | birthday
+møte | v | | te | meet
+gave | n | en | | present, gift
+jul | n | en | | Christmas
+fest | n | en | | party
+alder | n | en | aldre,alderen,aldrene | age
+
+## home
+hus | n | et | 0 | house
+leilighet | n | en | | flat, apartment
+sove | v | | sover,sov,sovet | sleep
+varm | adj | | varmt,varme | warm, hot
+rom | n | et | rom,rommet,rommene | room
+kjøkken | n | et | kjøkken,kjøkkenet,kjøkkenene | kitchen
+bad | n | et | 0 | bathroom; bath
+stue | n | ei | | living room
+våkne | v | | a | wake up
+soverom | n | et | soverom,soverommet,soverommene | bedroom
+stå opp | expr | | | get up
+kald | adj | | kaldt,kalde | cold
+inne | adv | | | inside, indoors
+toalett | n | et | | toilet
+dør | n | ei | | door
+vindu | n | et | | window
+leie | v | | de | rent
+gulv | n | et | 0 | floor
+tak | n | et | 0 | roof; ceiling
+ren | adj | | rent,rene | clean
+bord | n | et | 0 | table
+stol | n | en | | chair
+seng | n | ei | | bed
+flytte | v | | a | move (house)
+sofa | n | en | | sofa
+lampe | n | en | | lamp
+lys | n | et | 0 | light; candle
+skitten | adj | | skittent,skitne | dirty
+skap | n | et | 0 | cupboard, wardrobe
+hylle | n | ei | | shelf
+kjøleskap | n | et | 0 | fridge
+vaske | v | | a | wash
+speil | n | et | 0 | mirror
+nøkkel | n | en | nøkler,nøkkelen,nøklene | key
+hage | n | en | | garden
+legge seg | v |  | legger,la,lagt | go to bed, lie down
+lys | adj | | lyst,lyse | light, bright
+ute | adv | | | outside, outdoors
+trapp | n | ei | | stairs, staircase
+rydde | v | | a | tidy
+etasje | n | en | | floor, storey
+adresse | n | en | | address
+nabo | n | en | | neighbour
+teppe | n | et | | rug, carpet; blanket
+mørk | adj | | mørkt,mørke | dark
+dusje | v | | a | have a shower
+skrivebord | n | et | 0 | desk
+dusj | n | en | | shower
+såpe | n | en | | soap
+håndkle | n | et | håndklær,håndkleet,håndklærne | towel
+
+## food and drink
+mat | n | en | - | food
+frokost | n | en | | breakfast
+brød | n | et | 0 | bread
+ost | n | en | | cheese
+sulten | adj | | sultent,sultne | hungry
+lunsj | n | en | | lunch
+middag | n | en | | dinner
+spise | v | | te | eat
+melk | n | ei | - | milk
+egg | n | et | 0 | egg
+smør | n | et | - | butter
+kjøtt | n | et | - | meat
+appelsin | n | en | | orange
+tomat | n | en | | tomato
+tørst | adj | | tørst,tørste | thirsty
+lage mat | expr | | | cook, make food
+fisk | n | en | | fish
+kylling | n | en | | chicken
+pølse | n | ei | | sausage
+potet | n | en | | potato
+løk | n | en | | onion
+drikke | v | | drikker,drakk,drukket | drink
+gulrot | n | ei | gulrøtter,gulrota,gulrøttene | carrot
+agurk | n | en | | cucumber
+mett | adj | | mett,mette | full (after eating)
+grønnsak | n | en | | vegetable
+frukt | n | en | | fruit
+eple | n | et | | apple
+banan | n | en | | banana
+skål | interj | | | cheers
+suppe | n | ei | | soup
+ris | n | en | - | rice
+kake | n | ei | | cake
+is | n | en | | ice cream; ice
+søt | adj | | søtt,søte | sweet; cute
+pizza | n | en | | pizza
+pasta | n | en | - | pasta
+koke | v | | te | boil; cook
+sukker | n | et | - | sugar
+salt | n | et | - | salt
+vann | n | et | - | water
+kaffe | n | en | - | coffee
+brus | n | en | - | fizzy drink, soda
+yoghurt | n | en | | yoghurt
+sur | adj | | surt,sure | sour; grumpy
+takk for maten | expr | | | thanks for the meal
+skive | n | ei | | slice
+flaske | n | ei | | bottle
+te | n | en | -,teen,- | tea
+glass | n | et | 0 | glass
+kopp | n | en | | cup
+smake | v | | te | taste
+tallerken | n | en | | plate
+kniv | n | en | | knife
+deilig | adj | | deilig,deilige | delicious, lovely
+gaffel | n | en | gafler,gaffelen,gaflene | fork
+sjokolade | n | en | | chocolate
+øl | n | et | 0 | beer
+vin | n | en | | wine
+
+## time and days
+dag | n | en | | day
+i dag | expr | | | today
+nå | adv | | | now
+uke | n | ei | | week
+i morgen | expr | | | tomorrow
+mandag | n | en | | Monday
+tirsdag | n | en | | Tuesday
+halv | adj | | halvt,halve | half
+i går | expr | | | yesterday
+snart | adv | | | soon
+onsdag | n | en | | Wednesday
+torsdag | n | en | | Thursday
+i helgen | expr | | | at the weekend
+fredag | n | en | | Friday
+alltid | adv | | | always
+hva er klokka | expr | | | what time is it?
+lørdag | n | en | | Saturday
+søndag | n | en | | Sunday
+kvart over | expr | | | quarter past
+helg | n | en | | weekend
+aldri | adv | | | never
+om morgenen | expr | | | in the morning
+måned | n | en | | month
+tidlig | adj | | tidlig,tidlige | early
+time | n | en | | hour; appointment, lesson
+i kveld | expr | | | this evening, tonight
+ofte | adv | | | often
+minutt | n | et | | minute
+om kvelden | expr | | | in the evening
+kvarter | n | et | 0 | quarter of an hour
+klokke | n | ei | | clock, watch
+i natt | expr | | | tonight; last night
+først | adv | | | first, at first
+morgen | n | en | | morning
+formiddag | n | en | | (late) morning
+i morges | expr | | | this morning (earlier today)
+ettermiddag | n | en | | afternoon
+etterpå | adv | | | afterwards
+noen ganger | expr | | | sometimes
+sen | adj | | sent,sene | late
+kveld | n | en | | evening
+natt | n | ei | netter,natta,nettene | night
+av og til | expr | | | now and then
+gang | n | en | | time, occasion
+lenge | adv | | | (for) a long time
+hver dag | expr | | | every day
+tid | n | en | | time
+
+## months, seasons, weather
+januar | n | - | -,-,- | January
+februar | n | - | -,-,- | February
+mars | n | - | -,-,- | March
+april | n | - | -,-,- | April
+pen | adj | | pent,pene | pretty, nice
+mai | n | - | -,-,- | May
+juni | n | - | -,-,- | June
+i år | expr | | | this year
+regne | v | | a | rain | rain
+juli | n | - | -,-,- | July
+august | n | - | -,-,- | August
+september | n | - | -,-,- | September
+oktober | n | - | -,-,- | October
+november | n | - | -,-,- | November
+desember | n | - | -,-,- | December
+dårlig | adj | | dårlig,dårlige,verre,verst | bad; poorly
+vår | n | en | | spring | season
+sommer | n | en | somrer,sommeren,somrene | summer
+høst | n | en | | autumn
+vinter | n | en | vintrer,vinteren,vintrene | winter
+vær | n | et | - | weather
+i fjor | expr | | | last year
+snø | v | | dde | snow
+sol | n | ei | | sun
+regn | n | et | - | rain
+stille | adj | | stille,stille | quiet, calm
+snø | n | en | - | snow
+vind | n | en | | wind
+fugl | n | en | | bird
+blomst | n | en | | flower
+tre | n | et | trær,treet,trærne | tree | tree
+sky | n | en | | cloud
+grad | n | en | | degree
+
+## body and health
+kropp | n | en | | body
+hvile | v | | te | rest
+hode | n | et | | head
+øye | n | et | øyne,øyet,øynene | eye
+syk | adj | | sykt,syke | ill, sick
+øre | n | et | | ear
+gråte | v | | gråter,gråt,grått | cry
+nese | n | ei | | nose
+munn | n | en | | mouth
+tann | n | ei | tenner,tanna,tennene | tooth
+ha vondt i | expr | | | have a pain in, hurt
+hjelpe | v | | hjelper,hjalp,hjulpet | help
+hår | n | et | 0 | hair
+hals | n | en | | throat; neck
+ligge | v | | ligger,lå,ligget | lie (be lying)
+arm | n | en | | arm
+frisk | adj | | friskt,friske | healthy, well
+hånd | n | ei | hender,hånda,hendene | hand
+finger | n | en | fingrer,fingeren,fingrene | finger
+sitte | v | | sitter,satt,sittet | sit
+bein | n | et | 0 | leg; bone
+fot | n | en | føtter,foten,føttene | foot
+mage | n | en | | stomach, tummy
+stå | v | | står,sto,stått | stand
+rygg | n | en | | back
+hjerte | n | et | | heart
+trøtt | adj | | trøtt,trøtte | tired
+ansikt | n | et | | face
+gå | v | | går,gikk,gått | go; walk
+kne | n | et | knær,kneet,knærne | knee
+lege | n | en | | doctor
+føle seg | v |  | te | feel (well, ill, tired)
+løpe | v | | løper,løp,løpt | run
+sykehus | n | et | 0 | hospital
+apotek | n | et | apotek,apoteket,apotekene | pharmacy, chemist's
+tannlege | n | en | | dentist
+sykepleier | n | en | | nurse
+se | v | | ser,så,sett | see
+medisin | n | en | | medicine
+vond | adj | | vondt,vonde | painful, sore; bad
+hjelp | n | en | - | help
+menneske | n | et | | human being, person
+høre | v | | te | hear
+folk | n | et | 0 | people
+
+## town and transport
+gate | n | ei | | street
+vei | n | en | | road; way
+kjøre | v | | te | drive; go (by car or bus)
+butikk | n | en | | shop
+til høyre | expr | | | to the right, on the right
+buss | n | en | | bus
+tog | n | et | 0 | train
+reise | v | | te | travel
+bank | n | en | | bank
+lang | adj | | langt,lange,lengre,lengst | long
+park | n | en | | park
+bil | n | en | | car
+stoppe | v | | a | stop
+restaurant | n | en | | restaurant
+til venstre | expr | | | to the left, on the left
+kafé | n | en | kafeer,kafeen,kafeene | café
+sykkel | n | en | sykler,sykkelen,syklene | bicycle
+sykle | v | | a | cycle
+sjåfør | n | en | | driver
+hotell | n | et | | hotel
+langt | adv | | | far
+stasjon | n | en | | station
+vente | v | | a | wait
+fly | n | et | 0 | plane
+båt | n | en | | boat
+rett fram | expr | | | straight ahead
+billett | n | en | | ticket
+dra | v | | drar,dro,dratt | go, leave
+plass | n | en | | place; room, space; square
+sted | n | et | steder,stedet,stedene | place
+kort | adj | | kort,korte | short
+tur | n | en | | trip; walk
+ta | v | | tar,tok,tatt | take
+politi | n | et | - | police
+kart | n | et | 0 | map
+gå tur | expr | | | go for a walk
+skole | n | en | | school
+finne | v | | finner,fant,funnet | find
+bibliotek | n | et | | library
+kino | n | en | | cinema
+
+## shopping, clothes, colours
+penger | n | - | penger,-,pengene | money
+billig | adj | | billig,billige | cheap
+kjøpe | v | | te | buy
+pris | n | en | | price
+dyr | adj | | dyrt,dyre | expensive
+selge | v | | selger,solgte,solgt | sell
+krone | n | ei | | krone (Norwegian money)
+vanlig | adj | | vanlig,vanlige | usual, ordinary, common
+klær | n | - | klær,-,klærne | clothes
+betale | v | | te | pay
+hvor mye koster det | expr | | | how much does it cost?
+rød | adj | | rødt,røde | red
+genser | n | en | | sweater, jumper
+bukse | n | ei | | trousers
+blå | adj | | blått,blå | blue
+koste | v | | a | cost
+skjorte | n | ei | | shirt
+grønn | adj | | grønt,grønne | green
+bestille | v | | te | order, book
+kjole | n | en | | dress
+gul | adj | | gult,gule | yellow
+jakke | n | ei | | jacket
+låne | v | | te | borrow; lend
+hvit | adj | | hvitt,hvite | white
+sko | n | en | sko,skoen,skoene | shoe
+handle | v | | a | shop, do the shopping
+svart | adj | | svart,svarte | black
+sokk | n | en | | sock
+lue | n | ei | | (knitted) hat
+brun | adj | | brunt,brune | brown
+prøve | v | | de | try; try on
+vær så god | expr | | | here you are; please (help yourself)
+veske | n | ei | | bag, handbag
+grå | adj | | grått,grå | grey
+pose | n | en | | (plastic or paper) bag
+åpne | v | | a | open
+rosa | adj | | rosa,rosa | pink
+farge | n | en | | colour
+lukke | v | | a | close, shut
+åpen | adj | | åpent,åpne | open
+kort | n | et | 0 | card | card
+
+## work and school
+jobb | n | en | | job
+jobbe | v | | a | work
+ferdig | adj | | ferdig,ferdige | finished, done
+arbeid | n | et | - | work
+kontor | n | et | | office
+lese | v | | te | read
+sjef | n | en | | boss
+lett | adj | | lett,lette | easy; light
+kollega | n | en | kolleger,kollegaen,kollegene | colleague
+skrive | v | | skriver,skrev,skrevet | write
+lærer | n | en | | teacher
+elev | n | en | | pupil
+vanskelig | adj | | vanskelig,vanskelige | difficult
+studere | v | | te | study
+student | n | en | | student
+klasse | n | en | | class
+begynne | v | | te | begin, start
+bok | n | ei | bøker,boka,bøkene | book
+viktig | adj | | viktig,viktige | important
+penn | n | en | | pen
+slutte | v | | a | stop, finish; quit
+papir | n | et | | paper
+lekse | n | ei | | homework
+travel | adj | | travelt,travle | busy
+kurs | n | et | 0 | course
+telle | v | | teller,talte,talt | count
+spørsmål | n | et | 0 | question
+opptatt | adj | | opptatt,opptatte | busy; taken, occupied
+svar | n | et | 0 | answer
+øve | v | | de | practise
+pause | n | en | | break
+radio | n | en | | radio
+starte | v | | a | start
+fri | adj | | fritt,frie | free; off (work)
+datamaskin | n | en | | computer
+internett | n | et | - | internet
+tegne | v | | a | draw
+telefon | n | en | | telephone
+feil | adj | | feil,feil | wrong
+mobil | n | en | | mobile phone
+regne | v | | a | calculate, do sums | calculate
+melding | n | en | | message, text message
+møte | n | et | | meeting
+riktig | adj | | riktig,riktige | right, correct
+feil | n | en | feil,feilen,feilene | mistake, error
+sende | v | | te | send
+brev | n | et | 0 | letter
+
+## free time
+fritid | n | en | - | free time, leisure
+synge | v | | synger,sang,sunget | sing
+kose seg | v |  | a | enjoy oneself, have a nice time
+koselig | adj | | koselig,koselige | cosy, nice
+hobby | n | en | hobbyer,hobbyen,hobbyene | hobby
+film | n | en | | film, movie
+danse | v | | a | dance
+musikk | n | en | - | music
+gå på ski | expr | | | go skiing
+morsom | adj | | morsomt,morsomme | fun, funny
+lytte | v | | a | listen
+sang | n | en | | song
+fotball | n | en | | football
+bade | v | | a | bathe, go swimming
+ski | n | en | ski,skien,skiene | ski
+på ferie | expr | | | on holiday
+kjedelig | adj | | kjedelig,kjedelige | boring
+bilde | n | et | | picture, photo
+spille | v | | te | play (a game, an instrument)
+avis | n | ei | | newspaper
+se på | expr | | | look at; watch
+gøy | adj | | gøy,gøye | fun
+spill | n | et | 0 | game
+leke | v | | te | play (children)
+fjell | n | et | 0 | mountain
+skog | n | en | | forest, woods
+trene | v | | te | train, work out
+ha lyst til | expr | | | want to, feel like (doing)
+interessant | adj | | interessant,interessante | interesting
+sjø | n | en | | sea; lake
+svømme | v | | te | swim
+strand | n | ei | strender,stranda,strendene | beach
+ferie | n | en | | holiday, vacation
+ha lyst på | expr | | | want, feel like (having)
+spennende | adj | | spennende,spennende | exciting
+like | v | | te | like
+konsert | n | en | | concert
+
+## numbers and amounts
+null | num | | | zero
+hel | adj | | helt,hele | whole
+veldig | adv | | | very
+to | num | | | two
+full | adj | | fullt,fulle | full
+tre | num | | | three
+få | det | | | few | few
+ganske | adv | | | quite, rather
+fire | num | | | four
+tom | adj | | tomt,tomme | empty
+fem | num | | | five
+høy | adj | | høyt,høye | high; tall; loud
+seks | num | | | six
+nesten | adv | | | almost
+sju | num | | | seven
+lav | adj | | lavt,lave | low
+åtte | num | | | eight
+igjen | adv | | | again
+tung | adj | | tungt,tunge,tyngre,tyngst | heavy
+myk | adj | | mykt,myke | soft
+hard | adj | | hardt,harde | hard
+ni | num | | | nine
+ti | num | | | ten
+neste | det | | | next
+siste | det | | | last
+rask | adj | | raskt,raske | fast, quick
+tilbake | adv | | | back
+elleve | num | | | eleven
+tolv | num | | | twelve
+stor | adj | | stort,store,større,størst | big, large
+fort | adv | | | fast, quickly
+femten | num | | | fifteen
+liten | adj | | lite,små,mindre,minst | small, little
+tjue | num | | | twenty
+helt | adv | | | completely, quite
+tretti | num | | | thirty
+enkel | adj | | enkelt,enkle | simple, easy
+femti | num | | | fifty
+mulig | adj | | mulig,mulige | possible
+hundre | num | | | hundred
+egen | det | | | own
+allerede | adv | | | already
+tusen | num | | | thousand
+klar | adj | | klart,klare | ready; clear
+første | num | | | first
+sakte | adv | | | slowly
+sikker | adj | | sikkert,sikre | sure, certain; safe
+tredje | num | | | third
+
+## feelings and thinking
+smile | v | | te | smile
+le | v | | ler,lo,ledd | laugh
+trist | adj | | trist,triste | sad
+tenke | v | | te | think
+kanskje | adv | | | maybe, perhaps
+tro | v | | dde | believe, think
+synes | v | | synes,syntes,syntes | think (have an opinion)
+redd | adj | | redd,redde | afraid, scared
+mene | v | | te | mean; think
+vite | v | | vet,visste,visst | know (a fact)
+være lei seg | expr | | | be sad, be sorry
+kunne | v | | kan,kunne,kunnet | can, be able to
+sint | adj | | sint,sinte | angry
+skulle | v | | skal,skulle,skullet | shall, will, be going to
+gjerne | adv | | | gladly, with pleasure
+ville | v | | vil,ville,villet | want to, will
+måtte | v | | må,måtte,måttet | must, have to
+få | v | | får,fikk,fått | get, receive; be allowed to | get
+lykkelig | adj | | lykkelig,lykkelige | happy
+ønske | v | | a | wish, want
+håpe | v | | a | hope
+trenge | v | | te | need
+snill | adj | | snilt,snille | kind
+dessverre | adv | | | unfortunately
+glemme | v | | te | forget
+huske | v | | a | remember
+skje | v | | dde | happen
+stygg | adj | | stygt,stygge | ugly
+hente | v | | a | fetch, pick up
+kaste | v | | a | throw; throw away
+vinne | v | | vinner,vant,vunnet | win
+selvfølgelig | adv | | | of course
+miste | v | | a | lose
+sterk | adj | | sterkt,sterke | strong
+ikke sant | expr | | | right? isn't it?
+bli | v | | blir,ble,blitt | become, get; stay
+gjøre | v | | gjør,gjorde,gjort | do, make
+lage | v | | a | make
+flink | adj | | flinkt,flinke | clever, good (at something)
+gi | v | | gir,ga,gitt | give
+legge | v | | legger,la,lagt | put, lay
+derfor | adv | | | therefore, that is why
+sette | v | | setter,satte,satt | put, place
+dum | adj | | dumt,dumme | stupid, silly
+bruke | v | | te | use
+vise | v | | te | show
+
+## everyday words
+ting | n | en | ting,tingen,tingene | thing
+vær så snill | expr | | | please
+ut | adv | | | out
+ringe | v | | te | call, phone; ring
+problem | n | et | | problem
+tusen takk | expr | | | thank you very much
+inn | adv | | | in
+idé | n | en | ideer,ideen,ideene | idea
+ingen årsak | expr | | | you're welcome, don't mention it
+fortelle | v | | forteller,fortalte,fortalt | tell
+opp | adv | | | up
+historie | n | en | | story; history
+god natt | expr | | | good night
+velkommen | adj | | velkomment,velkomne | welcome
+snakkes | interj | | | see you, talk to you later
+del | n | en | | part
+ha det bra | expr | | | goodbye, take care
+ned | adv | | | down
+nede | adv | | | down, downstairs
+oppe | adv | | | up, upstairs
+holde | v | | holder,holdt,holdt | hold
+side | n | en | | side; page
+for eksempel | expr | | | for example
+hjem | adv | | | home (to home)
+nummer | n | et | numre,nummeret,numrene | number
+kjenne igjen | expr | | | recognise
+leve | v | | de | live, be alive
+hjemme | adv | | | at home
+pakke | n | en | | parcel, package
+sove godt | expr | | | sleep well

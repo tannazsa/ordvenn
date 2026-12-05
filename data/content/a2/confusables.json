@@ -1,0 +1,21 @@
+[
+  { "ids": ["a2-0022", "a2-0023"], "note": "nettopp / akkurat: both mean 'just (a moment ago)'" },
+  { "ids": ["a2-0011", "a2-0008"], "note": "ha tid / ha god tid: 'have time' vs 'have plenty of time' fit the same slots" },
+  { "ids": ["a2-0658", "a2-0657"], "note": "årsak / grunn: both mean 'reason' ('årsaken/grunnen til at ...')" },
+  { "ids": ["a2-0548", "a2-0549", "a2-0557"], "note": "bekymret / nervøs / bekymre seg: 'worried' and 'nervous' overlap; 'bekymret' is also the past of 'bekymre seg'" },
+  { "ids": ["a2-0294", "a2-0295"], "note": "eksamen / prøve: both are tests at school or on a course" },
+  { "ids": ["a2-0370", "a2-0361"], "note": "passasjer / turist: travellers on a bus, train or ferry" },
+  { "ids": ["a2-0134", "a2-0132"], "note": "salg / tilbud: 'sale' and 'special offer' in shop contexts" },
+  { "ids": ["a2-0094", "a2-0097"], "note": "bær / jordbær: strawberries are berries" },
+  { "ids": ["a2-0447", "a2-0444"], "note": "piano / instrument: a piano is an instrument" },
+  { "ids": ["a2-0021", "a2-0037"], "note": "endelig / til slutt: both mean 'finally'" },
+  { "ids": ["a2-0034", "a2-0039"], "note": "etter hvert / senere: both mean 'later on'" },
+  { "ids": ["a2-0670", "a2-0669"], "note": "plan / løsning: 'Nå har vi en plan/løsning' both fit" },
+  { "ids": ["a2-0564", "a2-0565"], "note": "vennlig / høflig: friendly and polite overlap for people" },
+  { "ids": ["a2-0260", "a2-0250"], "note": "leder / arbeidsgiver: the boss at work" },
+  { "ids": ["a2-0049", "a2-0044"], "note": "hybel / bolig: a bedsit is a kind of home" },
+  { "ids": ["a2-0170", "a2-0177"], "note": "kjekk / vakker: both mean 'good-looking'" },
+  { "ids": ["a2-0394", "a2-0392"], "note": "likevel / uansett: both mean 'anyway'" },
+  { "ids": ["a2-0686", "a2-0692"], "note": "ennå / fortsatt: both mean 'still'" },
+  { "ids": ["a2-0221", "a2-0226"], "note": "sliten / svak: 'tired' and 'weak' after illness" }
+]
