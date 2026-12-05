@@ -3,6 +3,7 @@ import { buildExportFile, exportFileName, parseImportFile } from '../core/io';
 import { NEW_PER_DAY, REVIEW_CAP, SETTING_KEYS } from '../core/settings';
 import { useApp } from '../core/store';
 import { Link } from '../router';
+import { GradingHelp } from '../ui/GradingHelp';
 
 export function SettingsScreen() {
   const { settings, events, setSetting, importEvents } = useApp();
@@ -95,6 +96,13 @@ export function SettingsScreen() {
             ))}
           </div>
         </div>
+      </section>
+
+      <section className="panel">
+        <details>
+          <summary className="tap"><h2 className="inline-h2">How grading works</h2></summary>
+          <GradingHelp />
+        </details>
       </section>
 
       <section className="panel">

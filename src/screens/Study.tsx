@@ -1,18 +1,23 @@
 import { useState } from 'react';
 import type { Direction, ReviewRating, Word } from '../data-types';
 import { displayLemma } from '../core/placement';
-import { nextCard } from '../core/scheduler';
+import { formatDueIn } from '../core/interval';
+import { previewDue, reviewTimestamp } from '../core/replay';
+import { activeRevealAt, type Reveal } from '../core/reveal';
+import { GRADING_PROMPT_UNTIL, gradedCardCount, nextCard } from '../core/scheduler';
 import { useApp } from '../core/store';
 import { Link } from '../router';
 import { FormsList } from '../ui/FormsList';
+import { GRADE_LABELS, GRADING_PROMPT, GradingHelp } from '../ui/GradingHelp';
 import { ReportLink } from '../ui/ReportLink';
 import { speak, useNorwegianVoice } from '../ui/speech';
 
-const GRADES: { rating: ReviewRating; label: string; className: string }[] = [
-  { rating: 1, label: 'Again', className: 'grade again' },
-  { rating: 2, label: 'Hard', className: 'grade hard' },
-  { rating: 3, label: 'Good', className: 'grade good' },
-  { rating: 4, label: 'Easy', className: 'grade easy' },
+// FSRS ratings are unchanged (1 Again, 2 Hard, 3 Good, 4 Easy); only the labels are plain words.
+const GRADES: { rating: ReviewRating; className: string }[] = [
+  { rating: 1, className: 'grade again' },
+  { rating: 2, className: 'grade hard' },
+  { rating: 3, className: 'grade good' },
+  { rating: 4, className: 'grade easy' },
 ];
 
 function SpeakButton({ text }: { text: string }) {
@@ -72,14 +77,52 @@ function CardBack({ word }: { word: Word }) {
   );
 }
 
+function GradeButtons(props: {
+  /** The captured reveal time: previews and the recorded review both use it. */
+  at: number;
+  preview: Record<ReviewRating, number>;
+  showPrompt: boolean;
+  showHelp: boolean;
+  onToggleHelp: () => void;
+  busy: boolean;
+  onGrade: (r: ReviewRating) => void;
+}) {
+  return (
+    <div>
+      <div className="grade-prompt">
+        {props.showPrompt ? <p className="small">{GRADING_PROMPT}</p> : <span />}
+        <button
+          className="help-button"
+          aria-expanded={props.showHelp}
+          aria-label="How grading works"
+          onClick={props.onToggleHelp}
+        >
+          ?
+        </button>
+      </div>
+      {props.showHelp && <GradingHelp />}
+      <div className="grades">
+        {GRADES.map((g) => (
+          <button key={g.rating} className={g.className} disabled={props.busy} onClick={() => props.onGrade(g.rating)}>
+            <span className="grade-label">{GRADE_LABELS[g.rating]}</span>
+            <span className="grade-when">{formatDueIn(props.at, props.preview[g.rating])}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function Study() {
   const { data, state, recordReview, markKnown, markUnknown } = useApp();
-  const [revealed, setRevealed] = useState(false);
+  /** The revealed card and its captured time; see activeRevealAt for when it applies. */
+  const [reveal, setReveal] = useState<Reveal | null>(null);
   const [busy, setBusy] = useState(false);
   const [count, setCount] = useState(0);
   const [error, setError] = useState<string | null>(null);
   /** The word just marked known, so the learner can undo it. */
   const [undo, setUndo] = useState<{ wordId: string; text: string } | null>(null);
+  const [showHelp, setShowHelp] = useState(false);
 
   const run = async (fn: () => Promise<void>): Promise<boolean> => {
     if (busy) return false;
@@ -107,6 +150,7 @@ export function Study() {
         onClick={async () => {
           if (await run(() => markUnknown(undo.wordId))) {
             setUndo(null);
+            setReveal(null);
             setCount((c) => Math.max(0, c - 1));
           }
         }}
@@ -123,6 +167,16 @@ export function Study() {
 
   const next = nextCard(state, data, Date.now());
   const word = next ? data.wordsById.get(next.wordId) : undefined;
+  const cardId = next && word ? `${next.wordId}|${next.direction}` : null;
+  // Hidden unless this exact card was revealed and no event has been added since.
+  const revealedAt = activeRevealAt(reveal, cardId, state.events.length);
+  const revealed = revealedAt !== null;
+  const setRevealed = (on: boolean) =>
+    setReveal(
+      on && cardId
+        ? { cardId, at: reviewTimestamp(state, Date.now()), eventCount: state.events.length }
+        : null,
+    );
 
   if (!next || !word) {
     return (
@@ -137,7 +191,8 @@ export function Study() {
   }
 
   const grade = async (rating: ReviewRating) => {
-    if (await run(() => recordReview(word.id, next.direction, rating, 'card'))) {
+    const ts = revealedAt ?? reviewTimestamp(state, Date.now());
+    if (await run(() => recordReview(word.id, next.direction, rating, 'card', ts))) {
       setCount((c) => c + 1);
       setRevealed(false);
       setUndo(null);
@@ -181,16 +236,20 @@ export function Study() {
       </div>
 
       {revealed ? (
-        <div className="grades">
-          {GRADES.map((g) => (
-            <button key={g.rating} className={g.className} disabled={busy} onClick={() => grade(g.rating)}>
-              {g.label}
-            </button>
-          ))}
-        </div>
+        <GradeButtons
+          at={revealedAt!}
+          preview={previewDue(state, word.id, next.direction, revealedAt!)}
+          showPrompt={gradedCardCount(state) < GRADING_PROMPT_UNTIL}
+          showHelp={showHelp}
+          onToggleHelp={() => setShowHelp((v) => !v)}
+          busy={busy}
+          onGrade={grade}
+        />
       ) : (
-        <button className="primary wide" onClick={() => setRevealed(true)}>
-          Show answer
+        <button className="primary wide reveal" onClick={() => setRevealed(true)}>
+          {next.direction === 'no-en'
+            ? 'Try to recall the meaning, then show the answer'
+            : 'Try to say it in Norwegian, then show the answer'}
         </button>
       )}
     </main>

@@ -219,3 +219,11 @@ export function reviewLimitNotice(status: DailyStatus): string | null {
   }
   return `${reviews(status.reviewsLeftToday)} left today (daily limit ${status.reviewCap}). ${over} more will wait for tomorrow.`;
 }
+
+/** The grading prompt above the grade buttons is shown until this many flashcards have been graded. */
+export const GRADING_PROMPT_UNTIL = 20;
+
+/** Number of flashcards graded so far (derived from the log; gap-fill answers not counted). */
+export function gradedCardCount(state: ReplayState): number {
+  return state.reviews.filter((r) => r.event.source === 'card').length;
+}

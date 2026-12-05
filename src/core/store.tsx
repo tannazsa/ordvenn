@@ -17,8 +17,18 @@ export interface AppContextValue {
   events: LogEvent[];
   state: ReplayState;
   settings: Settings;
-  /** Record a review of a card. Gap-fill answers use source "gap" on the "no-en" card. */
-  recordReview(wordId: string, direction: Direction, rating: ReviewRating, source?: 'card' | 'gap'): Promise<void>;
+  /**
+   * Record a review of a card. Gap-fill answers use source "gap" on the "no-en" card.
+   * `ts` (optional) records the review at a given time, e.g. the time captured
+   * when the answer was revealed (see reviewTimestamp in replay.ts).
+   */
+  recordReview(
+    wordId: string,
+    direction: Direction,
+    rating: ReviewRating,
+    source?: 'card' | 'gap',
+    ts?: number,
+  ): Promise<void>;
   /** Save written or exercise work (summary, situation sentences, gap-fill attempt). */
   recordWork(kind: WorkKind, itemId: string, payload: unknown): Promise<void>;
   /** Append several new events in one transaction (all or none), e.g. one gap-fill check. */
@@ -85,8 +95,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       events: state.events,
       state,
       settings,
-      recordReview: (wordId, direction, rating, source = 'card') =>
-        append(makeReview(wordId, direction, rating, source)),
+      recordReview: (wordId, direction, rating, source = 'card', ts) =>
+        append(makeReview(wordId, direction, rating, source, ts === undefined ? {} : { ts })),
       recordWork: (kind, itemId, payload) => append(makeWork(kind, itemId, payload)),
       recordMany: async (events) => {
         await appendEvents(db, events);

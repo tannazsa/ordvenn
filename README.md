@@ -18,6 +18,17 @@ If the window says the site seems to be running already, a window from an earlie
 
 Next time, just double-click **start-site.cmd** again. Use the same browser each time, because your progress is kept in that browser.
 
+## How studying works
+
+Tap **Study**. Each card shows a Norwegian word: try to recall what it means, then tap the button to show the answer. Then tell the site how well you remembered it:
+
+- **Didn't know**: you did not remember it, or got it wrong. The word comes back soon. Press this honestly; it is how the site knows what to repeat.
+- **Hard**: you remembered it, but only with real effort.
+- **Knew it**: you remembered it after a moment. This is the usual answer.
+- **Easy**: you knew it at once.
+
+Under each button you see when the word would come back. Later, words also come back the other way round (English to Norwegian). If you already know a word well, tap **I already know this**. Settings has the same explanation under **How grading works**.
+
 ## Your progress and backups
 
 Your progress lives in the browser (in its site storage), not in this folder. Clearing the browser's site data deletes it.

@@ -8,7 +8,7 @@
 // paths give the same state (tested).
 
 import { createEmptyCard, fsrs, State, type Card, type Grade } from 'ts-fsrs';
-import type { Direction, LogEvent, ReviewEvent, WorkEvent } from '../data-types';
+import type { Direction, LogEvent, ReviewEvent, ReviewRating, WorkEvent } from '../data-types';
 import { compareEvents, isKnownType, unionById } from './events';
 
 /** Reverse card is unlocked when the recognition card is in Review with at least this stability (days). */
@@ -144,4 +144,38 @@ export function applyNewEvent(prev: ReplayState, e: LogEvent): ReplayState {
   };
   applyEvent(next, e);
   return next;
+}
+
+/**
+ * When a card would next be due for each rating if graded at `now`, using
+ * the same scheduler as replay (so the preview matches what recording that
+ * rating produces). A word with no card yet is previewed as a new card.
+ */
+export function previewDue(
+  state: ReplayState,
+  wordId: string,
+  direction: Direction,
+  now: number,
+): Record<ReviewRating, number> {
+  const existing = state.cards.get(cardKey(wordId, direction));
+  const card: Card = existing ? existing.card : createEmptyCard(new Date(now));
+  const at = new Date(now);
+  const out = {} as Record<ReviewRating, number>;
+  for (const r of [1, 2, 3, 4] as ReviewRating[]) {
+    out[r] = scheduler.next(card, at, r as Grade).card.due.getTime();
+  }
+  return out;
+}
+
+/**
+ * Timestamp to use for a review that is previewed now and recorded later:
+ * `now`, or one millisecond after the last event in the log if `now` is not
+ * later (so the review still sorts last and is applied incrementally). The
+ * flashcard screen captures this once when the answer is revealed, previews
+ * with it, and records the review with the same value, so the "comes back"
+ * labels always match what is stored (FSRS fuzz is seeded from this time).
+ */
+export function reviewTimestamp(state: ReplayState, now: number): number {
+  const last = state.events[state.events.length - 1];
+  return last && now <= last.ts ? last.ts + 1 : now;
 }

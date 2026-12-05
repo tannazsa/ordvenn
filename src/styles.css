@@ -320,13 +320,31 @@ button:disabled {
 
 .grades {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 6px;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+@media (min-width: 520px) {
+  .grades {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 
 .grade {
-  padding: 8px 4px;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 56px;
+  padding: 6px 4px;
+  line-height: 1.2;
+}
+
+.grade-label {
   font-weight: 600;
+}
+
+.grade-when {
+  font-size: 0.8rem;
+  color: var(--muted);
 }
 
 .grade.again {
@@ -349,6 +367,62 @@ button:disabled {
   border-color: var(--easy);
 }
 
+/* "Didn't know" stands out by more than colour: solid fill, thick border, heavier text. */
+.grade.again {
+  background: var(--again);
+  color: #fff;
+  border-width: 3px;
+}
+
+.grade.again .grade-label {
+  font-weight: 800;
+  text-decoration: underline;
+}
+
+.grade.again .grade-when {
+  color: #fff;
+}
+
+.grade-prompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.grade-prompt p {
+  margin: 4px 0 8px;
+}
+
+.help-button {
+  flex-shrink: 0;
+  width: var(--tap-min);
+  padding: 0;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.grading-help {
+  background: var(--panel);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.grading-help p {
+  margin: 4px 0;
+}
+
+.grading-help ul {
+  margin: 6px 0;
+  padding-left: 18px;
+}
+
+.reveal {
+  white-space: normal;
+  text-align: center;
+}
+
 .field {
   display: flex;
   flex-direction: column;
@@ -369,4 +443,13 @@ button:disabled {
 .report-link {
   font-size: 0.8rem;
   color: var(--muted);
+}
+
+.inline-h2 {
+  display: inline;
+  margin: 0;
+}
+
+summary.tap {
+  cursor: pointer;
 }
